@@ -1,0 +1,1994 @@
+{
+ "assets/units/npc_pythia.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/npc_pythia_portrait.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 0,
+  "issues": []
+ },
+ "assets/units/skin_ishtar_queen_heaven.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 44,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/skin_ishtar_queen_heaven_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 45,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 8,
+  "issues": []
+ },
+ "assets/units/skin_ishtar_queen_heaven_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 8,
+  "issues": []
+ },
+ "assets/units/skin_ishtar_queen_heaven_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/skin_loki_rune_bound.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 45,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/skin_loki_rune_bound_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 44,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 33,
+  "issues": []
+ },
+ "assets/units/skin_loki_rune_bound_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 33,
+  "issues": []
+ },
+ "assets/units/skin_loki_rune_bound_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/skin_ra_sun_forged.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/skin_ra_sun_forged_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 37,
+  "issues": []
+ },
+ "assets/units/skin_ra_sun_forged_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 37,
+  "issues": []
+ },
+ "assets/units/skin_ra_sun_forged_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/skin_thor_ragnarok.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/units/skin_thor_ragnarok_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 16,
+  "issues": []
+ },
+ "assets/units/skin_thor_ragnarok_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 16,
+  "issues": []
+ },
+ "assets/units/skin_thor_ragnarok_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/units/skin_zeus_storm_tyrant.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/skin_zeus_storm_tyrant_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/units/skin_zeus_storm_tyrant_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 26,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/units/skin_zeus_storm_tyrant_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_anubis.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_anubis_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 39,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 13,
+  "issues": []
+ },
+ "assets/units/unit_anubis_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 13,
+  "issues": []
+ },
+ "assets/units/unit_anubis_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_apep.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 28,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_apep_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/unit_apep_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/unit_apep_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 25,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_athena.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_athena_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/unit_athena_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/unit_athena_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 28,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_enkidu.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_enkidu_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 26,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_gilgamesh.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_gilgamesh_king.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 7,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_gilgamesh_king_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 7,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_gilgamesh_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_heracles.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_heracles_ascended.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_heracles_ascended_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_heracles_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_hoplite.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_hoplite_champion.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_hoplite_champion_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_hoplite_colossus.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_hoplite_colossus_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_hoplite_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ishtar.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_ishtar_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 45,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 35,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ishtar_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 35,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ishtar_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_kronos.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 6,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_kronos_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 7,
+  "margin": 17,
+  "issues": []
+ },
+ "assets/units/unit_kronos_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 26,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 7,
+  "margin": 17,
+  "issues": []
+ },
+ "assets/units/unit_kronos_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 6,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_loki.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 38,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_loki_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 38,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 4,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_loki_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 4,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_loki_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_marduk.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 38,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_marduk_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 39,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/units/unit_marduk_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/units/unit_marduk_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_medjay.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_medjay_captain.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_medjay_captain_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_medjay_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_medjay_sunblessed.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_medjay_sunblessed_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 28,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 1,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_odysseus.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_odysseus_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_perseus.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_perseus_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_perseus_slayer.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 39,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_perseus_slayer_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_priestess.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_priestess_high.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_priestess_high_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_priestess_oracle.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 4,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_priestess_oracle_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 4,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_priestess_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ra.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 10,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ra_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/units/unit_ra_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/units/unit_ra_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 10,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_setne.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_setne_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_shieldmaiden.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_shieldmaiden_jarl.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_shieldmaiden_jarl_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_shieldmaiden_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_shieldmaiden_warlord.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_shieldmaiden_warlord_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_sigurd.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_sigurd_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 28,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_sphinx.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_sphinx_great.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_sphinx_great_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_sphinx_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_thor.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_thor_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 38,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_thor_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_thor_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 32,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/units/unit_tiamat.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_tiamat_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 41,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 6,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_tiamat_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 6,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/units/unit_tiamat_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_valkyrie.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/unit_valkyrie_queen.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_valkyrie_queen_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_valkyrie_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/units/unit_volva.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_volva_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 38,
+  "issues": []
+ },
+ "assets/units/unit_volva_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 26,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 38,
+  "issues": []
+ },
+ "assets/units/unit_volva_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ymir.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_ymir_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/units/unit_ymir_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/units/unit_ymir_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 25,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_zeus.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 4,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/units/unit_zeus_256.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 40,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/units/unit_zeus_256_shiny.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/units/unit_zeus_shiny.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 4,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_anzu.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 37,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_chaos_monster.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/enemies/enemy_cyclops.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_draugr.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_frost_giant_hurler.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_frost_wolf.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 17,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_galla.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 15,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_harpy.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 28,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_jackal_guard.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_minotaur.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 25,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_mummy.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 29,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_mushhushshu_enemy.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_satyr_piper.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 33,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_scarab_swarm.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 21,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 3,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/enemies/enemy_scorpion_archer.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/enemies/enemy_serpent_priest.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 28,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_titan.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 14,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/enemies/enemy_troll.png": {
+  "size": [
+   128,
+   128
+  ],
+  "colours": 26,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 3,
+  "issues": []
+ },
+ "assets/bosses/boss_apep.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/bosses/boss_bull_heaven.png": {
+  "size": [
+   336,
+   336
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 9,
+  "margin": 27,
+  "issues": []
+ },
+ "assets/bosses/boss_fenrir.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 5,
+  "margin": 10,
+  "issues": []
+ },
+ "assets/bosses/boss_humbaba.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 30,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 8,
+  "issues": []
+ },
+ "assets/bosses/boss_kronos.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 31,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 7,
+  "margin": 17,
+  "issues": []
+ },
+ "assets/bosses/boss_medusa.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 36,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 11,
+  "margin": 5,
+  "issues": []
+ },
+ "assets/bosses/boss_sobek.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 45,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 6,
+  "issues": []
+ },
+ "assets/bosses/boss_tiamat.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 41,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 6,
+  "margin": 4,
+  "issues": []
+ },
+ "assets/bosses/boss_typhon.png": {
+  "size": [
+   336,
+   336
+  ],
+  "colours": 35,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 16,
+  "issues": []
+ },
+ "assets/bosses/boss_ymir.png": {
+  "size": [
+   256,
+   256
+  ],
+  "colours": 34,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 9,
+  "issues": []
+ },
+ "assets/pets/pet_bennu.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 24,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 1,
+  "issues": []
+ },
+ "assets/pets/pet_bennu_shiny.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 22,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 2,
+  "margin": 1,
+  "issues": []
+ },
+ "assets/pets/pet_cerberus.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 26,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 1,
+  "issues": []
+ },
+ "assets/pets/pet_cerberus_shiny.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 24,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 1,
+  "issues": []
+ },
+ "assets/pets/pet_pegasus.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 27,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_pegasus_shiny.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 25,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_ravens.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 23,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_ravens_shiny.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 21,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_scarab.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 21,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_scarab_shiny.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 19,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_sleipnir.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 24,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ },
+ "assets/pets/pet_sleipnir_shiny.png": {
+  "size": [
+   64,
+   64
+  ],
+  "colours": 22,
+  "semi": 0,
+  "stray_px": 0,
+  "sparkle_specks": 0,
+  "margin": 2,
+  "issues": []
+ }
+}

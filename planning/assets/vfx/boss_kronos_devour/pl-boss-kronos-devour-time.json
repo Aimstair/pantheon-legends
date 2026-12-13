@@ -1,0 +1,599 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-kronos-devour-time 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 1.png",
+   "frame": {
+    "x": 213,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 2.png",
+   "frame": {
+    "x": 426,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 3.png",
+   "frame": {
+    "x": 639,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 4.png",
+   "frame": {
+    "x": 852,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 5.png",
+   "frame": {
+    "x": 0,
+    "y": 356,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 6.png",
+   "frame": {
+    "x": 213,
+    "y": 356,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 7.png",
+   "frame": {
+    "x": 426,
+    "y": 356,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 8.png",
+   "frame": {
+    "x": 639,
+    "y": 356,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 9.png",
+   "frame": {
+    "x": 852,
+    "y": 356,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 10.png",
+   "frame": {
+    "x": 0,
+    "y": 712,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 11.png",
+   "frame": {
+    "x": 213,
+    "y": 712,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 12.png",
+   "frame": {
+    "x": 426,
+    "y": 712,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 13.png",
+   "frame": {
+    "x": 639,
+    "y": 712,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 14.png",
+   "frame": {
+    "x": 852,
+    "y": 712,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 15.png",
+   "frame": {
+    "x": 0,
+    "y": 1068,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 16.png",
+   "frame": {
+    "x": 213,
+    "y": 1068,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 17.png",
+   "frame": {
+    "x": 426,
+    "y": 1068,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 18.png",
+   "frame": {
+    "x": 639,
+    "y": 1068,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 19.png",
+   "frame": {
+    "x": 852,
+    "y": 1068,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 20.png",
+   "frame": {
+    "x": 0,
+    "y": 1424,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-kronos-devour-time 21.png",
+   "frame": {
+    "x": 213,
+    "y": 1424,
+    "w": 213,
+    "h": 356
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 213,
+    "h": 356
+   },
+   "sourceSize": {
+    "w": 213,
+    "h": 356
+   },
+   "pivot": {
+    "x": 0.49765258215962443,
+    "y": 0.9915730337078652
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-kronos-devour-time.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1065,
+   "h": 1780
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 106,
+   "y": 353
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-kronos-devour-time",
+    "from": 0,
+    "to": 21,
+    "direction": "forward"
+   }
+  ]
+ }
+}

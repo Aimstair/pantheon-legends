@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 1.png",
+   "frame": {
+    "x": 316,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 2.png",
+   "frame": {
+    "x": 632,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 3.png",
+   "frame": {
+    "x": 948,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 4.png",
+   "frame": {
+    "x": 0,
+    "y": 148,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 5.png",
+   "frame": {
+    "x": 316,
+    "y": 148,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 6.png",
+   "frame": {
+    "x": 632,
+    "y": 148,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 7.png",
+   "frame": {
+    "x": 948,
+    "y": 148,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 8.png",
+   "frame": {
+    "x": 0,
+    "y": 296,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 9.png",
+   "frame": {
+    "x": 316,
+    "y": 296,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 10.png",
+   "frame": {
+    "x": 632,
+    "y": 296,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-oracle-lapis-glyph-orb 11.png",
+   "frame": {
+    "x": 948,
+    "y": 296,
+    "w": 316,
+    "h": 148
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 316,
+    "h": 148
+   },
+   "sourceSize": {
+    "w": 316,
+    "h": 148
+   },
+   "pivot": {
+    "x": 0.45569620253164556,
+    "y": 0.9459459459459459
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-oracle-lapis-glyph-orb.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1264,
+   "h": 444
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 144,
+   "y": 140
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-oracle-lapis-glyph-orb",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

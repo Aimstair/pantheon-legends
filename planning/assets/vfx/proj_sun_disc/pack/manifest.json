@@ -1,0 +1,96 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Projectile sun disc",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 8,
+ "loop": true,
+ "canvas": {
+  "w": 73,
+  "h": 33
+ },
+ "anchor": {
+  "kind": "origin",
+  "x": 56,
+  "y": 16
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 8,
+   "frame": {
+    "w": 67,
+    "h": 27
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -53,
+    "y": -13
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 8,
+   "frame": {
+    "w": 67,
+    "h": 27
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -53,
+    "y": -13
+   }
+  },
+  {
+   "name": "part-magic_orb",
+   "title": "the magic orb part",
+   "role": "projectile",
+   "part": "magic_orb",
+   "depth": "front",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 8,
+   "frame": {
+    "w": 67,
+    "h": 27
+   },
+   "sheets": [
+    {
+     "file": "part-magic_orb.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -53,
+    "y": -13
+   }
+  }
+ ]
+}

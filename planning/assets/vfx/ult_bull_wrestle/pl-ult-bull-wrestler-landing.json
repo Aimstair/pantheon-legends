@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-bull-wrestler-landing 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 1.png",
+   "frame": {
+    "x": 171,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 2.png",
+   "frame": {
+    "x": 342,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 3.png",
+   "frame": {
+    "x": 513,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 4.png",
+   "frame": {
+    "x": 0,
+    "y": 156,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 5.png",
+   "frame": {
+    "x": 171,
+    "y": 156,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 6.png",
+   "frame": {
+    "x": 342,
+    "y": 156,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 7.png",
+   "frame": {
+    "x": 513,
+    "y": 156,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 8.png",
+   "frame": {
+    "x": 0,
+    "y": 312,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 9.png",
+   "frame": {
+    "x": 171,
+    "y": 312,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 10.png",
+   "frame": {
+    "x": 342,
+    "y": 312,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-bull-wrestler-landing 11.png",
+   "frame": {
+    "x": 513,
+    "y": 312,
+    "w": 171,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.49707602339181284,
+    "y": 0.7756410256410257
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-bull-wrestler-landing.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 684,
+   "h": 468
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 85,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-bull-wrestler-landing",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

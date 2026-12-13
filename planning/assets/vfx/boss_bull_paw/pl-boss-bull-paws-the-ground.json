@@ -1,0 +1,469 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-bull-paws-the-ground 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 1.png",
+   "frame": {
+    "x": 285,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 2.png",
+   "frame": {
+    "x": 570,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 3.png",
+   "frame": {
+    "x": 855,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 4.png",
+   "frame": {
+    "x": 1140,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 5.png",
+   "frame": {
+    "x": 0,
+    "y": 321,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 6.png",
+   "frame": {
+    "x": 285,
+    "y": 321,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 7.png",
+   "frame": {
+    "x": 570,
+    "y": 321,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 8.png",
+   "frame": {
+    "x": 855,
+    "y": 321,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 9.png",
+   "frame": {
+    "x": 1140,
+    "y": 321,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 10.png",
+   "frame": {
+    "x": 0,
+    "y": 642,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 11.png",
+   "frame": {
+    "x": 285,
+    "y": 642,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 12.png",
+   "frame": {
+    "x": 570,
+    "y": 642,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 13.png",
+   "frame": {
+    "x": 855,
+    "y": 642,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 14.png",
+   "frame": {
+    "x": 1140,
+    "y": 642,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 15.png",
+   "frame": {
+    "x": 0,
+    "y": 963,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-boss-bull-paws-the-ground 16.png",
+   "frame": {
+    "x": 285,
+    "y": 963,
+    "w": 285,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 321
+   },
+   "pivot": {
+    "x": 0.4982456140350877,
+    "y": 0.8878504672897196
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-bull-paws-the-ground.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1425,
+   "h": 1284
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 142,
+   "y": 285
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-bull-paws-the-ground",
+    "from": 0,
+    "to": 16,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Shield Wall Champion",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 18,
+ "loop": false,
+ "canvas": {
+  "w": 248,
+  "h": 160
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 64,
+  "y": 123
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 229,
+    "h": 100
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -48,
+    "y": -66
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 18,
+   "frame": {
+    "w": 242,
+    "h": 154
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -61,
+    "y": -120
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 229,
+    "h": 75
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -48,
+    "y": -41
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 190,
+    "h": 89
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -22,
+    "y": -66
+   }
+  },
+  {
+   "name": "part-slam_dust",
+   "title": "the slam dust part",
+   "role": "cast",
+   "part": "slam_dust",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 93,
+    "h": 64
+   },
+   "sheets": [
+    {
+     "file": "part-slam_dust.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -48,
+    "y": -41
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 4,
+   "frames": 12,
+   "frame": {
+    "w": 152,
+    "h": 73
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 12,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": 16,
+    "y": -63
+   }
+  },
+  {
+   "name": "part-shockwave_ring",
+   "title": "the shockwave ring part",
+   "part": "shockwave_ring",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 5,
+   "frames": 12,
+   "frame": {
+    "w": 175,
+    "h": 68
+   },
+   "sheets": [
+    {
+     "file": "part-shockwave_ring.png",
+     "first_frame": 0,
+     "frames": 12,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": 6,
+    "y": -34
+   }
+  },
+  {
+   "name": "part-crit_hit",
+   "title": "the crit hit part",
+   "part": "crit_hit",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 10,
+   "frame": {
+    "w": 78,
+    "h": 82
+   },
+   "sheets": [
+    {
+     "file": "part-crit_hit.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": 52,
+    "y": -66
+   }
+  }
+ ]
+}

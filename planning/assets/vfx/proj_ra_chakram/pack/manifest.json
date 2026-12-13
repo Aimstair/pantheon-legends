@@ -1,0 +1,231 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Projectile Ra sun chakram",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 12,
+ "loop": false,
+ "canvas": {
+  "w": 316,
+  "h": 152
+ },
+ "anchor": {
+  "kind": "origin",
+  "x": 144,
+  "y": 144
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 310,
+    "h": 146
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -141,
+    "y": -141
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 172,
+    "h": 8
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -132,
+    "y": -132
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 310,
+    "h": 146
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -141,
+    "y": -141
+   }
+  },
+  {
+   "name": "part-projectile",
+   "title": "the projectile part, in place",
+   "role": "projectile",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 26,
+    "h": 26
+   },
+   "sheets": [
+    {
+     "file": "part-projectile.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -141,
+    "y": -141
+   },
+   "moves": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 18.18,
+     "y": 0
+    },
+    {
+     "x": 36.36,
+     "y": 0
+    },
+    {
+     "x": 54.55,
+     "y": 0
+    },
+    {
+     "x": 72.73,
+     "y": 0
+    },
+    {
+     "x": 90.91,
+     "y": 0
+    },
+    {
+     "x": 109.09,
+     "y": 0
+    },
+    {
+     "x": 127.27,
+     "y": 0
+    },
+    {
+     "x": 145.45,
+     "y": 0
+    },
+    {
+     "x": 163.64,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "name": "part-comet_trail",
+   "title": "the comet trail part, in place",
+   "role": "projectile",
+   "part": "comet_trail",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 137,
+    "h": 137
+   },
+   "sheets": [
+    {
+     "file": "part-comet_trail.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -132,
+    "y": -132
+   },
+   "moves": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 18.18,
+     "y": 0
+    },
+    {
+     "x": 36.36,
+     "y": 0
+    },
+    {
+     "x": 54.55,
+     "y": 0
+    },
+    {
+     "x": 72.73,
+     "y": 0
+    },
+    {
+     "x": 90.91,
+     "y": 0
+    },
+    {
+     "x": 109.09,
+     "y": 0
+    },
+    {
+     "x": 127.27,
+     "y": 0
+    },
+    {
+     "x": 145.45,
+     "y": 0
+    },
+    {
+     "x": 163.64,
+     "y": 0
+    }
+   ]
+  }
+ ]
+}

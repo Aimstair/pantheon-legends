@@ -1,0 +1,94 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Pet Scarab sun-ball v2",
+ "fps": 14,
+ "frame_ms": 71,
+ "frames": 20,
+ "loop": false,
+ "canvas": {
+  "w": 391,
+  "h": 136
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 197,
+  "y": 126
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 18,
+   "frame": {
+    "w": 385,
+    "h": 129
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -194,
+    "y": -122
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 20,
+   "frame": {
+    "w": 385,
+    "h": 130
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 20,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -194,
+    "y": -123
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 18,
+   "frame": {
+    "w": 385,
+    "h": 129
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -194,
+    "y": -122
+   }
+  }
+ ]
+}

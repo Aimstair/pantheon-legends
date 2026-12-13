@@ -1,0 +1,547 @@
+{
+ "frames": [
+  {
+   "filename": "pl-valkyrie-feather-heal 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 1.png",
+   "frame": {
+    "x": 143,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 2.png",
+   "frame": {
+    "x": 286,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 3.png",
+   "frame": {
+    "x": 429,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 4.png",
+   "frame": {
+    "x": 572,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 5.png",
+   "frame": {
+    "x": 0,
+    "y": 216,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 6.png",
+   "frame": {
+    "x": 143,
+    "y": 216,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 7.png",
+   "frame": {
+    "x": 286,
+    "y": 216,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 8.png",
+   "frame": {
+    "x": 429,
+    "y": 216,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 9.png",
+   "frame": {
+    "x": 572,
+    "y": 216,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 10.png",
+   "frame": {
+    "x": 0,
+    "y": 432,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 11.png",
+   "frame": {
+    "x": 143,
+    "y": 432,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 12.png",
+   "frame": {
+    "x": 286,
+    "y": 432,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 13.png",
+   "frame": {
+    "x": 429,
+    "y": 432,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 14.png",
+   "frame": {
+    "x": 572,
+    "y": 432,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 15.png",
+   "frame": {
+    "x": 0,
+    "y": 648,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 16.png",
+   "frame": {
+    "x": 143,
+    "y": 648,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 17.png",
+   "frame": {
+    "x": 286,
+    "y": 648,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 18.png",
+   "frame": {
+    "x": 429,
+    "y": 648,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-valkyrie-feather-heal 19.png",
+   "frame": {
+    "x": 572,
+    "y": 648,
+    "w": 143,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.48951048951048953,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-valkyrie-feather-heal.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 715,
+   "h": 864
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 70,
+   "y": 213
+  },
+  "frameTags": [
+   {
+    "name": "pl-valkyrie-feather-heal",
+    "from": 0,
+    "to": 19,
+    "direction": "forward"
+   }
+  ]
+ }
+}

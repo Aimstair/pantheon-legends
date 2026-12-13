@@ -1,0 +1,94 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Medusa stone gaze v2",
+ "fps": 14,
+ "frame_ms": 71,
+ "frames": 22,
+ "loop": false,
+ "canvas": {
+  "w": 640,
+  "h": 300
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 500,
+  "y": 271
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 404,
+    "h": 196
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -378,
+    "y": -192
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 498,
+    "h": 245
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -378,
+    "y": -241
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 404,
+    "h": 196
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -378,
+    "y": -192
+   }
+  }
+ ]
+}

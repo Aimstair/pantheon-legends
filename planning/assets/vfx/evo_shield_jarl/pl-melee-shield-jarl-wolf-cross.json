@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 1.png",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 2.png",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 3.png",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 4.png",
+   "frame": {
+    "x": 0,
+    "y": 124,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 5.png",
+   "frame": {
+    "x": 112,
+    "y": 124,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 6.png",
+   "frame": {
+    "x": 224,
+    "y": 124,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 7.png",
+   "frame": {
+    "x": 336,
+    "y": 124,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 8.png",
+   "frame": {
+    "x": 0,
+    "y": 248,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 9.png",
+   "frame": {
+    "x": 112,
+    "y": 248,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 10.png",
+   "frame": {
+    "x": 224,
+    "y": 248,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 11.png",
+   "frame": {
+    "x": 336,
+    "y": 248,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 12.png",
+   "frame": {
+    "x": 0,
+    "y": 372,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-shield-jarl-wolf-cross 13.png",
+   "frame": {
+    "x": 112,
+    "y": 372,
+    "w": 112,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5089285714285714,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-shield-jarl-wolf-cross.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 448,
+   "h": 496
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 57,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-shield-jarl-wolf-cross",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

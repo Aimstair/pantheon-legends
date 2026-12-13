@@ -1,0 +1,755 @@
+{
+ "frames": [
+  {
+   "filename": "pl-pet-pegasus-feather-heal 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 1.png",
+   "frame": {
+    "x": 337,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 2.png",
+   "frame": {
+    "x": 674,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 3.png",
+   "frame": {
+    "x": 1011,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 4.png",
+   "frame": {
+    "x": 1348,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 5.png",
+   "frame": {
+    "x": 1685,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 6.png",
+   "frame": {
+    "x": 0,
+    "y": 216,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 7.png",
+   "frame": {
+    "x": 337,
+    "y": 216,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 8.png",
+   "frame": {
+    "x": 674,
+    "y": 216,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 9.png",
+   "frame": {
+    "x": 1011,
+    "y": 216,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 10.png",
+   "frame": {
+    "x": 1348,
+    "y": 216,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 11.png",
+   "frame": {
+    "x": 1685,
+    "y": 216,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 12.png",
+   "frame": {
+    "x": 0,
+    "y": 432,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 13.png",
+   "frame": {
+    "x": 337,
+    "y": 432,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 14.png",
+   "frame": {
+    "x": 674,
+    "y": 432,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 15.png",
+   "frame": {
+    "x": 1011,
+    "y": 432,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 16.png",
+   "frame": {
+    "x": 1348,
+    "y": 432,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 17.png",
+   "frame": {
+    "x": 1685,
+    "y": 432,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 18.png",
+   "frame": {
+    "x": 0,
+    "y": 648,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 19.png",
+   "frame": {
+    "x": 337,
+    "y": 648,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 20.png",
+   "frame": {
+    "x": 674,
+    "y": 648,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 21.png",
+   "frame": {
+    "x": 1011,
+    "y": 648,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 22.png",
+   "frame": {
+    "x": 1348,
+    "y": 648,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 23.png",
+   "frame": {
+    "x": 1685,
+    "y": 648,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 24.png",
+   "frame": {
+    "x": 0,
+    "y": 864,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 25.png",
+   "frame": {
+    "x": 337,
+    "y": 864,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 26.png",
+   "frame": {
+    "x": 674,
+    "y": 864,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-pegasus-feather-heal 27.png",
+   "frame": {
+    "x": 1011,
+    "y": 864,
+    "w": 337,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 216
+   },
+   "pivot": {
+    "x": 0.5370919881305638,
+    "y": 0.9861111111111112
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-pet-pegasus-feather-heal.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2022,
+   "h": 1080
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 181,
+   "y": 213
+  },
+  "frameTags": [
+   {
+    "name": "pl-pet-pegasus-feather-heal",
+    "from": 0,
+    "to": 27,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Riddle of Ages Great",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 16,
+ "loop": false,
+ "canvas": {
+  "w": 203,
+  "h": 274
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 101,
+  "y": 233
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 14,
+   "frame": {
+    "w": 197,
+    "h": 268
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -98,
+    "y": -230
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 16,
+   "frame": {
+    "w": 197,
+    "h": 268
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -98,
+    "y": -230
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 8,
+   "frame": {
+    "w": 197,
+    "h": 76
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -98,
+    "y": -38
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 14,
+   "frame": {
+    "w": 152,
+    "h": 253
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -74,
+    "y": -230
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 8,
+   "frame": {
+    "w": 30,
+    "h": 181
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -14,
+    "y": -230
+   }
+  },
+  {
+   "name": "part-crater_dust",
+   "title": "the crater dust part",
+   "role": "impact",
+   "part": "crater_dust",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 8,
+   "frame": {
+    "w": 119,
+    "h": 61
+   },
+   "sheets": [
+    {
+     "file": "part-crater_dust.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -59,
+    "y": -38
+   }
+  },
+  {
+   "name": "part-shockwave_ring",
+   "title": "the shockwave ring part",
+   "part": "shockwave_ring",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 8,
+   "frame": {
+    "w": 197,
+    "h": 76
+   },
+   "sheets": [
+    {
+     "file": "part-shockwave_ring.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -98,
+    "y": -38
+   }
+  },
+  {
+   "name": "part-debris_burst",
+   "title": "the debris burst part",
+   "part": "debris_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 8,
+   "frame": {
+    "w": 62,
+    "h": 49
+   },
+   "sheets": [
+    {
+     "file": "part-debris_burst.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -23,
+    "y": -75
+   }
+  }
+ ]
+}

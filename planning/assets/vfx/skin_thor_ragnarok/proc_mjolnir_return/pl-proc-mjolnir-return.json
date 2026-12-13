@@ -1,0 +1,261 @@
+{
+ "frames": [
+  {
+   "filename": "pl-proc-mjolnir-return 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 1.png",
+   "frame": {
+    "x": 248,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 2.png",
+   "frame": {
+    "x": 496,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 3.png",
+   "frame": {
+    "x": 0,
+    "y": 127,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 4.png",
+   "frame": {
+    "x": 248,
+    "y": 127,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 5.png",
+   "frame": {
+    "x": 496,
+    "y": 127,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 6.png",
+   "frame": {
+    "x": 0,
+    "y": 254,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 7.png",
+   "frame": {
+    "x": 248,
+    "y": 254,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-mjolnir-return 8.png",
+   "frame": {
+    "x": 496,
+    "y": 254,
+    "w": 248,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.2620967741935484,
+    "y": 0.9763779527559056
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-proc-mjolnir-return.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 744,
+   "h": 381
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 65,
+   "y": 124
+  },
+  "frameTags": [
+   {
+    "name": "pl-proc-mjolnir-return",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2729 @@
+{
+ "rules": "art/audio.md",
+ "levels_dbfs_rms": {
+  "ui": -24,
+  "reward": -20,
+  "combat": -18,
+  "signature": -16
+ },
+ "sounds": {
+  "offline_chest_open": {
+   "files": [
+    "assets/audio/sfx/offline_chest_open.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "evolution_build": {
+   "files": [
+    "assets/audio/sfx/evolution_build.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "evolution_resolve": {
+   "files": [
+    "assets/audio/sfx/evolution_resolve.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.76,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ascension_build": {
+   "files": [
+    "assets/audio/sfx/ascension_build.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.137,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ascension_resolve": {
+   "files": [
+    "assets/audio/sfx/ascension_resolve.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "gear_equip": {
+   "files": [
+    "assets/audio/sfx/gear_equip_1.ogg",
+    "assets/audio/sfx/gear_equip_2.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "pet_feed": {
+   "files": [
+    "assets/audio/sfx/pet_feed.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "blessing_roll": {
+   "files": [
+    "assets/audio/sfx/blessing_roll.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 1.144,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_invoke": {
+   "files": [
+    "assets/audio/sfx/summon_invoke.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_build_1": {
+   "files": [
+    "assets/audio/sfx/summon_build_1.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_build_2": {
+   "files": [
+    "assets/audio/sfx/summon_build_2.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_build_3": {
+   "files": [
+    "assets/audio/sfx/summon_build_3.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.066,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_card_settle": {
+   "files": [
+    "assets/audio/sfx/summon_card_settle_1.ogg",
+    "assets/audio/sfx/summon_card_settle_2.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 60,
+   "seconds": 0.479,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_shiny_sparkle": {
+   "files": [
+    "assets/audio/sfx/summon_shiny_sparkle.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "atk_blade_swing": {
+   "files": [
+    "assets/audio/sfx/atk_blade_swing_1.ogg",
+    "assets/audio/sfx/atk_blade_swing_2.ogg",
+    "assets/audio/sfx/atk_blade_swing_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.406,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_blade_hit": {
+   "files": [
+    "assets/audio/sfx/atk_blade_hit_1.ogg",
+    "assets/audio/sfx/atk_blade_hit_2.ogg",
+    "assets/audio/sfx/atk_blade_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_blunt_swing": {
+   "files": [
+    "assets/audio/sfx/atk_blunt_swing_1.ogg",
+    "assets/audio/sfx/atk_blunt_swing_2.ogg",
+    "assets/audio/sfx/atk_blunt_swing_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.379,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_blunt_hit": {
+   "files": [
+    "assets/audio/sfx/atk_blunt_hit_1.ogg",
+    "assets/audio/sfx/atk_blunt_hit_2.ogg",
+    "assets/audio/sfx/atk_blunt_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_unarmed_hit": {
+   "files": [
+    "assets/audio/sfx/atk_unarmed_hit_1.ogg",
+    "assets/audio/sfx/atk_unarmed_hit_2.ogg",
+    "assets/audio/sfx/atk_unarmed_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_bow_release": {
+   "files": [
+    "assets/audio/sfx/atk_bow_release_1.ogg",
+    "assets/audio/sfx/atk_bow_release_2.ogg",
+    "assets/audio/sfx/atk_bow_release_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_arrow_hit": {
+   "files": [
+    "assets/audio/sfx/atk_arrow_hit_1.ogg",
+    "assets/audio/sfx/atk_arrow_hit_2.ogg",
+    "assets/audio/sfx/atk_arrow_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_spear_thrust": {
+   "files": [
+    "assets/audio/sfx/atk_spear_thrust_1.ogg",
+    "assets/audio/sfx/atk_spear_thrust_2.ogg",
+    "assets/audio/sfx/atk_spear_thrust_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_bolt_launch": {
+   "files": [
+    "assets/audio/sfx/atk_bolt_launch_1.ogg",
+    "assets/audio/sfx/atk_bolt_launch_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_bolt_hit": {
+   "files": [
+    "assets/audio/sfx/atk_bolt_hit_1.ogg",
+    "assets/audio/sfx/atk_bolt_hit_2.ogg",
+    "assets/audio/sfx/atk_bolt_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_thrown_launch": {
+   "files": [
+    "assets/audio/sfx/atk_thrown_launch_1.ogg",
+    "assets/audio/sfx/atk_thrown_launch_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.426,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_thrown_hit": {
+   "files": [
+    "assets/audio/sfx/atk_thrown_hit_1.ogg",
+    "assets/audio/sfx/atk_thrown_hit_2.ogg",
+    "assets/audio/sfx/atk_thrown_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_spell_launch": {
+   "files": [
+    "assets/audio/sfx/atk_spell_launch_1.ogg",
+    "assets/audio/sfx/atk_spell_launch_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "atk_spell_hit": {
+   "files": [
+    "assets/audio/sfx/atk_spell_hit_1.ogg",
+    "assets/audio/sfx/atk_spell_hit_2.ogg",
+    "assets/audio/sfx/atk_spell_hit_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 4,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "hit_armor": {
+   "files": [
+    "assets/audio/sfx/hit_armor_1.ogg",
+    "assets/audio/sfx/hit_armor_2.ogg",
+    "assets/audio/sfx/hit_armor_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.479,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "hit_shield": {
+   "files": [
+    "assets/audio/sfx/hit_shield_1.ogg",
+    "assets/audio/sfx/hit_shield_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "hit_crit": {
+   "files": [
+    "assets/audio/sfx/hit_crit_1.ogg",
+    "assets/audio/sfx/hit_crit_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "dodge_whiff": {
+   "files": [
+    "assets/audio/sfx/dodge_whiff_1.ogg",
+    "assets/audio/sfx/dodge_whiff_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.278,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "enemy_pop": {
+   "files": [
+    "assets/audio/sfx/enemy_pop_1.ogg",
+    "assets/audio/sfx/enemy_pop_2.ogg",
+    "assets/audio/sfx/enemy_pop_3.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "ally_down": {
+   "files": [
+    "assets/audio/sfx/ally_down.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 40,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "revive": {
+   "files": [
+    "assets/audio/sfx/revive.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "elem_flame_hit": {
+   "files": [
+    "assets/audio/sfx/elem_flame_hit_1.ogg",
+    "assets/audio/sfx/elem_flame_hit_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "elem_tide_hit": {
+   "files": [
+    "assets/audio/sfx/elem_tide_hit_1.ogg",
+    "assets/audio/sfx/elem_tide_hit_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "elem_storm_hit": {
+   "files": [
+    "assets/audio/sfx/elem_storm_hit_1.ogg",
+    "assets/audio/sfx/elem_storm_hit_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "elem_divine_hit": {
+   "files": [
+    "assets/audio/sfx/elem_divine_hit_1.ogg",
+    "assets/audio/sfx/elem_divine_hit_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "elem_abyss_hit": {
+   "files": [
+    "assets/audio/sfx/elem_abyss_hit_1.ogg",
+    "assets/audio/sfx/elem_abyss_hit_2.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "ult_flame": {
+   "files": [
+    "assets/audio/sfx/ult_flame.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ult_tide": {
+   "files": [
+    "assets/audio/sfx/ult_tide.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ult_storm": {
+   "files": [
+    "assets/audio/sfx/ult_storm.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ult_divine": {
+   "files": [
+    "assets/audio/sfx/ult_divine.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ult_abyss": {
+   "files": [
+    "assets/audio/sfx/ult_abyss.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "st_burn": {
+   "files": [
+    "assets/audio/sfx/st_burn.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_freeze": {
+   "files": [
+    "assets/audio/sfx/st_freeze.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.799,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_stun": {
+   "files": [
+    "assets/audio/sfx/st_stun.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_poison": {
+   "files": [
+    "assets/audio/sfx/st_poison.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_stone": {
+   "files": [
+    "assets/audio/sfx/st_stone.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.88,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_silence": {
+   "files": [
+    "assets/audio/sfx/st_silence.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_slow": {
+   "files": [
+    "assets/audio/sfx/st_slow.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_shield_up": {
+   "files": [
+    "assets/audio/sfx/st_shield_up.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_shield_break": {
+   "files": [
+    "assets/audio/sfx/st_shield_break.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.68,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_heal": {
+   "files": [
+    "assets/audio/sfx/st_heal.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_cleanse": {
+   "files": [
+    "assets/audio/sfx/st_cleanse.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_mark": {
+   "files": [
+    "assets/audio/sfx/st_mark.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "st_taunt": {
+   "files": [
+    "assets/audio/sfx/st_taunt.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.68,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "ult_activate": {
+   "files": [
+    "assets/audio/sfx/ult_activate.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.476,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ult_freeze_swell": {
+   "files": [
+    "assets/audio/sfx/ult_freeze_swell.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ult_banner_whoosh": {
+   "files": [
+    "assets/audio/sfx/ult_banner_whoosh.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.413,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "layer_greek": {
+   "files": [
+    "assets/audio/sfx/layer_greek.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "layer_norse": {
+   "files": [
+    "assets/audio/sfx/layer_norse.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "layer_egypt": {
+   "files": [
+    "assets/audio/sfx/layer_egypt.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "layer_meso": {
+   "files": [
+    "assets/audio/sfx/layer_meso.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_finisher_hit": {
+   "files": [
+    "assets/audio/sfx/chain_finisher_hit.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_intro_roar": {
+   "files": [
+    "assets/audio/sfx/boss_intro_roar.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_telegraph_warn": {
+   "files": [
+    "assets/audio/sfx/boss_telegraph_warn.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_telegraph_charge": {
+   "files": [
+    "assets/audio/sfx/boss_telegraph_charge.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_heavy_impact": {
+   "files": [
+    "assets/audio/sfx/boss_heavy_impact_1.ogg",
+    "assets/audio/sfx/boss_heavy_impact_2.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_phase_change": {
+   "files": [
+    "assets/audio/sfx/boss_phase_change.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_enrage": {
+   "files": [
+    "assets/audio/sfx/boss_enrage.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "boss_defeat": {
+   "files": [
+    "assets/audio/sfx/boss_defeat.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "raid_start": {
+   "files": [
+    "assets/audio/sfx/raid_start.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.76,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "stage_start_horn": {
+   "files": [
+    "assets/audio/sfx/stage_start_horn.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "pet_skill": {
+   "files": [
+    "assets/audio/sfx/pet_skill.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "cs_rune_circle": {
+   "files": [
+    "assets/audio/sfx/cs_rune_circle.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_motes_swirl": {
+   "files": [
+    "assets/audio/sfx/cs_motes_swirl.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_orb_charge": {
+   "files": [
+    "assets/audio/sfx/cs_orb_charge.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_pillar_launch": {
+   "files": [
+    "assets/audio/sfx/cs_pillar_launch.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.479,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_storm_gather": {
+   "files": [
+    "assets/audio/sfx/cs_storm_gather.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_void_drone": {
+   "files": [
+    "assets/audio/sfx/cs_void_drone.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_colour_drain": {
+   "files": [
+    "assets/audio/sfx/cs_colour_drain.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.798,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_void_pulse": {
+   "files": [
+    "assets/audio/sfx/cs_void_pulse.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_clock_appear": {
+   "files": [
+    "assets/audio/sfx/cs_clock_appear.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_gears_grind": {
+   "files": [
+    "assets/audio/sfx/cs_gears_grind.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.989,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_rewind_whir": {
+   "files": [
+    "assets/audio/sfx/cs_rewind_whir.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_clock_tremble": {
+   "files": [
+    "assets/audio/sfx/cs_clock_tremble.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_glass_tinkle": {
+   "files": [
+    "assets/audio/sfx/cs_glass_tinkle.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_shards_fly": {
+   "files": [
+    "assets/audio/sfx/cs_shards_fly.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_void_swirl": {
+   "files": [
+    "assets/audio/sfx/cs_void_swirl.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.436,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_eyes_flare": {
+   "files": [
+    "assets/audio/sfx/cs_eyes_flare.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_focus_rush": {
+   "files": [
+    "assets/audio/sfx/cs_focus_rush.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_cut_sizzle": {
+   "files": [
+    "assets/audio/sfx/cs_cut_sizzle.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_light_pour": {
+   "files": [
+    "assets/audio/sfx/cs_light_pour.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.403,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_dark_aura": {
+   "files": [
+    "assets/audio/sfx/cs_dark_aura.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "cs_debris_rise": {
+   "files": [
+    "assets/audio/sfx/cs_debris_rise.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.963,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_shield_wall": {
+   "files": [
+    "assets/audio/sfx/sig_shield_wall.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.157,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_trojan_horse": {
+   "files": [
+    "assets/audio/sfx/sig_trojan_horse.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_nemea_club": {
+   "files": [
+    "assets/audio/sfx/sig_nemea_club.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.964,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_gorgoneion": {
+   "files": [
+    "assets/audio/sfx/sig_gorgoneion.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_aegis_thunder": {
+   "files": [
+    "assets/audio/sfx/sig_aegis_thunder.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_scythe_ages": {
+   "files": [
+    "assets/audio/sfx/sig_scythe_ages.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.418,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_winged_dash": {
+   "files": [
+    "assets/audio/sfx/sig_winged_dash.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.961,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_medusa_head": {
+   "files": [
+    "assets/audio/sfx/sig_medusa_head.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_ragnarok_prophecy": {
+   "files": [
+    "assets/audio/sfx/sig_ragnarok_prophecy.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_shield_charge": {
+   "files": [
+    "assets/audio/sfx/sig_shield_charge.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.837,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_einherjar_charge": {
+   "files": [
+    "assets/audio/sfx/sig_einherjar_charge.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_gram_slash": {
+   "files": [
+    "assets/audio/sfx/sig_gram_slash.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_valkyrie_ride": {
+   "files": [
+    "assets/audio/sfx/sig_valkyrie_ride.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_mjolnir_throw": {
+   "files": [
+    "assets/audio/sfx/sig_mjolnir_throw.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_loki_illusion": {
+   "files": [
+    "assets/audio/sfx/sig_loki_illusion.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_ice_spikes": {
+   "files": [
+    "assets/audio/sfx/sig_ice_spikes.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_arrow_rain": {
+   "files": [
+    "assets/audio/sfx/sig_arrow_rain.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.018,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_sun_arrows": {
+   "files": [
+    "assets/audio/sfx/sig_sun_arrows.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_book_thoth": {
+   "files": [
+    "assets/audio/sfx/sig_book_thoth.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.432,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_sand_riddle": {
+   "files": [
+    "assets/audio/sfx/sig_sand_riddle.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_anubis_scales": {
+   "files": [
+    "assets/audio/sfx/sig_anubis_scales.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_sun_disc": {
+   "files": [
+    "assets/audio/sfx/sig_sun_disc.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_serpent_jaw": {
+   "files": [
+    "assets/audio/sfx/sig_serpent_jaw.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_hymn_inanna": {
+   "files": [
+    "assets/audio/sfx/sig_hymn_inanna.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_bull_throw": {
+   "files": [
+    "assets/audio/sfx/sig_bull_throw.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_humbaba_axe": {
+   "files": [
+    "assets/audio/sfx/sig_humbaba_axe.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.951,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_walls_uruk": {
+   "files": [
+    "assets/audio/sfx/sig_walls_uruk.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_star_portal": {
+   "files": [
+    "assets/audio/sfx/sig_star_portal.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_four_winds": {
+   "files": [
+    "assets/audio/sfx/sig_four_winds.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_tidal_wave": {
+   "files": [
+    "assets/audio/sfx/sig_tidal_wave.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_pet_scarab": {
+   "files": [
+    "assets/audio/sfx/sig_pet_scarab.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_pet_ravens": {
+   "files": [
+    "assets/audio/sfx/sig_pet_ravens.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_pet_pegasus": {
+   "files": [
+    "assets/audio/sfx/sig_pet_pegasus.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_pet_cerberus": {
+   "files": [
+    "assets/audio/sfx/sig_pet_cerberus.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 0.914,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_pet_sleipnir": {
+   "files": [
+    "assets/audio/sfx/sig_pet_sleipnir.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_pet_bennu": {
+   "files": [
+    "assets/audio/sfx/sig_pet_bennu.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 0.93,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_medusa_gaze": {
+   "files": [
+    "assets/audio/sfx/sig_boss_medusa_gaze.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_devour_time": {
+   "files": [
+    "assets/audio/sfx/sig_boss_devour_time.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_titans_climb": {
+   "files": [
+    "assets/audio/sfx/sig_boss_titans_climb.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.479,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_fenrir": {
+   "files": [
+    "assets/audio/sfx/sig_boss_fenrir.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_snowstorm": {
+   "files": [
+    "assets/audio/sfx/sig_boss_snowstorm.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_death_roll": {
+   "files": [
+    "assets/audio/sfx/sig_boss_death_roll.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.103,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_eclipse": {
+   "files": [
+    "assets/audio/sfx/sig_boss_eclipse.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_radiance_break": {
+   "files": [
+    "assets/audio/sfx/sig_boss_radiance_break.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_chaos_spawn": {
+   "files": [
+    "assets/audio/sfx/sig_boss_chaos_spawn.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.2,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_storm_front": {
+   "files": [
+    "assets/audio/sfx/sig_boss_storm_front.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 2.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_boss_bull_charge": {
+   "files": [
+    "assets/audio/sfx/sig_boss_bull_charge.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.48,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_elite_enrage": {
+   "files": [
+    "assets/audio/sfx/sig_elite_enrage.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_elite_guard": {
+   "files": [
+    "assets/audio/sfx/sig_elite_guard.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_elite_rally": {
+   "files": [
+    "assets/audio/sfx/sig_elite_rally.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_elite_venom": {
+   "files": [
+    "assets/audio/sfx/sig_elite_venom.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_hammer_return": {
+   "files": [
+    "assets/audio/sfx/sig_hammer_return.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.8,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_labor_stack": {
+   "files": [
+    "assets/audio/sfx/sig_labor_stack.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_mother_spawn": {
+   "files": [
+    "assets/audio/sfx/sig_mother_spawn.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 1.0,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "sig_mirror_block": {
+   "files": [
+    "assets/audio/sfx/sig_mirror_block.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.6,
+   "source": "ElevenLabs sound effects",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "badge_dot": {
+   "files": [
+    "assets/audio/sfx/badge_dot.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.048,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_confirm_hold": {
+   "files": [
+    "assets/audio/sfx/ui_confirm_hold.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.9,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "quest_complete": {
+   "files": [
+    "assets/audio/sfx/quest_complete.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.663,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "currency_end": {
+   "files": [
+    "assets/audio/sfx/currency_end.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.513,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_toggle_off": {
+   "files": [
+    "assets/audio/sfx/ui_toggle_off.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.088,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_batch_summary": {
+   "files": [
+    "assets/audio/sfx/summon_batch_summary.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.6,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_popup": {
+   "files": [
+    "assets/audio/sfx/ui_popup.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.364,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "purchase_ok": {
+   "files": [
+    "assets/audio/sfx/purchase_ok.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.495,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "currency_tick": {
+   "files": [
+    "assets/audio/sfx/currency_tick.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.023,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_error": {
+   "files": [
+    "assets/audio/sfx/ui_error.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.24,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_back": {
+   "files": [
+    "assets/audio/sfx/ui_back.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.056,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "wave_clear": {
+   "files": [
+    "assets/audio/sfx/wave_clear.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.495,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "blessing_land_1": {
+   "files": [
+    "assets/audio/sfx/blessing_land_1.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.41,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "blessing_land_3": {
+   "files": [
+    "assets/audio/sfx/blessing_land_3.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.532,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_close": {
+   "files": [
+    "assets/audio/sfx/ui_close.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.099,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "blessing_land_2": {
+   "files": [
+    "assets/audio/sfx/blessing_land_2.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.462,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "market_sold": {
+   "files": [
+    "assets/audio/sfx/market_sold.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.56,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_open": {
+   "files": [
+    "assets/audio/sfx/ui_open.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.119,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_skip": {
+   "files": [
+    "assets/audio/sfx/summon_skip.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 60,
+   "seconds": 0.118,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "login_day7": {
+   "files": [
+    "assets/audio/sfx/login_day7.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.885,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "login_stamp": {
+   "files": [
+    "assets/audio/sfx/login_stamp.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.156,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "hit_flesh": {
+   "files": [
+    "assets/audio/sfx/hit_flesh.ogg"
+   ],
+   "mix_class": "combat",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 40,
+   "seconds": 0.077,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.03,
+   "gain_jitter_db": 1.5
+  },
+  "blessing_land_5": {
+   "files": [
+    "assets/audio/sfx/blessing_land_5.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.778,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "coin_pickup": {
+   "files": [
+    "assets/audio/sfx/coin_pickup.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.208,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "raid_end": {
+   "files": [
+    "assets/audio/sfx/raid_end.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.7,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "blessing_land_4": {
+   "files": [
+    "assets/audio/sfx/blessing_land_4.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.635,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "gear_ascend": {
+   "files": [
+    "assets/audio/sfx/gear_ascend.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.907,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_tap": {
+   "files": [
+    "assets/audio/sfx/ui_tap.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.032,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "pet_level": {
+   "files": [
+    "assets/audio/sfx/pet_level.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 3,
+   "max_instances": 3,
+   "retrigger_ms": 0,
+   "seconds": 0.547,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "unlock": {
+   "files": [
+    "assets/audio/sfx/unlock.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.531,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_toggle_on": {
+   "files": [
+    "assets/audio/sfx/ui_toggle_on.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.088,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_scroll_tick": {
+   "files": [
+    "assets/audio/sfx/ui_scroll_tick.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.013,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "market_listed": {
+   "files": [
+    "assets/audio/sfx/market_listed.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.435,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "node_select": {
+   "files": [
+    "assets/audio/sfx/node_select.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.335,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "summon_auto_tick": {
+   "files": [
+    "assets/audio/sfx/summon_auto_tick.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 60,
+   "seconds": 0.027,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "pass_tier_up": {
+   "files": [
+    "assets/audio/sfx/pass_tier_up.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.606,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_tab": {
+   "files": [
+    "assets/audio/sfx/ui_tab.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.062,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "notification": {
+   "files": [
+    "assets/audio/sfx/notification.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.484,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_link_5": {
+   "files": [
+    "assets/audio/sfx/chain_link_5.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.422,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "achievement": {
+   "files": [
+    "assets/audio/sfx/achievement.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.98,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "raid_timer_beep": {
+   "files": [
+    "assets/audio/sfx/raid_timer_beep.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 0,
+   "max_instances": 1,
+   "retrigger_ms": 60,
+   "seconds": 0.06,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_insufficient": {
+   "files": [
+    "assets/audio/sfx/ui_insufficient.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.279,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_link_4": {
+   "files": [
+    "assets/audio/sfx/chain_link_4.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.422,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "reward_small": {
+   "files": [
+    "assets/audio/sfx/reward_small.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.383,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_text_tick": {
+   "files": [
+    "assets/audio/sfx/ui_text_tick.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.018,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_link_6": {
+   "files": [
+    "assets/audio/sfx/chain_link_6.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.422,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "speed_toggle": {
+   "files": [
+    "assets/audio/sfx/speed_toggle.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.098,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "reward_big": {
+   "files": [
+    "assets/audio/sfx/reward_big.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.666,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "auto_toggle": {
+   "files": [
+    "assets/audio/sfx/auto_toggle.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.103,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_link_3": {
+   "files": [
+    "assets/audio/sfx/chain_link_3.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.422,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "level_up": {
+   "files": [
+    "assets/audio/sfx/level_up.ogg"
+   ],
+   "mix_class": "reward",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 0,
+   "seconds": 0.689,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "ui_panel_advance": {
+   "files": [
+    "assets/audio/sfx/ui_panel_advance.ogg"
+   ],
+   "mix_class": "ui",
+   "priority": 2,
+   "max_instances": 2,
+   "retrigger_ms": 60,
+   "seconds": 0.077,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_link_2": {
+   "files": [
+    "assets/audio/sfx/chain_link_2.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.422,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  },
+  "chain_link_1": {
+   "files": [
+    "assets/audio/sfx/chain_link_1.ogg"
+   ],
+   "mix_class": "signature",
+   "priority": 1,
+   "max_instances": 1,
+   "retrigger_ms": 0,
+   "seconds": 0.422,
+   "source": "synthesised: art/tools/audio/sfx_synth.py",
+   "pitch_jitter": 0.0,
+   "gain_jitter_db": 0.0
+  }
+ }
+}

@@ -1,0 +1,651 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-apep-eclipse 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 1.png",
+   "frame": {
+    "x": 337,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 2.png",
+   "frame": {
+    "x": 674,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 3.png",
+   "frame": {
+    "x": 1011,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 4.png",
+   "frame": {
+    "x": 1348,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 5.png",
+   "frame": {
+    "x": 0,
+    "y": 351,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 6.png",
+   "frame": {
+    "x": 337,
+    "y": 351,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 7.png",
+   "frame": {
+    "x": 674,
+    "y": 351,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 8.png",
+   "frame": {
+    "x": 1011,
+    "y": 351,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 9.png",
+   "frame": {
+    "x": 1348,
+    "y": 351,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 10.png",
+   "frame": {
+    "x": 0,
+    "y": 702,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 11.png",
+   "frame": {
+    "x": 337,
+    "y": 702,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 12.png",
+   "frame": {
+    "x": 674,
+    "y": 702,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 13.png",
+   "frame": {
+    "x": 1011,
+    "y": 702,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 14.png",
+   "frame": {
+    "x": 1348,
+    "y": 702,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 15.png",
+   "frame": {
+    "x": 0,
+    "y": 1053,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 16.png",
+   "frame": {
+    "x": 337,
+    "y": 1053,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 17.png",
+   "frame": {
+    "x": 674,
+    "y": 1053,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 18.png",
+   "frame": {
+    "x": 1011,
+    "y": 1053,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 19.png",
+   "frame": {
+    "x": 1348,
+    "y": 1053,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 20.png",
+   "frame": {
+    "x": 0,
+    "y": 1404,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 21.png",
+   "frame": {
+    "x": 337,
+    "y": 1404,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 22.png",
+   "frame": {
+    "x": 674,
+    "y": 1404,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-apep-eclipse 23.png",
+   "frame": {
+    "x": 1011,
+    "y": 1404,
+    "w": 337,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 337,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 337,
+    "h": 351
+   },
+   "pivot": {
+    "x": 0.6676557863501483,
+    "y": 0.9173789173789174
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-apep-eclipse.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1685,
+   "h": 1755
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 225,
+   "y": 322
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-apep-eclipse",
+    "from": 0,
+    "to": 23,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3862 @@
+{
+ "$schema": "schemas/units.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat-balance.md §9, GDD §5.3",
+ "units": [
+  {
+   "id": "hoplite",
+   "name_key": "unit.hoplite.name",
+   "pantheon": "greek",
+   "tier": 1,
+   "roles": [
+    "guardian"
+   ],
+   "element": "flame",
+   "tweak": {
+    "def": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "hoplite.basic",
+     "kind": "basic",
+     "name_key": "skill.hoplite.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "melee_hoplite"
+    },
+    "passives": [
+     {
+      "id": "hoplite.phalanx",
+      "kind": "passive",
+      "name_key": "skill.hoplite.phalanx.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "def",
+        "pct": 10,
+        "condition": {
+         "per_ally": {
+          "row": "front",
+          "any_of": {
+           "pantheon": "greek",
+           "role": "guardian"
+          }
+         },
+         "max_pct": 20
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "hoplite.ult",
+     "kind": "ultimate",
+     "name_key": "skill.hoplite.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 4
+      },
+      {
+       "type": "shield",
+       "target": "ally.front_row",
+       "pct": 15,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_shield_wall"
+    }
+   },
+   "line": "hoplite",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "hoplite_champion",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_hoplite.png",
+    "shiny_sprite": "units/unit_hoplite_shiny.png",
+    "face": [
+     73,
+     49
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "hoplite_champion",
+   "name_key": "unit.hoplite_champion.name",
+   "pantheon": "greek",
+   "tier": 2,
+   "roles": [
+    "guardian"
+   ],
+   "element": "flame",
+   "tweak": {
+    "def": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "hoplite_champion.basic",
+     "kind": "basic",
+     "name_key": "skill.hoplite_champion.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "melee_hoplite"
+    },
+    "passives": [
+     {
+      "id": "hoplite.phalanx",
+      "kind": "passive",
+      "name_key": "skill.hoplite.phalanx.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "def",
+        "pct": 10,
+        "condition": {
+         "per_ally": {
+          "row": "front",
+          "any_of": {
+           "pantheon": "greek",
+           "role": "guardian"
+          }
+         },
+         "max_pct": 20
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "hoplite_champion.hold_line",
+      "kind": "passive",
+      "name_key": "skill.hoplite_champion.hold_line.name",
+      "effects": [
+       {
+        "type": "shield",
+        "target": "self",
+        "pct": 25,
+        "source": "self.max_hp"
+       }
+      ],
+      "trigger": {
+       "on": "self_hp_below",
+       "threshold": 0.3,
+       "once_per": "run"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "hoplite_champion.ult",
+     "kind": "ultimate",
+     "name_key": "skill.hoplite_champion.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 5
+      },
+      {
+       "type": "shield",
+       "target": "ally.front_row",
+       "pct": 20,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_shield_wall_champion"
+    }
+   },
+   "line": "hoplite",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": "hoplite_colossus",
+   "evolved_from": "hoplite",
+   "art": {
+    "sprite": "units/unit_hoplite_champion.png",
+    "shiny_sprite": "units/unit_hoplite_champion_shiny.png",
+    "face": [
+     72,
+     46
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "odysseus",
+   "name_key": "unit.odysseus.name",
+   "pantheon": "greek",
+   "tier": 2,
+   "roles": [
+    "support"
+   ],
+   "element": "tide",
+   "tweak": {
+    "spd": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "odysseus.basic",
+     "kind": "basic",
+     "name_key": "skill.odysseus.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "highest_atk",
+       "pct": 80
+      }
+     ],
+     "vfx": "proj_arrow"
+    },
+    "passives": [
+     {
+      "id": "odysseus.cunning",
+      "kind": "passive",
+      "name_key": "skill.odysseus.cunning.name",
+      "effects": [
+       {
+        "type": "energy",
+        "target": "ally.all",
+        "n": 20
+       }
+      ],
+      "trigger": {
+       "on": "run_start"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "odysseus.ult",
+     "kind": "ultimate",
+     "name_key": "skill.odysseus.ult.name",
+     "effects": [
+      {
+       "type": "energy",
+       "target": "ally.all",
+       "n": 30
+      },
+      {
+       "type": "buff",
+       "target": "ally.all",
+       "stat": "atk",
+       "pct": 15,
+       "s": 5
+      }
+     ],
+     "vfx": "ult_trojan_horse"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_odysseus.png",
+    "shiny_sprite": "units/unit_odysseus_shiny.png",
+    "face": [
+     68,
+     45
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "heracles",
+   "name_key": "unit.heracles.name",
+   "pantheon": "greek",
+   "tier": 3,
+   "roles": [
+    "striker",
+    "guardian"
+   ],
+   "element": "flame",
+   "tweak": {
+    "hp": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "heracles.basic",
+     "kind": "basic",
+     "name_key": "skill.heracles.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 120
+      }
+     ],
+     "vfx": "melee_heracles"
+    },
+    "passives": [
+     {
+      "id": "heracles.labors",
+      "kind": "passive",
+      "name_key": "skill.heracles.labors.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "atk",
+        "pct": 2,
+        "scope": "run",
+        "max_stacks": 12
+       }
+      ],
+      "trigger": {
+       "on": "kill"
+      },
+      "vfx": "proc_labor_stack"
+     }
+    ],
+    "ultimate": {
+     "id": "heracles.ult",
+     "kind": "ultimate",
+     "name_key": "skill.heracles.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 380
+      },
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 2
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 10,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_club_nemea"
+    }
+   },
+   "line": "heracles",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "heracles_ascended",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_heracles.png",
+    "shiny_sprite": "units/unit_heracles_shiny.png",
+    "face": [
+     74,
+     50
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "hoplite_colossus",
+   "name_key": "unit.hoplite_colossus.name",
+   "pantheon": "greek",
+   "tier": 3,
+   "roles": [
+    "guardian"
+   ],
+   "element": "flame",
+   "tweak": {
+    "def": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "hoplite_colossus.basic",
+     "kind": "basic",
+     "name_key": "skill.hoplite_colossus.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "melee_hoplite"
+    },
+    "passives": [
+     {
+      "id": "hoplite.phalanx",
+      "kind": "passive",
+      "name_key": "skill.hoplite.phalanx.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "def",
+        "pct": 10,
+        "condition": {
+         "per_ally": {
+          "row": "front",
+          "any_of": {
+           "pantheon": "greek",
+           "role": "guardian"
+          }
+         },
+         "max_pct": 20
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "hoplite_colossus.bronze_body",
+      "kind": "passive",
+      "name_key": "skill.hoplite_colossus.bronze_body.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "damage_taken_reduction",
+        "pct": 10,
+        "condition": {
+         "attacker_is": "boss"
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "hoplite_colossus.ult",
+     "kind": "ultimate",
+     "name_key": "skill.hoplite_colossus.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 5
+      },
+      {
+       "type": "shield",
+       "target": "ally.front_row",
+       "pct": 20,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "stun",
+       "target": "front",
+       "s": 1.5
+      }
+     ],
+     "vfx": "ult_shield_wall_colossus"
+    }
+   },
+   "line": "hoplite",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "hoplite_champion",
+   "art": {
+    "sprite": "units/unit_hoplite_colossus.png",
+    "shiny_sprite": "units/unit_hoplite_colossus_shiny.png",
+    "face": [
+     71,
+     46
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "perseus",
+   "name_key": "unit.perseus.name",
+   "pantheon": "greek",
+   "tier": 3,
+   "roles": [
+    "striker"
+   ],
+   "element": "divine",
+   "tweak": {
+    "spd": 0.1
+   },
+   "pool": "event",
+   "skills": {
+    "basic": {
+     "id": "perseus.basic",
+     "kind": "basic",
+     "name_key": "skill.perseus.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 115
+      }
+     ],
+     "vfx": "melee_perseus"
+    },
+    "passives": [
+     {
+      "id": "perseus.mirror",
+      "kind": "passive",
+      "name_key": "skill.perseus.mirror.name",
+      "effects": [
+       {
+        "type": "block_control",
+        "target": "self",
+        "statuses": [
+         "stun",
+         "freeze",
+         "petrify"
+        ],
+        "n": 1,
+        "per": "wave"
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      },
+      "vfx": "proc_mirror_block"
+     }
+    ],
+    "ultimate": {
+     "id": "perseus.ult",
+     "kind": "ultimate",
+     "name_key": "skill.perseus.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 360
+      },
+      {
+       "type": "overflow",
+       "target": "next_lowest_hp",
+       "pct": 50,
+       "condition": {
+        "target_dies": true
+       }
+      }
+     ],
+     "vfx": "ult_wings_hermes"
+    }
+   },
+   "line": "perseus",
+   "event": "trials_of_olympus",
+   "summonable": false,
+   "evolved": false,
+   "evolves_to": "perseus_slayer",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_perseus.png",
+    "shiny_sprite": "units/unit_perseus_shiny.png",
+    "face": [
+     70,
+     51
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "athena",
+   "name_key": "unit.athena.name",
+   "pantheon": "greek",
+   "tier": 4,
+   "roles": [
+    "guardian"
+   ],
+   "element": "divine",
+   "tweak": {
+    "atk": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "athena.basic",
+     "kind": "basic",
+     "name_key": "skill.athena.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "melee_athena"
+    },
+    "passives": [
+     {
+      "id": "athena.aegis",
+      "kind": "passive",
+      "name_key": "skill.athena.aegis.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.back_row",
+        "stat": "damage_taken_reduction",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "athena.ult",
+     "kind": "ultimate",
+     "name_key": "skill.athena.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 4
+      },
+      {
+       "type": "shield",
+       "target": "ally.all",
+       "pct": 20,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "stun",
+       "target": "front_row",
+       "s": 1
+      }
+     ],
+     "vfx": "ult_gorgoneion"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_athena.png",
+    "shiny_sprite": "units/unit_athena_shiny.png",
+    "face": [
+     67,
+     49
+    ],
+    "showcase": "units/unit_athena_256.png",
+    "shiny_showcase": "units/unit_athena_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "bg": "bg_othrys_a",
+    "signature_vfx": "ult_gorgoneion",
+    "eye_band": [
+     98,
+     88,
+     198,
+     116
+    ],
+    "eye_glint": [
+     140,
+     105
+    ],
+    "eyes_source": "derived_from_face"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "heracles_ascended",
+   "name_key": "unit.heracles_ascended.name",
+   "pantheon": "greek",
+   "tier": 4,
+   "roles": [
+    "striker",
+    "guardian"
+   ],
+   "element": "flame",
+   "tweak": {
+    "hp": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "heracles_ascended.basic",
+     "kind": "basic",
+     "name_key": "skill.heracles_ascended.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 120
+      }
+     ],
+     "vfx": "melee_heracles"
+    },
+    "passives": [
+     {
+      "id": "heracles.labors",
+      "kind": "passive",
+      "name_key": "skill.heracles.labors.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "atk",
+        "pct": 2,
+        "scope": "run",
+        "max_stacks": 12
+       }
+      ],
+      "trigger": {
+       "on": "kill"
+      },
+      "vfx": "proc_labor_stack"
+     },
+     {
+      "id": "heracles_ascended.apotheosis",
+      "kind": "passive",
+      "name_key": "skill.heracles_ascended.apotheosis.name",
+      "effects": [
+       {
+        "type": "immune",
+        "target": "self",
+        "statuses": [
+         "stun"
+        ]
+       },
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "hp",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "heracles_ascended.ult",
+     "kind": "ultimate",
+     "name_key": "skill.heracles_ascended.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 450
+      },
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 2
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 10,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "splash",
+       "target": "adjacent",
+       "pct": 50
+      }
+     ],
+     "vfx": "ult_club_nemea_ascended"
+    }
+   },
+   "line": "heracles",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "heracles",
+   "art": {
+    "sprite": "units/unit_heracles_ascended.png",
+    "shiny_sprite": "units/unit_heracles_ascended_shiny.png",
+    "face": [
+     73,
+     55
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "perseus_slayer",
+   "name_key": "unit.perseus_slayer.name",
+   "pantheon": "greek",
+   "tier": 4,
+   "roles": [
+    "striker"
+   ],
+   "element": "divine",
+   "tweak": {
+    "spd": 0.1
+   },
+   "pool": "event",
+   "skills": {
+    "basic": {
+     "id": "perseus_slayer.basic",
+     "kind": "basic",
+     "name_key": "skill.perseus_slayer.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 115
+      }
+     ],
+     "vfx": "melee_perseus"
+    },
+    "passives": [
+     {
+      "id": "perseus.mirror",
+      "kind": "passive",
+      "name_key": "skill.perseus.mirror.name",
+      "effects": [
+       {
+        "type": "block_control",
+        "target": "self",
+        "statuses": [
+         "stun",
+         "freeze",
+         "petrify"
+        ],
+        "n": 1,
+        "per": "wave"
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      },
+      "vfx": "proc_mirror_block"
+     },
+     {
+      "id": "perseus_slayer.stone_stare",
+      "kind": "passive",
+      "name_key": "skill.perseus_slayer.stone_stare.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "damage_dealt",
+        "pct": 20,
+        "condition": {
+         "target_status_any": [
+          "stun",
+          "petrify"
+         ]
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "perseus_slayer.ult",
+     "kind": "ultimate",
+     "name_key": "skill.perseus_slayer.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 300
+      },
+      {
+       "type": "petrify",
+       "target": "front_row",
+       "s": 2,
+       "boss_s": 1
+      }
+     ],
+     "vfx": "ult_medusa_gaze"
+    }
+   },
+   "line": "perseus",
+   "event": "trials_of_olympus",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "perseus",
+   "art": {
+    "sprite": "units/unit_perseus_slayer.png",
+    "shiny_sprite": "units/unit_perseus_slayer_shiny.png",
+    "face": [
+     68,
+     52
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "zeus",
+   "name_key": "unit.zeus.name",
+   "pantheon": "greek",
+   "tier": 4,
+   "roles": [
+    "mystic"
+   ],
+   "element": "storm",
+   "tweak": {
+    "atk": 0.1,
+    "hp": -0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "zeus.basic",
+     "kind": "basic",
+     "name_key": "skill.zeus.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "random",
+       "pct": 110
+      }
+     ],
+     "vfx": "proj_zeus_bolt"
+    },
+    "passives": [
+     {
+      "id": "zeus.thunderer",
+      "kind": "passive",
+      "name_key": "skill.zeus.thunderer.name",
+      "effects": [
+       {
+        "type": "chain",
+        "target": "chain_next",
+        "n": 1,
+        "pct": 50,
+        "chance": 20
+       }
+      ],
+      "trigger": {
+       "on": "basic_hit"
+      },
+      "vfx": "proc_zeus_chain"
+     }
+    ],
+    "ultimate": {
+     "id": "zeus.ult",
+     "kind": "ultimate",
+     "name_key": "skill.zeus.ult.name",
+     "effects": [
+      {
+       "type": "chain",
+       "target": "chain",
+       "n": 4,
+       "pct": 260
+      },
+      {
+       "type": "stun",
+       "target": "chain_first",
+       "s": 1
+      }
+     ],
+     "vfx": "ult_aegis_storm"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_zeus.png",
+    "shiny_sprite": "units/unit_zeus_shiny.png",
+    "face": [
+     72,
+     48
+    ],
+    "showcase": "units/unit_zeus_256.png",
+    "shiny_showcase": "units/unit_zeus_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "eye_band": [
+     108,
+     86,
+     208,
+     114
+    ],
+    "eye_glint": [
+     150,
+     103
+    ],
+    "bg": "bg_othrys_b",
+    "signature_vfx": "ult_aegis_storm",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "kronos",
+   "name_key": "unit.kronos.name",
+   "pantheon": "greek",
+   "tier": 5,
+   "roles": [
+    "mystic"
+   ],
+   "element": "abyss",
+   "tweak": {
+    "hp": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "kronos.basic",
+     "kind": "basic",
+     "name_key": "skill.kronos.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "back_most",
+       "pct": 120
+      }
+     ],
+     "vfx": "proj_kronos_sand"
+    },
+    "passives": [
+     {
+      "id": "kronos.devourer",
+      "kind": "passive",
+      "name_key": "skill.kronos.devourer.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "enemy.all",
+        "stat": "enemy_charge_rate",
+        "pct": -20,
+        "boss_pct": -10
+       },
+       {
+        "type": "passive_stat",
+        "target": "ally.all",
+        "stat": "spd",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      },
+      "vfx": "proc_clock_tick"
+     }
+    ],
+    "ultimate": {
+     "id": "kronos.ult",
+     "kind": "ultimate",
+     "name_key": "skill.kronos.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 300
+      },
+      {
+       "type": "slow",
+       "target": "all",
+       "pct": 30,
+       "s": 4
+      },
+      {
+       "type": "energy_set",
+       "target": "ally.least_energy",
+       "n": 50
+      }
+     ],
+     "vfx": "ult_scythe_ages"
+    }
+   },
+   "unlock": {
+    "boss": "kronos_boss"
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_kronos.png",
+    "shiny_sprite": "units/unit_kronos_shiny.png",
+    "face": [
+     71,
+     48
+    ],
+    "showcase": "units/unit_kronos_256.png",
+    "shiny_showcase": "units/unit_kronos_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "primordial",
+    "eye_band": [
+     95,
+     84,
+     205,
+     108
+    ],
+    "eye_glow": [
+     128,
+     91,
+     170,
+     102
+    ],
+    "bg": "bg_othrys_boss",
+    "signature_vfx": "ult_scythe_ages",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "shieldmaiden",
+   "name_key": "unit.shieldmaiden.name",
+   "pantheon": "norse",
+   "tier": 1,
+   "roles": [
+    "guardian"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "shieldmaiden.basic",
+     "kind": "basic",
+     "name_key": "skill.shieldmaiden.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "melee_shieldmaiden"
+    },
+    "passives": [
+     {
+      "id": "shieldmaiden.linden",
+      "kind": "passive",
+      "name_key": "skill.shieldmaiden.linden.name",
+      "effects": [
+       {
+        "type": "every_n",
+        "n": 4,
+        "action": "hit_taken",
+        "effect": {
+         "type": "passive_stat",
+         "target": "self",
+         "stat": "damage_taken_reduction",
+         "pct": 40,
+         "scope": "that_hit"
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "shieldmaiden.ult",
+     "kind": "ultimate",
+     "name_key": "skill.shieldmaiden.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 200
+      },
+      {
+       "type": "stun",
+       "target": "front",
+       "s": 1
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 15,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_shield_charge"
+    }
+   },
+   "line": "shieldmaiden",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "shieldmaiden_jarl",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_shieldmaiden.png",
+    "shiny_sprite": "units/unit_shieldmaiden_shiny.png",
+    "face": [
+     70,
+     52
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "shieldmaiden_jarl",
+   "name_key": "unit.shieldmaiden_jarl.name",
+   "pantheon": "norse",
+   "tier": 2,
+   "roles": [
+    "guardian"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "shieldmaiden_jarl.basic",
+     "kind": "basic",
+     "name_key": "skill.shieldmaiden_jarl.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "melee_shieldmaiden"
+    },
+    "passives": [
+     {
+      "id": "shieldmaiden.linden",
+      "kind": "passive",
+      "name_key": "skill.shieldmaiden.linden.name",
+      "effects": [
+       {
+        "type": "every_n",
+        "n": 4,
+        "action": "hit_taken",
+        "effect": {
+         "type": "passive_stat",
+         "target": "self",
+         "stat": "damage_taken_reduction",
+         "pct": 40,
+         "scope": "that_hit"
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "shieldmaiden_jarl.brothers",
+      "kind": "passive",
+      "name_key": "skill.shieldmaiden_jarl.brothers.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.adjacent",
+        "stat": "def",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "shieldmaiden_jarl.ult",
+     "kind": "ultimate",
+     "name_key": "skill.shieldmaiden_jarl.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 200
+      },
+      {
+       "type": "stun",
+       "target": "front",
+       "s": 1.5
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 20,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_shield_charge"
+    }
+   },
+   "line": "shieldmaiden",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": "shieldmaiden_warlord",
+   "evolved_from": "shieldmaiden",
+   "art": {
+    "sprite": "units/unit_shieldmaiden_jarl.png",
+    "shiny_sprite": "units/unit_shieldmaiden_jarl_shiny.png",
+    "face": [
+     72,
+     50
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "sigurd",
+   "name_key": "unit.sigurd.name",
+   "pantheon": "norse",
+   "tier": 2,
+   "roles": [
+    "striker"
+   ],
+   "element": "storm",
+   "tweak": {
+    "atk": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "sigurd.basic",
+     "kind": "basic",
+     "name_key": "skill.sigurd.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 115
+      }
+     ],
+     "vfx": "melee_sigurd"
+    },
+    "passives": [
+     {
+      "id": "sigurd.dragon_blood",
+      "kind": "passive",
+      "name_key": "skill.sigurd.dragon_blood.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "damage_vs_elite_boss",
+        "pct": 15
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      },
+      "vfx": "fx_gram_glow"
+     }
+    ],
+    "ultimate": {
+     "id": "sigurd.ult",
+     "kind": "ultimate",
+     "name_key": "skill.sigurd.ult.name",
+     "effects": [
+      {
+       "type": "damage_ignore_def",
+       "target": "highest_hp",
+       "pct": 350,
+       "ignore": 30
+      }
+     ],
+     "vfx": "ult_gram"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_sigurd.png",
+    "shiny_sprite": "units/unit_sigurd_shiny.png",
+    "face": [
+     79,
+     49
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "shieldmaiden_warlord",
+   "name_key": "unit.shieldmaiden_warlord.name",
+   "pantheon": "norse",
+   "tier": 3,
+   "roles": [
+    "guardian"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "shieldmaiden_warlord.basic",
+     "kind": "basic",
+     "name_key": "skill.shieldmaiden_warlord.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "melee_shieldmaiden"
+    },
+    "passives": [
+     {
+      "id": "shieldmaiden.linden",
+      "kind": "passive",
+      "name_key": "skill.shieldmaiden.linden.name",
+      "effects": [
+       {
+        "type": "every_n",
+        "n": 4,
+        "action": "hit_taken",
+        "effect": {
+         "type": "passive_stat",
+         "target": "self",
+         "stat": "damage_taken_reduction",
+         "pct": 40,
+         "scope": "that_hit"
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "shieldmaiden_warlord.valhalla",
+      "kind": "passive",
+      "name_key": "skill.shieldmaiden_warlord.valhalla.name",
+      "effects": [
+       {
+        "type": "revive",
+        "target": "self",
+        "pct": 40
+       }
+      ],
+      "trigger": {
+       "on": "self_death",
+       "once_per": "run"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "shieldmaiden_warlord.ult",
+     "kind": "ultimate",
+     "name_key": "skill.shieldmaiden_warlord.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front_row",
+       "pct": 200
+      },
+      {
+       "type": "stun",
+       "target": "front",
+       "s": 1.5
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 20,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_einherjar_charge"
+    }
+   },
+   "line": "shieldmaiden",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "shieldmaiden_jarl",
+   "art": {
+    "sprite": "units/unit_shieldmaiden_warlord.png",
+    "shiny_sprite": "units/unit_shieldmaiden_warlord_shiny.png",
+    "face": [
+     70,
+     56
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "valkyrie",
+   "name_key": "unit.valkyrie.name",
+   "pantheon": "norse",
+   "tier": 3,
+   "roles": [
+    "support",
+    "striker"
+   ],
+   "element": "divine",
+   "tweak": {
+    "spd": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "valkyrie.basic",
+     "kind": "basic",
+     "name_key": "skill.valkyrie.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "melee_valkyrie"
+    },
+    "passives": [
+     {
+      "id": "valkyrie.chooser",
+      "kind": "passive",
+      "name_key": "skill.valkyrie.chooser.name",
+      "effects": [
+       {
+        "type": "revive",
+        "target": "ally.first_fallen",
+        "pct": 30
+       }
+      ],
+      "trigger": {
+       "on": "ally_death",
+       "once_per": "run"
+      },
+      "vfx": "fx_revive"
+     }
+    ],
+    "ultimate": {
+     "id": "valkyrie.ult",
+     "kind": "ultimate",
+     "name_key": "skill.valkyrie.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "random_n",
+       "pct": 180,
+       "n": 3
+      },
+      {
+       "type": "heal",
+       "target": "ally.all",
+       "pct": 8,
+       "stat": "target.max_hp"
+      }
+     ],
+     "vfx": "ult_ride_valkyries"
+    }
+   },
+   "line": "valkyrie",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "valkyrie_queen",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_valkyrie.png",
+    "shiny_sprite": "units/unit_valkyrie_shiny.png",
+    "face": [
+     71,
+     52
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "volva",
+   "name_key": "unit.volva.name",
+   "pantheon": "norse",
+   "tier": 3,
+   "roles": [
+    "support"
+   ],
+   "element": "abyss",
+   "tweak": {
+    "energy_gain": 0.1
+   },
+   "pool": "season",
+   "skills": {
+    "basic": {
+     "id": "volva.basic",
+     "kind": "basic",
+     "name_key": "skill.volva.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 90
+      }
+     ],
+     "vfx": "proj_volva_rune"
+    },
+    "passives": [
+     {
+      "id": "volva.seidr",
+      "kind": "passive",
+      "name_key": "skill.volva.seidr.name",
+      "effects": [
+       {
+        "type": "mark",
+        "target": "highest_atk"
+       }
+      ],
+      "trigger": {
+       "on": "wave_start"
+      },
+      "vfx": "st_volva_mark"
+     }
+    ],
+    "ultimate": {
+     "id": "volva.ult",
+     "kind": "ultimate",
+     "name_key": "skill.volva.ult.name",
+     "effects": [
+      {
+       "type": "energy",
+       "target": "ally.all",
+       "n": 25
+      },
+      {
+       "type": "debuff",
+       "target": "all",
+       "stat": "def",
+       "pct": 20,
+       "s": 5
+      },
+      {
+       "type": "silence",
+       "target": "marked",
+       "s": 2
+      }
+     ],
+     "vfx": "ult_prophecy_ragnarok"
+    }
+   },
+   "season": 1,
+   "summonable": false,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_volva.png",
+    "shiny_sprite": "units/unit_volva_shiny.png",
+    "face": [
+     71,
+     43
+    ],
+    "showcase": "units/unit_volva_256.png",
+    "shiny_showcase": "units/unit_volva_256_shiny.png"
+   },
+   "tradable_when": "shiny_paid"
+  },
+  {
+   "id": "loki",
+   "name_key": "unit.loki.name",
+   "pantheon": "norse",
+   "tier": 4,
+   "roles": [
+    "mystic"
+   ],
+   "element": "flame",
+   "tweak": {
+    "spd": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "loki.basic",
+     "kind": "basic",
+     "name_key": "skill.loki.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "random",
+       "pct": 100
+      },
+      {
+       "type": "debuff",
+       "target": "same",
+       "stat": "atk",
+       "pct": 5,
+       "s": 6,
+       "max_stacks": 3
+      }
+     ],
+     "vfx": "proj_loki_dagger"
+    },
+    "passives": [
+     {
+      "id": "loki.shapeshifter",
+      "kind": "passive",
+      "name_key": "skill.loki.shapeshifter.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "dodge",
+        "pct": 15
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      },
+      "vfx": "proc_loki_dodge"
+     }
+    ],
+    "ultimate": {
+     "id": "loki.ult",
+     "kind": "ultimate",
+     "name_key": "skill.loki.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 200
+      },
+      {
+       "type": "debuff",
+       "target": "all",
+       "stat": "atk",
+       "pct": 25,
+       "s": 5
+      },
+      {
+       "type": "debuff",
+       "target": "all",
+       "stat": "def",
+       "pct": 20,
+       "s": 5
+      }
+     ],
+     "vfx": "ult_loki_mischief"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_loki.png",
+    "shiny_sprite": "units/unit_loki_shiny.png",
+    "face": [
+     71,
+     50
+    ],
+    "showcase": "units/unit_loki_256.png",
+    "shiny_showcase": "units/unit_loki_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "eye_band": [
+     101,
+     66,
+     201,
+     94
+    ],
+    "eye_glint": [
+     143,
+     83
+    ],
+    "bg": "bg_ginnungagap_a",
+    "signature_vfx": "ult_loki_mischief",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "thor",
+   "name_key": "unit.thor.name",
+   "pantheon": "norse",
+   "tier": 4,
+   "roles": [
+    "striker"
+   ],
+   "element": "storm",
+   "tweak": {
+    "atk": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "thor.basic",
+     "kind": "basic",
+     "name_key": "skill.thor.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 125
+      }
+     ],
+     "vfx": "melee_thor"
+    },
+    "passives": [
+     {
+      "id": "thor.mjolnir",
+      "kind": "passive",
+      "name_key": "skill.thor.mjolnir.name",
+      "effects": [
+       {
+        "type": "every_n",
+        "n": 3,
+        "action": "basic_attack",
+        "effect": {
+         "type": "repeat_hit",
+         "n": 2
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      },
+      "vfx": "proc_mjolnir_return"
+     }
+    ],
+    "ultimate": {
+     "id": "thor.ult",
+     "kind": "ultimate",
+     "name_key": "skill.thor.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 450
+      },
+      {
+       "type": "damage",
+       "target": "all_except_front",
+       "pct": 120
+      },
+      {
+       "type": "stun",
+       "target": "front",
+       "s": 1.5
+      }
+     ],
+     "vfx": "ult_thunderstrike"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_thor.png",
+    "shiny_sprite": "units/unit_thor_shiny.png",
+    "face": [
+     73,
+     46
+    ],
+    "showcase": "units/unit_thor_256.png",
+    "shiny_showcase": "units/unit_thor_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "bg": "bg_ginnungagap_b",
+    "signature_vfx": "ult_thunderstrike",
+    "eye_band": [
+     110,
+     82,
+     210,
+     110
+    ],
+    "eye_glint": [
+     152,
+     99
+    ],
+    "eyes_source": "derived_from_face"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "valkyrie_queen",
+   "name_key": "unit.valkyrie_queen.name",
+   "pantheon": "norse",
+   "tier": 4,
+   "roles": [
+    "support",
+    "striker"
+   ],
+   "element": "divine",
+   "tweak": {
+    "spd": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "valkyrie_queen.basic",
+     "kind": "basic",
+     "name_key": "skill.valkyrie_queen.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "melee_valkyrie"
+    },
+    "passives": [
+     {
+      "id": "valkyrie.chooser",
+      "kind": "passive",
+      "name_key": "skill.valkyrie.chooser.name",
+      "effects": [
+       {
+        "type": "revive",
+        "target": "ally.first_fallen",
+        "pct": 50
+       }
+      ],
+      "trigger": {
+       "on": "ally_death",
+       "once_per": "run"
+      },
+      "vfx": "fx_revive"
+     },
+     {
+      "id": "valkyrie_queen.einherjar_call",
+      "kind": "passive",
+      "name_key": "skill.valkyrie_queen.einherjar_call.name",
+      "effects": [
+       {
+        "type": "buff",
+        "target": "ally.revived",
+        "stat": "atk",
+        "pct": 20,
+        "s": 6
+       }
+      ],
+      "trigger": {
+       "on": "ally_revived"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "valkyrie_queen.ult",
+     "kind": "ultimate",
+     "name_key": "skill.valkyrie_queen.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "random_n",
+       "pct": 180,
+       "n": 3
+      },
+      {
+       "type": "heal",
+       "target": "ally.all",
+       "pct": 12,
+       "stat": "target.max_hp"
+      },
+      {
+       "type": "buff",
+       "target": "ally.all",
+       "stat": "atk",
+       "pct": 10,
+       "s": 5
+      }
+     ],
+     "vfx": "ult_ride_valkyries_queen"
+    }
+   },
+   "line": "valkyrie",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "valkyrie",
+   "art": {
+    "sprite": "units/unit_valkyrie_queen.png",
+    "shiny_sprite": "units/unit_valkyrie_queen_shiny.png",
+    "face": [
+     72,
+     52
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "ymir",
+   "name_key": "unit.ymir.name",
+   "pantheon": "norse",
+   "tier": 5,
+   "roles": [
+    "guardian"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.15
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "ymir.basic",
+     "kind": "basic",
+     "name_key": "skill.ymir.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front_row",
+       "pct": 110
+      }
+     ],
+     "vfx": "fx_ymir_roar"
+    },
+    "passives": [
+     {
+      "id": "ymir.frost",
+      "kind": "passive",
+      "name_key": "skill.ymir.frost.name",
+      "effects": [
+       {
+        "type": "debuff",
+        "target": "attacker",
+        "stat": "spd",
+        "pct": 5,
+        "s": 4,
+        "max_stacks": 4
+       }
+      ],
+      "trigger": {
+       "on": "hit_taken"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "ymir.ult",
+     "kind": "ultimate",
+     "name_key": "skill.ymir.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 5
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 30,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 200
+      },
+      {
+       "type": "freeze",
+       "target": "all",
+       "s": 1.5
+      }
+     ],
+     "vfx": "ult_rime_wrath"
+    }
+   },
+   "unlock": {
+    "boss": "ymir_boss"
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_ymir.png",
+    "shiny_sprite": "units/unit_ymir_shiny.png",
+    "face": [
+     80,
+     47
+    ],
+    "showcase": "units/unit_ymir_256.png",
+    "shiny_showcase": "units/unit_ymir_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "primordial",
+    "bg": "bg_ginnungagap_boss",
+    "signature_vfx": "ult_rime_wrath",
+    "eye_band": [
+     113,
+     82,
+     223,
+     106
+    ],
+    "eye_glow": [
+     146,
+     89,
+     188,
+     100
+    ],
+    "eyes_source": "derived_from_face"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "medjay",
+   "name_key": "unit.medjay.name",
+   "pantheon": "egyptian",
+   "tier": 1,
+   "roles": [
+    "striker"
+   ],
+   "element": "flame",
+   "tweak": {
+    "crit_points": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "medjay.basic",
+     "kind": "basic",
+     "name_key": "skill.medjay.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 110
+      }
+     ],
+     "vfx": "proj_arrow"
+    },
+    "passives": [
+     {
+      "id": "medjay.desert_hunter",
+      "kind": "passive",
+      "name_key": "skill.medjay.desert_hunter.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "crit",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "medjay.ult",
+     "kind": "ultimate",
+     "name_key": "skill.medjay.ult.name",
+     "effects": [
+      {
+       "type": "multi_hit",
+       "target": "random",
+       "n": 5,
+       "pct": 90
+      }
+     ],
+     "vfx": "ult_arrow_rain"
+    }
+   },
+   "line": "medjay",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "medjay_captain",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_medjay.png",
+    "shiny_sprite": "units/unit_medjay_shiny.png",
+    "face": [
+     70,
+     50
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "medjay_captain",
+   "name_key": "unit.medjay_captain.name",
+   "pantheon": "egyptian",
+   "tier": 2,
+   "roles": [
+    "striker"
+   ],
+   "element": "flame",
+   "tweak": {
+    "crit_points": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "medjay_captain.basic",
+     "kind": "basic",
+     "name_key": "skill.medjay_captain.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 110
+      }
+     ],
+     "vfx": "proj_medjay_captain"
+    },
+    "passives": [
+     {
+      "id": "medjay.desert_hunter",
+      "kind": "passive",
+      "name_key": "skill.medjay.desert_hunter.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "crit",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "medjay_captain.patrol",
+      "kind": "passive",
+      "name_key": "skill.medjay_captain.patrol.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.role.striker",
+        "stat": "crit",
+        "pct": 8
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "medjay_captain.ult",
+     "kind": "ultimate",
+     "name_key": "skill.medjay_captain.ult.name",
+     "effects": [
+      {
+       "type": "multi_hit",
+       "target": "random",
+       "n": 7,
+       "pct": 90
+      }
+     ],
+     "vfx": "ult_arrow_rain_captain"
+    }
+   },
+   "line": "medjay",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": "medjay_sunblessed",
+   "evolved_from": "medjay",
+   "art": {
+    "sprite": "units/unit_medjay_captain.png",
+    "shiny_sprite": "units/unit_medjay_captain_shiny.png",
+    "face": [
+     63,
+     53
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "setne",
+   "name_key": "unit.setne.name",
+   "pantheon": "egyptian",
+   "tier": 2,
+   "roles": [
+    "mystic"
+   ],
+   "element": "abyss",
+   "tweak": {
+    "energy_gain": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "setne.basic",
+     "kind": "basic",
+     "name_key": "skill.setne.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "proj_setne_page"
+    },
+    "passives": [
+     {
+      "id": "setne.book",
+      "kind": "passive",
+      "name_key": "skill.setne.book.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "damage_dealt",
+        "pct": 15,
+        "condition": {
+         "target_hp_below": 0.3
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "setne.ult",
+     "kind": "ultimate",
+     "name_key": "skill.setne.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 220
+      },
+      {
+       "type": "silence",
+       "target": "all",
+       "s": 3,
+       "boss_s": 1
+      }
+     ],
+     "vfx": "ult_book_thoth"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_setne.png",
+    "shiny_sprite": "units/unit_setne_shiny.png",
+    "face": [
+     70,
+     41
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "medjay_sunblessed",
+   "name_key": "unit.medjay_sunblessed.name",
+   "pantheon": "egyptian",
+   "tier": 3,
+   "roles": [
+    "striker"
+   ],
+   "element": "flame",
+   "tweak": {
+    "crit_points": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "medjay_sunblessed.basic",
+     "kind": "basic",
+     "name_key": "skill.medjay_sunblessed.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 110
+      }
+     ],
+     "vfx": "proj_medjay_sun"
+    },
+    "passives": [
+     {
+      "id": "medjay.desert_hunter",
+      "kind": "passive",
+      "name_key": "skill.medjay.desert_hunter.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "crit",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "medjay_sunblessed.blessed_aim",
+      "kind": "passive",
+      "name_key": "skill.medjay_sunblessed.blessed_aim.name",
+      "effects": [
+       {
+        "type": "energy",
+        "target": "self",
+        "n": 3
+       }
+      ],
+      "trigger": {
+       "on": "crit"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "medjay_sunblessed.ult",
+     "kind": "ultimate",
+     "name_key": "skill.medjay_sunblessed.ult.name",
+     "effects": [
+      {
+       "type": "multi_hit",
+       "target": "random",
+       "n": 7,
+       "pct": 90
+      },
+      {
+       "type": "burn",
+       "target": "same",
+       "pct": 5,
+       "s": 4
+      }
+     ],
+     "vfx": "ult_arrow_rain_sun"
+    }
+   },
+   "line": "medjay",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "medjay_captain",
+   "art": {
+    "sprite": "units/unit_medjay_sunblessed.png",
+    "shiny_sprite": "units/unit_medjay_sunblessed_shiny.png",
+    "face": [
+     68,
+     57
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "sphinx",
+   "name_key": "unit.sphinx.name",
+   "pantheon": "egyptian",
+   "tier": 3,
+   "roles": [
+    "guardian"
+   ],
+   "element": "storm",
+   "tweak": {
+    "def": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "sphinx.basic",
+     "kind": "basic",
+     "name_key": "skill.sphinx.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "melee_sphinx"
+    },
+    "passives": [
+     {
+      "id": "sphinx.riddle",
+      "kind": "passive",
+      "name_key": "skill.sphinx.riddle.name",
+      "effects": [
+       {
+        "type": "stun",
+        "target": "attacker",
+        "s": 1,
+        "chance": 15,
+        "cooldown_per_target_s": 3
+       }
+      ],
+      "trigger": {
+       "on": "hit_taken"
+      },
+      "vfx": "proc_riddle"
+     }
+    ],
+    "ultimate": {
+     "id": "sphinx.ult",
+     "kind": "ultimate",
+     "name_key": "skill.sphinx.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 4
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 25,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "stun",
+       "target": "highest_atk_n",
+       "s": 2,
+       "n": 2
+      }
+     ],
+     "vfx": "ult_sphinx_riddle"
+    }
+   },
+   "line": "sphinx",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "sphinx_great",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_sphinx.png",
+    "shiny_sprite": "units/unit_sphinx_shiny.png",
+    "face": [
+     75,
+     50
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "anubis",
+   "name_key": "unit.anubis.name",
+   "pantheon": "egyptian",
+   "tier": 4,
+   "roles": [
+    "support"
+   ],
+   "element": "abyss",
+   "tweak": {
+    "atk": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "anubis.basic",
+     "kind": "basic",
+     "name_key": "skill.anubis.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 100
+      }
+     ],
+     "vfx": "proj_anubis_claw"
+    },
+    "passives": [
+     {
+      "id": "anubis.weigher",
+      "kind": "passive",
+      "name_key": "skill.anubis.weigher.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.all",
+        "stat": "lifesteal",
+        "pct": 6
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "anubis.ult",
+     "kind": "ultimate",
+     "name_key": "skill.anubis.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "lowest_hp",
+       "pct": 250
+      },
+      {
+       "type": "execute",
+       "target": "same",
+       "pct": 20
+      },
+      {
+       "type": "heal_from_damage",
+       "target": "ally.all_split",
+       "pct": 30
+      }
+     ],
+     "vfx": "ult_judgment"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_anubis.png",
+    "shiny_sprite": "units/unit_anubis_shiny.png",
+    "face": [
+     66,
+     47
+    ],
+    "showcase": "units/unit_anubis_256.png",
+    "shiny_showcase": "units/unit_anubis_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "bg": "bg_amduat_a",
+    "signature_vfx": "ult_judgment",
+    "eye_band": [
+     96,
+     84,
+     196,
+     112
+    ],
+    "eye_glint": [
+     138,
+     101
+    ],
+    "eyes_source": "derived_from_face"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "ra",
+   "name_key": "unit.ra.name",
+   "pantheon": "egyptian",
+   "tier": 4,
+   "roles": [
+    "mystic"
+   ],
+   "element": "divine",
+   "tweak": {
+    "atk": 0.05,
+    "crit_points": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "ra.basic",
+     "kind": "basic",
+     "name_key": "skill.ra.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 110
+      },
+      {
+       "type": "burn",
+       "target": "same",
+       "pct": 5,
+       "s": 3
+      }
+     ],
+     "vfx": "proj_ra_chakram"
+    },
+    "passives": [
+     {
+      "id": "ra.sun_barque",
+      "kind": "passive",
+      "name_key": "skill.ra.sun_barque.name",
+      "effects": [
+       {
+        "type": "heal",
+        "target": "ally.all",
+        "pct": 3,
+        "stat": "target.max_hp"
+       }
+      ],
+      "trigger": {
+       "on": "every_s",
+       "s": 10
+      },
+      "vfx": "proc_sun_barque"
+     }
+    ],
+    "ultimate": {
+     "id": "ra.ult",
+     "kind": "ultimate",
+     "name_key": "skill.ra.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 320
+      },
+      {
+       "type": "burn",
+       "target": "all",
+       "pct": 10,
+       "s": 4
+      }
+     ],
+     "vfx": "ult_solar_flare"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_ra.png",
+    "shiny_sprite": "units/unit_ra_shiny.png",
+    "face": [
+     70,
+     50
+    ],
+    "showcase": "units/unit_ra_256.png",
+    "shiny_showcase": "units/unit_ra_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "bg": "bg_amduat_b",
+    "signature_vfx": "ult_solar_flare",
+    "eye_band": [
+     104,
+     90,
+     204,
+     118
+    ],
+    "eye_glint": [
+     146,
+     107
+    ],
+    "eyes_source": "derived_from_face"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "sphinx_great",
+   "name_key": "unit.sphinx_great.name",
+   "pantheon": "egyptian",
+   "tier": 4,
+   "roles": [
+    "guardian"
+   ],
+   "element": "storm",
+   "tweak": {
+    "def": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "sphinx_great.basic",
+     "kind": "basic",
+     "name_key": "skill.sphinx_great.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "melee_sphinx"
+    },
+    "passives": [
+     {
+      "id": "sphinx.riddle",
+      "kind": "passive",
+      "name_key": "skill.sphinx.riddle.name",
+      "effects": [
+       {
+        "type": "stun",
+        "target": "attacker",
+        "s": 1,
+        "chance": 15,
+        "cooldown_per_target_s": 3
+       }
+      ],
+      "trigger": {
+       "on": "hit_taken"
+      },
+      "vfx": "proc_riddle"
+     },
+     {
+      "id": "sphinx_great.plateau",
+      "kind": "passive",
+      "name_key": "skill.sphinx_great.plateau.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.back_row",
+        "stat": "def",
+        "pct": 15
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "sphinx_great.ult",
+     "kind": "ultimate",
+     "name_key": "skill.sphinx_great.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 4
+      },
+      {
+       "type": "shield",
+       "target": "self",
+       "pct": 25,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "stun",
+       "target": "highest_atk_n",
+       "s": 2,
+       "n": 3
+      }
+     ],
+     "vfx": "ult_sphinx_riddle_great"
+    }
+   },
+   "line": "sphinx",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "sphinx",
+   "art": {
+    "sprite": "units/unit_sphinx_great.png",
+    "shiny_sprite": "units/unit_sphinx_great_shiny.png",
+    "face": [
+     69,
+     50
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "apep",
+   "name_key": "unit.apep.name",
+   "pantheon": "egyptian",
+   "tier": 5,
+   "roles": [
+    "striker"
+   ],
+   "element": "tide",
+   "tweak": {
+    "atk": 0.15,
+    "def": -0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "apep.basic",
+     "kind": "basic",
+     "name_key": "skill.apep.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 130
+      },
+      {
+       "type": "poison",
+       "target": "same",
+       "pct": 4,
+       "s": 4
+      }
+     ],
+     "vfx": "melee_apep"
+    },
+    "passives": [
+     {
+      "id": "apep.coils",
+      "kind": "passive",
+      "name_key": "skill.apep.coils.name",
+      "effects": [
+       {
+        "type": "scripted",
+        "handler": "same_target_stack",
+        "text_key": "skill.apep.coils.desc",
+        "params": {
+         "pct_per_stack": 6,
+         "max_stacks": 5
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "apep.ult",
+     "kind": "ultimate",
+     "name_key": "skill.apep.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "highest_atk",
+       "pct": 600
+      },
+      {
+       "type": "dispel_buffs",
+       "target": "same"
+      },
+      {
+       "type": "heal",
+       "target": "self",
+       "pct": 20,
+       "stat": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_swallow_light"
+    }
+   },
+   "unlock": {
+    "boss": "apep_boss"
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_apep.png",
+    "shiny_sprite": "units/unit_apep_shiny.png",
+    "face": [
+     65,
+     52
+    ],
+    "showcase": "units/unit_apep_256.png",
+    "shiny_showcase": "units/unit_apep_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "primordial",
+    "eye_band": [
+     84,
+     69,
+     194,
+     93
+    ],
+    "eye_glow": [
+     117,
+     76,
+     159,
+     87
+    ],
+    "bg": "bg_amduat_boss",
+    "signature_vfx": "ult_swallow_light",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "priestess",
+   "name_key": "unit.priestess.name",
+   "pantheon": "mesopotamian",
+   "tier": 1,
+   "roles": [
+    "support"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "priestess.basic",
+     "kind": "basic",
+     "name_key": "skill.priestess.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 70
+      }
+     ],
+     "vfx": "proj_priestess_drop"
+    },
+    "passives": [
+     {
+      "id": "priestess.rites",
+      "kind": "passive",
+      "name_key": "skill.priestess.rites.name",
+      "effects": [
+       {
+        "type": "heal",
+        "target": "ally.lowest_hp",
+        "pct": 120,
+        "stat": "atk"
+       }
+      ],
+      "trigger": {
+       "on": "every_s",
+       "s": 8
+      },
+      "vfx": "fx_heal"
+     }
+    ],
+    "ultimate": {
+     "id": "priestess.ult",
+     "kind": "ultimate",
+     "name_key": "skill.priestess.ult.name",
+     "effects": [
+      {
+       "type": "heal",
+       "target": "ally.all",
+       "pct": 180,
+       "stat": "atk"
+      }
+     ],
+     "vfx": "ult_hymn_star"
+    }
+   },
+   "line": "priestess",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "priestess_high",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_priestess.png",
+    "shiny_sprite": "units/unit_priestess_shiny.png",
+    "face": [
+     70,
+     52
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "enkidu",
+   "name_key": "unit.enkidu.name",
+   "pantheon": "mesopotamian",
+   "tier": 2,
+   "roles": [
+    "guardian",
+    "striker"
+   ],
+   "element": "flame",
+   "tweak": {
+    "atk": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "enkidu.basic",
+     "kind": "basic",
+     "name_key": "skill.enkidu.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 110
+      }
+     ],
+     "vfx": "melee_enkidu"
+    },
+    "passives": [
+     {
+      "id": "enkidu.wild",
+      "kind": "passive",
+      "name_key": "skill.enkidu.wild.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "atk",
+        "pct": 15,
+        "condition": {
+         "self_hp_above": 0.5
+        }
+       },
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "def",
+        "pct": 15,
+        "condition": {
+         "self_hp_below": 0.5
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "enkidu.ult",
+     "kind": "ultimate",
+     "name_key": "skill.enkidu.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 260
+      },
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 3
+      }
+     ],
+     "vfx": "ult_bull_wrestle"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_enkidu.png",
+    "shiny_sprite": "units/unit_enkidu_shiny.png",
+    "face": [
+     80,
+     46
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "priestess_high",
+   "name_key": "unit.priestess_high.name",
+   "pantheon": "mesopotamian",
+   "tier": 2,
+   "roles": [
+    "support"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "priestess_high.basic",
+     "kind": "basic",
+     "name_key": "skill.priestess_high.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 70
+      }
+     ],
+     "vfx": "proj_high_priestess"
+    },
+    "passives": [
+     {
+      "id": "priestess.rites",
+      "kind": "passive",
+      "name_key": "skill.priestess.rites.name",
+      "effects": [
+       {
+        "type": "heal",
+        "target": "ally.lowest_hp",
+        "pct": 120,
+        "stat": "atk"
+       }
+      ],
+      "trigger": {
+       "on": "every_s",
+       "s": 8
+      },
+      "vfx": "fx_heal"
+     },
+     {
+      "id": "priestess_high.grove",
+      "kind": "passive",
+      "name_key": "skill.priestess_high.grove.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "healing",
+        "pct": 15
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "priestess_high.ult",
+     "kind": "ultimate",
+     "name_key": "skill.priestess_high.ult.name",
+     "effects": [
+      {
+       "type": "heal",
+       "target": "ally.all",
+       "pct": 180,
+       "stat": "atk"
+      },
+      {
+       "type": "cleanse",
+       "target": "ally.all",
+       "n": 1
+      }
+     ],
+     "vfx": "ult_hymn_star"
+    }
+   },
+   "line": "priestess",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": "priestess_oracle",
+   "evolved_from": "priestess",
+   "art": {
+    "sprite": "units/unit_priestess_high.png",
+    "shiny_sprite": "units/unit_priestess_high_shiny.png",
+    "face": [
+     71,
+     52
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "gilgamesh",
+   "name_key": "unit.gilgamesh.name",
+   "pantheon": "mesopotamian",
+   "tier": 3,
+   "roles": [
+    "striker"
+   ],
+   "element": "tide",
+   "tweak": {
+    "crit_dmg_points": 0.15
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "gilgamesh.basic",
+     "kind": "basic",
+     "name_key": "skill.gilgamesh.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 120
+      }
+     ],
+     "vfx": "melee_gilgamesh"
+    },
+    "passives": [
+     {
+      "id": "gilgamesh.divine",
+      "kind": "passive",
+      "name_key": "skill.gilgamesh.divine.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "atk",
+        "pct": 10,
+        "condition": {
+         "per_ally": {
+          "any_of": {
+           "pantheon": "mesopotamian"
+          }
+         },
+         "max_pct": 20
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "gilgamesh.ult",
+     "kind": "ultimate",
+     "name_key": "skill.gilgamesh.ult.name",
+     "effects": [
+      {
+       "type": "damage_ignore_shield",
+       "target": "front",
+       "pct": 420
+      }
+     ],
+     "vfx": "ult_fall_humbaba"
+    }
+   },
+   "line": "gilgamesh",
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": "gilgamesh_king",
+   "evolved_from": null,
+   "art": {
+    "sprite": "units/unit_gilgamesh.png",
+    "shiny_sprite": "units/unit_gilgamesh_shiny.png",
+    "face": [
+     77,
+     46
+    ]
+   },
+   "tradable_when": null
+  },
+  {
+   "id": "priestess_oracle",
+   "name_key": "unit.priestess_oracle.name",
+   "pantheon": "mesopotamian",
+   "tier": 3,
+   "roles": [
+    "support"
+   ],
+   "element": "tide",
+   "tweak": {
+    "hp": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "priestess_oracle.basic",
+     "kind": "basic",
+     "name_key": "skill.priestess_oracle.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 70
+      }
+     ],
+     "vfx": "proj_oracle_orb"
+    },
+    "passives": [
+     {
+      "id": "priestess.rites",
+      "kind": "passive",
+      "name_key": "skill.priestess.rites.name",
+      "effects": [
+       {
+        "type": "heal",
+        "target": "ally.lowest_hp",
+        "pct": 120,
+        "stat": "atk"
+       }
+      ],
+      "trigger": {
+       "on": "every_s",
+       "s": 8
+      },
+      "vfx": "fx_heal"
+     },
+     {
+      "id": "priestess_oracle.foresight",
+      "kind": "passive",
+      "name_key": "skill.priestess_oracle.foresight.name",
+      "effects": [
+       {
+        "type": "survive_lethal",
+        "target": "ally.any",
+        "hp": 1
+       }
+      ],
+      "trigger": {
+       "on": "ally_lethal_hit",
+       "once_per": "run"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "priestess_oracle.ult",
+     "kind": "ultimate",
+     "name_key": "skill.priestess_oracle.ult.name",
+     "effects": [
+      {
+       "type": "heal",
+       "target": "ally.all",
+       "pct": 180,
+       "stat": "atk"
+      },
+      {
+       "type": "cleanse",
+       "target": "ally.all",
+       "n": 1
+      },
+      {
+       "type": "shield",
+       "target": "ally.all",
+       "pct": 10,
+       "source": "self.max_hp"
+      }
+     ],
+     "vfx": "ult_hymn_star"
+    }
+   },
+   "line": "priestess",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "priestess_high",
+   "art": {
+    "sprite": "units/unit_priestess_oracle.png",
+    "shiny_sprite": "units/unit_priestess_oracle_shiny.png",
+    "face": [
+     73,
+     51
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "gilgamesh_king",
+   "name_key": "unit.gilgamesh_king.name",
+   "pantheon": "mesopotamian",
+   "tier": 4,
+   "roles": [
+    "striker"
+   ],
+   "element": "tide",
+   "tweak": {
+    "crit_dmg_points": 0.15
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "gilgamesh_king.basic",
+     "kind": "basic",
+     "name_key": "skill.gilgamesh_king.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 120
+      }
+     ],
+     "vfx": "melee_gilgamesh"
+    },
+    "passives": [
+     {
+      "id": "gilgamesh.divine",
+      "kind": "passive",
+      "name_key": "skill.gilgamesh.divine.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "self",
+        "stat": "atk",
+        "pct": 10,
+        "condition": {
+         "per_ally": {
+          "any_of": {
+           "pantheon": "mesopotamian"
+          }
+         },
+         "max_pct": 20
+        }
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     },
+     {
+      "id": "gilgamesh_king.walls",
+      "kind": "passive",
+      "name_key": "skill.gilgamesh_king.walls.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.all",
+        "stat": "def",
+        "pct": 8
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "gilgamesh_king.ult",
+     "kind": "ultimate",
+     "name_key": "skill.gilgamesh_king.ult.name",
+     "effects": [
+      {
+       "type": "damage_ignore_shield",
+       "target": "front",
+       "pct": 500
+      },
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 150
+      }
+     ],
+     "vfx": "ult_walls_uruk"
+    }
+   },
+   "line": "gilgamesh",
+   "summonable": false,
+   "evolved": true,
+   "evolves_to": null,
+   "evolved_from": "gilgamesh",
+   "art": {
+    "sprite": "units/unit_gilgamesh_king.png",
+    "shiny_sprite": "units/unit_gilgamesh_king_shiny.png",
+    "face": [
+     77,
+     51
+    ]
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "ishtar",
+   "name_key": "unit.ishtar.name",
+   "pantheon": "mesopotamian",
+   "tier": 4,
+   "roles": [
+    "mystic"
+   ],
+   "element": "divine",
+   "tweak": {
+    "crit_points": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "ishtar.basic",
+     "kind": "basic",
+     "name_key": "skill.ishtar.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "random",
+       "pct": 105
+      }
+     ],
+     "vfx": "proj_ishtar_star"
+    },
+    "passives": [
+     {
+      "id": "ishtar.morning_star",
+      "kind": "passive",
+      "name_key": "skill.ishtar.morning_star.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.all",
+        "stat": "crit",
+        "pct": 10
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "ishtar.ult",
+     "kind": "ultimate",
+     "name_key": "skill.ishtar.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 280
+      },
+      {
+       "type": "buff",
+       "target": "ally.all",
+       "stat": "atk",
+       "pct": 20,
+       "s": 5
+      }
+     ],
+     "vfx": "ult_star_rain"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_ishtar.png",
+    "shiny_sprite": "units/unit_ishtar_shiny.png",
+    "face": [
+     74,
+     55
+    ],
+    "showcase": "units/unit_ishtar_256.png",
+    "shiny_showcase": "units/unit_ishtar_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "eye_band": [
+     78,
+     94,
+     178,
+     122
+    ],
+    "eye_glint": [
+     120,
+     111
+    ],
+    "bg": "bg_apsu_a",
+    "signature_vfx": "ult_star_rain",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "marduk",
+   "name_key": "unit.marduk.name",
+   "pantheon": "mesopotamian",
+   "tier": 4,
+   "roles": [
+    "guardian",
+    "support"
+   ],
+   "element": "storm",
+   "tweak": {
+    "def": 0.1
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "marduk.basic",
+     "kind": "basic",
+     "name_key": "skill.marduk.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "front",
+       "pct": 100
+      }
+     ],
+     "vfx": "melee_marduk"
+    },
+    "passives": [
+     {
+      "id": "marduk.fifty_names",
+      "kind": "passive",
+      "name_key": "skill.marduk.fifty_names.name",
+      "effects": [
+       {
+        "type": "passive_stat",
+        "target": "ally.all",
+        "stat": "shield_received",
+        "pct": 20
+       }
+      ],
+      "trigger": {
+       "on": "always"
+      }
+     }
+    ],
+    "ultimate": {
+     "id": "marduk.ult",
+     "kind": "ultimate",
+     "name_key": "skill.marduk.ult.name",
+     "effects": [
+      {
+       "type": "taunt",
+       "target": "self",
+       "s": 3
+      },
+      {
+       "type": "shield",
+       "target": "ally.all",
+       "pct": 18,
+       "source": "self.max_hp"
+      },
+      {
+       "type": "stun",
+       "target": "all",
+       "s": 1.5
+      }
+     ],
+     "vfx": "ult_four_winds"
+    }
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_marduk.png",
+    "shiny_sprite": "units/unit_marduk_shiny.png",
+    "face": [
+     67,
+     50
+    ],
+    "showcase": "units/unit_marduk_256.png",
+    "shiny_showcase": "units/unit_marduk_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "god",
+    "eye_band": [
+     98,
+     86,
+     198,
+     114
+    ],
+    "eye_glint": [
+     140,
+     103
+    ],
+    "bg": "bg_apsu_b",
+    "signature_vfx": "ult_four_winds",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  },
+  {
+   "id": "tiamat",
+   "name_key": "unit.tiamat.name",
+   "pantheon": "mesopotamian",
+   "tier": 5,
+   "roles": [
+    "mystic"
+   ],
+   "element": "abyss",
+   "tweak": {
+    "hp": 0.1,
+    "atk": 0.05
+   },
+   "pool": "standard",
+   "skills": {
+    "basic": {
+     "id": "tiamat.basic",
+     "kind": "basic",
+     "name_key": "skill.tiamat.basic.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "random_n",
+       "pct": 120,
+       "n": 2
+      }
+     ],
+     "vfx": "proj_tiamat_serpent"
+    },
+    "passives": [
+     {
+      "id": "tiamat.mother",
+      "kind": "passive",
+      "name_key": "skill.tiamat.mother.name",
+      "effects": [
+       {
+        "type": "summon",
+        "target": "ally.slot_minion",
+        "unit": "chaos_spawn",
+        "s": 10,
+        "stat_pct": 20,
+        "max_alive": 1
+       }
+      ],
+      "trigger": {
+       "on": "every_s",
+       "s": 15
+      },
+      "vfx": "proc_spawn_pool"
+     }
+    ],
+    "ultimate": {
+     "id": "tiamat.ult",
+     "kind": "ultimate",
+     "name_key": "skill.tiamat.ult.name",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "all",
+       "pct": 350
+      },
+      {
+       "type": "debuff",
+       "target": "all",
+       "stat": "def",
+       "pct": 30,
+       "s": 5
+      }
+     ],
+     "vfx": "ult_primordial_flood"
+    }
+   },
+   "unlock": {
+    "boss": "tiamat_boss"
+   },
+   "summonable": true,
+   "evolved": false,
+   "evolves_to": null,
+   "evolved_from": null,
+   "line": null,
+   "art": {
+    "sprite": "units/unit_tiamat.png",
+    "shiny_sprite": "units/unit_tiamat_shiny.png",
+    "face": [
+     69,
+     49
+    ],
+    "showcase": "units/unit_tiamat_256.png",
+    "shiny_showcase": "units/unit_tiamat_256_shiny.png"
+   },
+   "cutscene": {
+    "template": "primordial",
+    "eye_band": [
+     87,
+     95,
+     197,
+     119
+    ],
+    "eye_glow": [
+     120,
+     102,
+     162,
+     113
+    ],
+    "bg": "bg_apsu_boss",
+    "signature_vfx": "ult_primordial_flood",
+    "eyes_source": "measured"
+   },
+   "tradable_when": "shiny"
+  }
+ ],
+ "minions": {
+  "chaos_spawn": {
+   "id": "chaos_spawn",
+   "name_key": "unit.chaos_spawn.name",
+   "archetype": "grunt",
+   "row": "front",
+   "attack_interval_s": 1.6,
+   "basic_pct": 80,
+   "counts_for_wipe": false,
+   "element": "abyss"
+  }
+ }
+}

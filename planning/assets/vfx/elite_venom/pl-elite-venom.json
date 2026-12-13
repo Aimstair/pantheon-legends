@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-elite-venom 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 1.png",
+   "frame": {
+    "x": 111,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 2.png",
+   "frame": {
+    "x": 222,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 3.png",
+   "frame": {
+    "x": 333,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 4.png",
+   "frame": {
+    "x": 0,
+    "y": 125,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 5.png",
+   "frame": {
+    "x": 111,
+    "y": 125,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 6.png",
+   "frame": {
+    "x": 222,
+    "y": 125,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 7.png",
+   "frame": {
+    "x": 333,
+    "y": 125,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 8.png",
+   "frame": {
+    "x": 0,
+    "y": 250,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 9.png",
+   "frame": {
+    "x": 111,
+    "y": 250,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 10.png",
+   "frame": {
+    "x": 222,
+    "y": 250,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-venom 11.png",
+   "frame": {
+    "x": 333,
+    "y": 250,
+    "w": 111,
+    "h": 125
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 125
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 125
+   },
+   "pivot": {
+    "x": 0.4864864864864865,
+    "y": 0.968
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-elite-venom.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 444,
+   "h": 375
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-elite-venom",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

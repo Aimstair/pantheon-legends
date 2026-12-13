@@ -1,0 +1,181 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[A groove]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ancient Mesopotamian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with a real ancient lyre of Ur and reed pipe",
+     "watery shimmering pads",
+     "deep frame drums and clay pot percussion",
+     "D minor",
+     "90 BPM",
+     "vast, oceanic, ancient, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "lyre ostinato and chiptune arpeggios",
+     "slow powerful drum pulse",
+     "melody begins on reed pipe"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[B]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ancient Mesopotamian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with a real ancient lyre of Ur and reed pipe",
+     "watery shimmering pads",
+     "deep frame drums and clay pot percussion",
+     "D minor",
+     "90 BPM",
+     "vast, oceanic, ancient, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "lyre countermelody",
+     "rolling wave-like pads",
+     "clay percussion"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[A full]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ancient Mesopotamian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with a real ancient lyre of Ur and reed pipe",
+     "watery shimmering pads",
+     "deep frame drums and clay pot percussion",
+     "D minor",
+     "90 BPM",
+     "vast, oceanic, ancient, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "melody on chiptune lead doubled by lyre",
+     "fuller drums"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Calm]",
+    "duration_ms": 18000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ancient Mesopotamian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with a real ancient lyre of Ur and reed pipe",
+     "watery shimmering pads",
+     "deep frame drums and clay pot percussion",
+     "D minor",
+     "90 BPM",
+     "vast, oceanic, ancient, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "lyre and water pad only",
+     "soft drum"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 12000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ancient Mesopotamian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with a real ancient lyre of Ur and reed pipe",
+     "watery shimmering pads",
+     "deep frame drums and clay pot percussion",
+     "D minor",
+     "90 BPM",
+     "vast, oceanic, ancient, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "drums return",
+     "leads straight back to the A groove",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

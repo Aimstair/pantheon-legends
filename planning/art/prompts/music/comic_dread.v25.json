@@ -1,0 +1,104 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Looming]",
+    "duration_ms": 35000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ominous underscore for a mythology comic villain scene",
+     "low drones and dark choir hum",
+     "slow distant taiko hits",
+     "detuned lyre plucks and bowed metal",
+     "70 BPM",
+     "dread, looming primordial threat",
+     "instrumental",
+     "seamless game loop",
+     "low drone and choir hum",
+     "single distant drum hits"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "melody lead"
+    ]
+   },
+   {
+    "text": "[Rising]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ominous underscore for a mythology comic villain scene",
+     "low drones and dark choir hum",
+     "slow distant taiko hits",
+     "detuned lyre plucks and bowed metal",
+     "70 BPM",
+     "dread, looming primordial threat",
+     "instrumental",
+     "seamless game loop",
+     "detuned lyre motif",
+     "bowed metal swells",
+     "heartbeat drum"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 5000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "ominous underscore for a mythology comic villain scene",
+     "low drones and dark choir hum",
+     "slow distant taiko hits",
+     "detuned lyre plucks and bowed metal",
+     "70 BPM",
+     "dread, looming primordial threat",
+     "instrumental",
+     "seamless game loop",
+     "sinks back to the opening drone",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

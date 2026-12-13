@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-pet-sleipnir-gallop 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 1.png",
+   "frame": {
+    "x": 353,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 2.png",
+   "frame": {
+    "x": 706,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 3.png",
+   "frame": {
+    "x": 1059,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 4.png",
+   "frame": {
+    "x": 0,
+    "y": 139,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 5.png",
+   "frame": {
+    "x": 353,
+    "y": 139,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 6.png",
+   "frame": {
+    "x": 706,
+    "y": 139,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 7.png",
+   "frame": {
+    "x": 1059,
+    "y": 139,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 8.png",
+   "frame": {
+    "x": 0,
+    "y": 278,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 9.png",
+   "frame": {
+    "x": 353,
+    "y": 278,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 10.png",
+   "frame": {
+    "x": 706,
+    "y": 278,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 11.png",
+   "frame": {
+    "x": 1059,
+    "y": 278,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 12.png",
+   "frame": {
+    "x": 0,
+    "y": 417,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-sleipnir-gallop 13.png",
+   "frame": {
+    "x": 353,
+    "y": 417,
+    "w": 353,
+    "h": 139
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 139
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 139
+   },
+   "pivot": {
+    "x": 0.5042492917847026,
+    "y": 0.8920863309352518
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-pet-sleipnir-gallop.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1412,
+   "h": 556
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 178,
+   "y": 124
+  },
+  "frameTags": [
+   {
+    "name": "pl-pet-sleipnir-gallop",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

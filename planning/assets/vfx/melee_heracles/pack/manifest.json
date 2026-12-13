@@ -1,0 +1,172 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Melee Heracles club smash",
+ "fps": 16,
+ "frame_ms": 63,
+ "frames": 14,
+ "loop": false,
+ "canvas": {
+  "w": 140,
+  "h": 146
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 54,
+  "y": 124
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 132,
+    "h": 140
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -49,
+    "y": -121
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 134,
+    "h": 140
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -51,
+    "y": -121
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 4,
+   "frames": 10,
+   "frame": {
+    "w": 128,
+    "h": 34
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -49,
+    "y": -29
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 116,
+    "h": 140
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -33,
+    "y": -121
+   }
+  },
+  {
+   "name": "part-heavy_slash",
+   "title": "the heavy slash part",
+   "role": "impact",
+   "part": "heavy_slash",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 90,
+    "h": 140
+   },
+   "sheets": [
+    {
+     "file": "part-heavy_slash.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -7,
+    "y": -121
+   }
+  },
+  {
+   "name": "part-crater_dust",
+   "title": "the crater dust part",
+   "part": "crater_dust",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 4,
+   "frames": 9,
+   "frame": {
+    "w": 98,
+    "h": 46
+   },
+   "sheets": [
+    {
+     "file": "part-crater_dust.png",
+     "first_frame": 0,
+     "frames": 9,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -49,
+    "y": -29
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/raid_etna_typhon.mp3",
+ "bpm": 140.0,
+ "bars": 48,
+ "loop_start": 833024,
+ "loop_end": 4461448,
+ "loop_start_s": 18.889,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.302,
+ "typical_distance_one_bar_apart": 0.323,
+ "seam_waveform_correlation": 0.306,
+ "lufs_in": -11.9,
+ "lufs": -18.0,
+ "true_peak_db": -6.59,
+ "file": "assets/audio/music/raid_etna_typhon.ogg",
+ "sample_rate": 44100,
+ "seconds": 101.167,
+ "kb": 1333
+}

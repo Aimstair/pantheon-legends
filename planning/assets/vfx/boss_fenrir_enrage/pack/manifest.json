@@ -1,0 +1,197 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Fenrir enrage",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 17,
+ "loop": false,
+ "canvas": {
+  "w": 232,
+  "h": 261
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 117,
+  "y": 234
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 222,
+    "h": 255
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -114,
+    "y": -231
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 17,
+   "frame": {
+    "w": 226,
+    "h": 255
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 17,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -114,
+    "y": -231
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 15,
+   "frame": {
+    "w": 120,
+    "h": 194
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -60,
+    "y": -170
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 222,
+    "h": 230
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -114,
+    "y": -231
+   }
+  },
+  {
+   "name": "part-flash_burst",
+   "title": "the flash burst part",
+   "part": "flash_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 14,
+   "frame": {
+    "w": 76,
+    "h": 85
+   },
+   "sheets": [
+    {
+     "file": "part-flash_burst.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -37,
+    "y": -162
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 11,
+   "frame": {
+    "w": 222,
+    "h": 133
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -114,
+    "y": -231
+   }
+  },
+  {
+   "name": "part-aura_flames",
+   "title": "the aura flames part",
+   "role": "cast",
+   "part": "aura_flames",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 15,
+   "frame": {
+    "w": 120,
+    "h": 194
+   },
+   "sheets": [
+    {
+     "file": "part-aura_flames.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -60,
+    "y": -170
+   }
+  }
+ ]
+}

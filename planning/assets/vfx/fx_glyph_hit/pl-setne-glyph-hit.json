@@ -1,0 +1,365 @@
+{
+ "frames": [
+  {
+   "filename": "pl-setne-glyph-hit 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 4.png",
+   "frame": {
+    "x": 0,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 5.png",
+   "frame": {
+    "x": 109,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 6.png",
+   "frame": {
+    "x": 218,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 7.png",
+   "frame": {
+    "x": 327,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 8.png",
+   "frame": {
+    "x": 0,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 9.png",
+   "frame": {
+    "x": 109,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 10.png",
+   "frame": {
+    "x": 218,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 11.png",
+   "frame": {
+    "x": 327,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-setne-glyph-hit 12.png",
+   "frame": {
+    "x": 0,
+    "y": 372,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-setne-glyph-hit.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 496
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-setne-glyph-hit",
+    "from": 0,
+    "to": 12,
+    "direction": "forward"
+   }
+  ]
+ }
+}

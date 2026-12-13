@@ -1,0 +1,235 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-sun-disc 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 1.png",
+   "frame": {
+    "x": 73,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 2.png",
+   "frame": {
+    "x": 146,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 3.png",
+   "frame": {
+    "x": 0,
+    "y": 33,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 4.png",
+   "frame": {
+    "x": 73,
+    "y": 33,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 5.png",
+   "frame": {
+    "x": 146,
+    "y": 33,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 6.png",
+   "frame": {
+    "x": 0,
+    "y": 66,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-disc 7.png",
+   "frame": {
+    "x": 73,
+    "y": 66,
+    "w": 73,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 73,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 73,
+    "h": 33
+   },
+   "pivot": {
+    "x": 0.7671232876712328,
+    "y": 0.48484848484848486
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-sun-disc.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 219,
+   "h": 99
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 56,
+   "y": 16
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-sun-disc",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ]
+ }
+}

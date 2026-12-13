@@ -1,0 +1,171 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Ymir endless winter",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 19,
+ "loop": true,
+ "canvas": {
+  "w": 255,
+  "h": 145
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 129,
+  "y": 124
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 249,
+    "h": 135
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -126,
+    "y": -117
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 249,
+    "h": 139
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -126,
+    "y": -121
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 206,
+    "h": 135
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -116,
+    "y": -117
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 249,
+    "h": 117
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -126,
+    "y": -110
+   }
+  },
+  {
+   "name": "part-wind_gusts",
+   "title": "the wind gusts part",
+   "part": "wind_gusts",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 249,
+    "h": 124
+   },
+   "sheets": [
+    {
+     "file": "part-wind_gusts.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -126,
+    "y": -117
+   }
+  },
+  {
+   "name": "part-fireflies",
+   "title": "the fireflies part",
+   "part": "fireflies",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 167,
+    "h": 135
+   },
+   "sheets": [
+    {
+     "file": "part-fireflies.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -81,
+    "y": -117
+   }
+  }
+ ]
+}

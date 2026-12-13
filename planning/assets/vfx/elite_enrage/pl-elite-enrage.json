@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-elite-enrage 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 4.png",
+   "frame": {
+    "x": 0,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 5.png",
+   "frame": {
+    "x": 109,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 6.png",
+   "frame": {
+    "x": 218,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 7.png",
+   "frame": {
+    "x": 327,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 8.png",
+   "frame": {
+    "x": 0,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 9.png",
+   "frame": {
+    "x": 109,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 10.png",
+   "frame": {
+    "x": 218,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-elite-enrage 11.png",
+   "frame": {
+    "x": 327,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-elite-enrage.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 411
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-elite-enrage",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

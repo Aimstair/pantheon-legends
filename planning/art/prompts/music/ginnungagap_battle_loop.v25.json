@@ -1,0 +1,178 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[A groove]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Norse mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real Hardanger fiddle and nyckelharpa",
+     "frame drum and deep taiko-like toms",
+     "low wordless male choir hum",
+     "E Aeolian",
+     "120 BPM",
+     "cold, rugged, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "nyckelharpa drone and chiptune arpeggios",
+     "steady frame drum pulse",
+     "heroic fiddle melody begins"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[B]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Norse mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real Hardanger fiddle and nyckelharpa",
+     "frame drum and deep taiko-like toms",
+     "low wordless male choir hum",
+     "E Aeolian",
+     "120 BPM",
+     "cold, rugged, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "Hardanger fiddle countermelody",
+     "low choir hum swells",
+     "toms answer the frame drum"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop"
+    ]
+   },
+   {
+    "text": "[A full]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Norse mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real Hardanger fiddle and nyckelharpa",
+     "frame drum and deep taiko-like toms",
+     "low wordless male choir hum",
+     "E Aeolian",
+     "120 BPM",
+     "cold, rugged, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "full melody on fiddle doubled by chiptune lead",
+     "fuller drums",
+     "icy shimmering pad"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop"
+    ]
+   },
+   {
+    "text": "[Calm]",
+    "duration_ms": 18000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Norse mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real Hardanger fiddle and nyckelharpa",
+     "frame drum and deep taiko-like toms",
+     "low wordless male choir hum",
+     "E Aeolian",
+     "120 BPM",
+     "cold, rugged, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "softer: fiddle and drone only",
+     "light frame drum",
+     "wind-like synth pad"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 12000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Norse mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real Hardanger fiddle and nyckelharpa",
+     "frame drum and deep taiko-like toms",
+     "low wordless male choir hum",
+     "E Aeolian",
+     "120 BPM",
+     "cold, rugged, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "drums return",
+     "leads straight back into the A groove",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "final chord",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

@@ -1,0 +1,193 @@
+{
+ "_about": "Style v2 unit prompts (owner-approved 2026-12-12). Full prompt = prefix + description + tier suffix. Style image: anchors/anchor_god_zeus_128.png for T1-T4, anchors/anchor_primordial_kronos_128.png for T5. create_image_pro, 128x128, PL-49 palette, style_copy outline/detail/shading.",
+ "prefix": "Chibi anime-style HD pixel art game character in exactly the same chibi style and proportions as the style image (head-to-body about 1 to 3, big expressive anime face, full body, three-quarter view facing right, dynamic battle-ready pose, centered).",
+ "suffix": {
+  "1": "Plain practical gear, dark outlines, flat 2 to 3 tone cel shading, minimal dithering, saturated colors, clean readable silhouette, no halo, no glow, no background, no text.",
+  "2": "One ornate accent piece, dark outlines, flat 2 to 3 tone cel shading, minimal dithering, saturated colors, clean readable silhouette, no halo, no background, no text.",
+  "3": "One glowing detail, a flowing cape or cloth in motion, dark outlines with gold outlines on trim, flat 2 to 3 tone cel shading, minimal dithering, clean readable silhouette, no background, no text.",
+  "4": "A GOD: glowing eyes, gold outlines on cloth and armor, a radiant themed halo behind the head and shoulders forming an emblem silhouette, small sparkles, flat 2 to 3 tone cel shading, minimal dithering, clean readable silhouette, no background, no text.",
+  "5": "An ASCENDED PRIMORDIAL, more godlike than a god: floating slightly above the ground, eyes glowing with no pupils, a large radiant double halo behind the head and shoulders, floating themed debris around the body, a cloak or aura drifting upward, gold outlines on armor, cloak and halo, flat 2 to 3 tone cel shading, minimal dithering, bright readable face, clean emblem silhouette, no background, no text."
+ },
+ "units": [
+  [
+   "hoplite",
+   1,
+   "Spartan Hoplite, a young Greek soldier: huge bronze Corinthian helmet with a tall red horsehair crest that shades his eyes, round bronze shield with a lambda emblem bigger than his body, short spear held forward, red cloak, white linen armor, bronze greaves, determined grin. Warm flame-orange accents."
+  ],
+  [
+   "shieldmaiden",
+   1,
+   "Shieldmaiden, a Norse shield-warrior girl: round painted linden-wood shield with blue knotwork bigger than her torso, short axe, long blonde braids tied with iron rings, simple round iron helmet with no wings and no horns, fur-trimmed sea-blue tunic, leather boots, fierce smile. Icy sea-blue accents."
+  ],
+  [
+   "medjay",
+   1,
+   "Medjay Archer, a Nubian desert scout woman drawing an arrow: recurve bow taller than her, quiver of arrows, sand-colored scarf blowing in the wind, white linen kilt and leather vest with turquoise beads, gold arm bands, short dark hair, focused eyes. Flame-orange accents."
+  ],
+  [
+   "priestess",
+   1,
+   "Priestess of Uruk, a gentle Mesopotamian temple priestess: flowing white and lapis-blue robes with fringed hem, tall cylindrical headdress with a small eight-pointed star, holding a clay tablet and a reed staff topped with a water droplet, long black wavy hair, kind eyes. Tide-blue accents."
+  ],
+  [
+   "odysseus",
+   2,
+   "Odysseus, cunning king of Ithaca: curly brown hair and short beard, sly confident smirk, traveler's red-brown cloak, bronze cuirass, drawing a bow, a small wooden horse charm on his belt, sea-blue trim."
+  ],
+  [
+   "sigurd",
+   2,
+   "Sigurd the dragon-slayer: young Norse hero with spiky ash-blonde hair, swinging a reforged runed longsword with faint lightning, a short cloak of bronze and dark-teal dragon scales, leather armor, a dragon-tooth necklace. Storm-yellow accents."
+  ],
+  [
+   "setne",
+   2,
+   "Setne Khamwas, Egyptian sorcerer-prince: shaved head with a single side lock, kohl-lined eyes, white and gold princely kilt and broad collar, holding an open spell book with floating violet hieroglyphs, a small ibis pendant. Abyss-violet accents."
+  ],
+  [
+   "enkidu",
+   2,
+   "Enkidu, wild man of the steppe: muscular, long shaggy brown hair and beard with leaves tangled in, wearing a lion skin and leather wraps, barefoot, swinging a heavy wooden club, clay markings on his arms, fierce grin. Flame-orange accents."
+  ],
+  [
+   "heracles",
+   3,
+   "Heracles, son of Zeus: muscular young hero wearing the Nemean lion pelt as a hood with the lion's jaws framing his face, huge knobbed olive-wood club over his shoulder, bronze bracers, short dark curly beard, warm tanned skin, confident grin, the lion pelt's eyes glow gold. Not pale skin, no red tattoos."
+  ],
+  [
+   "valkyrie",
+   3,
+   "Valkyrie, chooser of the slain: Norse warrior maiden in a silver helmet with small white feathered wings at the sides, large white swan wings spread behind her, silver scale armor, a long spear with a pennant and a softly glowing tip, long platinum braid. White and gold accents."
+  ],
+  [
+   "sphinx",
+   3,
+   "Sphinx: a chunky chibi lion creature with a pharaoh's striped blue and gold headdress, a stone face slightly cracked like an ancient statue, folded falcon wings, crouched ready to pounce, glowing blue eyes. Sandstone and storm-yellow accents."
+  ],
+  [
+   "gilgamesh",
+   3,
+   "Gilgamesh, two-thirds divine king: bull-horn crown, long curled black beard with gold beads, bronze and lapis scale armor, a clay tablet strapped to his belt, swinging a heavy bronze axe with glowing blue cuneiform. Not gold armor, not blond. Tide-blue accents."
+  ],
+  [
+   "athena",
+   4,
+   "Athena, grey-eyed strategist goddess: owl-shaped bronze helmet whose eyes glow, long dark hair, white and gold peplos with silver armor, a round aegis shield with a glowing gorgon face, spear with a small owl perched on it, olive-leaf cape. Halo: a golden olive-wreath ring."
+  ],
+  [
+   "thor",
+   4,
+   "Thor, the thunderer: stocky brawler god with a braided red beard with sparking metal beads, short red hair, no helmet, goat-horn shoulder guards, a glowing rune belt, swinging a short hammer with an oversized stone head trailing lightning, chainmail and a blue-grey fur cloak. No red cape, no winged helmet. Halo: a crackling ring of lightning and storm clouds."
+  ],
+  [
+   "loki",
+   4,
+   "Loki, the trickster caught mid-shapeshift: slim god with a sly grin and mismatched eyes (one amber, one teal), messy ember-red hair, an ember-orange and teal cloak, half of the cloak flickering into a fox silhouette made of flame, holding a curved dagger. No green and gold, no curved horns. Halo: a ring of flickering fox-fire wisps."
+  ],
+  [
+   "anubis",
+   4,
+   "Anubis, weigher of hearts: jackal-headed god with black fur and tall pointed ears, gold and lapis broad collar, black and gold kilt, holding a was-scepter staff, floating golden scales of judgment behind him with a glowing feather. Halo: a golden ring with hieroglyph marks."
+  ],
+  [
+   "ra",
+   4,
+   "Ra, the sun god: falcon-headed god with white and gold feathers, flame-tipped feathers along his arms like wings, white kilt and gold collar, holding an ankh staff. Halo: a blazing golden sun disc with a cobra."
+  ],
+  [
+   "ishtar",
+   4,
+   "Ishtar, the morning star: goddess of love and war with long wavy dark-red hair, drawing a bow strung with starlight, golden lion-headed armlets, a short night-blue cape with stars, a small lion cub at her feet. Not black twin-tails. Halo: a bright eight-pointed golden star."
+  ],
+  [
+   "marduk",
+   4,
+   "Marduk, lord of the four winds: young warrior god wearing a bronze mask with four glowing eyes, curled dark beard, dragon-scale crest on his helmet, lapis and bronze armor, holding a mace and a net, four swirling wind ribbons circling him. Halo: four swirling wind rings."
+  ],
+  [
+   "ymir",
+   5,
+   "Ymir, first of the giants: a chibi frost giant made of cracked glowing blue ice with a bright core in his chest, long icicle beard, a crown of jagged ice spikes, snow sliding off broad shoulders, a cloak of blizzard drifting upward. Double halo of frozen rings; floating ice shards and snowflakes."
+  ],
+  [
+   "apep",
+   5,
+   "Apep, serpent of chaos: a chibi serpent-lord with black scales and a giant cobra hood behind his head, glowing red eyes, holding a burning fragment of the sun, the coils of a huge black serpent tail around him, eclipse-black and crimson armor. Double halo shaped like a black eclipse ring with a burning corona; floating dark fragments."
+  ],
+  [
+   "tiamat",
+   5,
+   "Tiamat, mother of monsters: a chibi horned sea-dragon queen with long salt-water hair that drips upward, glowing sea-green eyes, dark teal and violet scale armor, a long dragon tail, small glowing monster eggs floating around her tail, holding a coral trident. Double halo of swirling dark water; floating droplets."
+  ],
+  [
+   "hoplite_champion",
+   2,
+   "Spartan Champion, the veteran form of the Spartan Hoplite: bigger bronze Corinthian helmet with a taller red crest, red cloak with gold trim, bronze cuirass, shield with a gold lambda, long spear, a scar on his cheek, steady braced stance."
+  ],
+  [
+   "hoplite_colossus",
+   3,
+   "Bronze Colossus of Sparta: a living bronze statue of a Spartan warrior, gleaming bronze body with green patina in the cracks and molten light glowing inside them, glowing amber eyes, giant crested helmet, huge round shield, spear."
+  ],
+  [
+   "heracles_ascended",
+   4,
+   "Heracles, Ascended: the hero made a god, golden lion-pelt hood whose eyes glow, white and gold robes, golden club wreathed in fire, glowing gold eyes, warm tanned skin. Halo: a ring of golden laurel flames."
+  ],
+  [
+   "shieldmaiden_jarl",
+   2,
+   "Shield-Jarl, the veteran form of the Shieldmaiden: a WOMAN Norse shield-warrior, adult female face with no beard, long blonde braids with silver rings, iron helmet with a nose guard and no horns, fur mantle, large round shield painted with a wolf, bearded axe raised, commanding pose."
+  ],
+  [
+   "shieldmaiden_warlord",
+   3,
+   "Einherjar Warlord, a Norse shield-warrior returned from Valhalla: spectral blue-white glow along her edges, iron helmet with a face mask and no horns, round shield with a golden hall symbol, glowing blue eyes, long braids, axe raised."
+  ],
+  [
+   "valkyrie_queen",
+   4,
+   "Valkyrie Queen, captain of the Valkyries: large white wings with gold tips, a silver winged crown, ornate silver and gold armor, long spear with a golden blade, flowing platinum hair. Halo: a ring of golden feathers."
+  ],
+  [
+   "medjay_captain",
+   2,
+   "Medjay Captain, the veteran form of the Medjay Archer: red sash, leopard-skin cloak, a larger ornate bow drawn, turquoise beads, an ostrich feather in her headband."
+  ],
+  [
+   "medjay_sunblessed",
+   3,
+   "Sun-Blessed Medjay: an archer touched by the sun god's light, golden bow glowing like the sun, arrow with a flaming tip, white and gold linen, a small sun disc on her headband."
+  ],
+  [
+   "sphinx_great",
+   4,
+   "Great Sphinx of Giza: majestic chibi sphinx with a sand-gold lion body, ornate royal striped headdress, a calm pharaoh face of stone, falcon wings spread, glowing blue eyes. Halo: a ring of golden sandstone hieroglyphs."
+  ],
+  [
+   "priestess_high",
+   2,
+   "High Priestess of Inanna: the senior form of the Priestess of Uruk, richer lapis and gold robes, tall headdress with a larger eight-pointed star, holding a lantern of glowing sacred water."
+  ],
+  [
+   "priestess_oracle",
+   3,
+   "Oracle of the Ziggurat: Mesopotamian seer in deep blue robes with gold stars, a sheer veil, glowing white eyes, holding a staff topped with a floating stone tablet, small omen symbols orbiting the tablet."
+  ],
+  [
+   "gilgamesh_king",
+   4,
+   "Gilgamesh, King of Uruk: regal form with a taller bull-horn crown, long curled black beard with gold beads, deep blue royal robe over bronze and lapis armor, swinging a great bronze axe, a stone tablet at his hip. Not gold armor, not blond. Halo: a ring shaped like the walls of a city."
+  ],
+  [
+   "perseus",
+   3,
+   "Perseus, son of Danae: young Greek hero with curly dark hair, winged sandals, a polished mirrored round shield, a curved harpe sword, short red and white tunic, bronze armor, the mirror shield gleaming."
+  ],
+  [
+   "perseus_slayer",
+   4,
+   "Perseus, Gorgon-Slayer: Perseus as a god, winged helm, glowing winged sandals, mirrored shield, a golden harpe sword raised, a glowing stone-green light spilling from a sealed leather pouch at his belt. No gore. Halo: a ring of serpents turned to gold."
+  ]
+ ]
+}

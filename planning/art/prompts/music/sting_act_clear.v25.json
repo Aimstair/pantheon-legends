@@ -1,0 +1,37 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Stinger]",
+    "duration_ms": 4000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "short video game music stinger",
+     "fantasy mythology game",
+     "16-bit chiptune blended with lyre and orchestra",
+     "D Dorian",
+     "instrumental",
+     "clean ending",
+     "bright triumphant fanfare",
+     "chiptune lead and brass",
+     "ends on a major chord"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade in",
+     "long reverb tail"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

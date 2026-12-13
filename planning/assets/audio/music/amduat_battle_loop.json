@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/amduat_battle_loop.mp3",
+ "bpm": 100.0,
+ "bars": 40,
+ "loop_start": 530432,
+ "loop_end": 4764136,
+ "loop_start_s": 12.028,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.134,
+ "typical_distance_one_bar_apart": 0.183,
+ "seam_waveform_correlation": 0.618,
+ "lufs_in": -14.4,
+ "lufs": -18.0,
+ "true_peak_db": -4.48,
+ "file": "assets/audio/music/amduat_battle_loop.ogg",
+ "sample_rate": 44100,
+ "seconds": 108.03,
+ "kb": 1382
+}

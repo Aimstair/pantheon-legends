@@ -1,0 +1,261 @@
+{
+ "frames": [
+  {
+   "filename": "pl-proc-sphinx-riddle 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 3.png",
+   "frame": {
+    "x": 0,
+    "y": 167,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 4.png",
+   "frame": {
+    "x": 109,
+    "y": 167,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 5.png",
+   "frame": {
+    "x": 218,
+    "y": 167,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 6.png",
+   "frame": {
+    "x": 0,
+    "y": 334,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 7.png",
+   "frame": {
+    "x": 109,
+    "y": 334,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-proc-sphinx-riddle 8.png",
+   "frame": {
+    "x": 218,
+    "y": 334,
+    "w": 109,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9820359281437125
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-proc-sphinx-riddle.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 327,
+   "h": 501
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 164
+  },
+  "frameTags": [
+   {
+    "name": "pl-proc-sphinx-riddle",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ]
+ }
+}

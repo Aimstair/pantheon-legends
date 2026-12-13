@@ -1,0 +1,547 @@
+{
+ "frames": [
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 1.png",
+   "frame": {
+    "x": 391,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 2.png",
+   "frame": {
+    "x": 782,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 3.png",
+   "frame": {
+    "x": 1173,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 4.png",
+   "frame": {
+    "x": 1564,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 5.png",
+   "frame": {
+    "x": 0,
+    "y": 136,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 6.png",
+   "frame": {
+    "x": 391,
+    "y": 136,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 7.png",
+   "frame": {
+    "x": 782,
+    "y": 136,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 8.png",
+   "frame": {
+    "x": 1173,
+    "y": 136,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 9.png",
+   "frame": {
+    "x": 1564,
+    "y": 136,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 10.png",
+   "frame": {
+    "x": 0,
+    "y": 272,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 11.png",
+   "frame": {
+    "x": 391,
+    "y": 272,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 12.png",
+   "frame": {
+    "x": 782,
+    "y": 272,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 13.png",
+   "frame": {
+    "x": 1173,
+    "y": 272,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 14.png",
+   "frame": {
+    "x": 1564,
+    "y": 272,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 15.png",
+   "frame": {
+    "x": 0,
+    "y": 408,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 16.png",
+   "frame": {
+    "x": 391,
+    "y": 408,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 17.png",
+   "frame": {
+    "x": 782,
+    "y": 408,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 18.png",
+   "frame": {
+    "x": 1173,
+    "y": 408,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-pet-scarab-sun-ball-v2 19.png",
+   "frame": {
+    "x": 1564,
+    "y": 408,
+    "w": 391,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 391,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 391,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5038363171355499,
+    "y": 0.9264705882352942
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-pet-scarab-sun-ball-v2.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1955,
+   "h": 544
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 197,
+   "y": 126
+  },
+  "frameTags": [
+   {
+    "name": "pl-pet-scarab-sun-ball-v2",
+    "from": 0,
+    "to": 19,
+    "direction": "forward"
+   }
+  ]
+ }
+}

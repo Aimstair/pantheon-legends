@@ -1,0 +1,469 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-fenrir-enrage 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 1.png",
+   "frame": {
+    "x": 232,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 2.png",
+   "frame": {
+    "x": 464,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 3.png",
+   "frame": {
+    "x": 696,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 4.png",
+   "frame": {
+    "x": 928,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 5.png",
+   "frame": {
+    "x": 0,
+    "y": 261,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 6.png",
+   "frame": {
+    "x": 232,
+    "y": 261,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 7.png",
+   "frame": {
+    "x": 464,
+    "y": 261,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 8.png",
+   "frame": {
+    "x": 696,
+    "y": 261,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 9.png",
+   "frame": {
+    "x": 928,
+    "y": 261,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 10.png",
+   "frame": {
+    "x": 0,
+    "y": 522,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 11.png",
+   "frame": {
+    "x": 232,
+    "y": 522,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 12.png",
+   "frame": {
+    "x": 464,
+    "y": 522,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 13.png",
+   "frame": {
+    "x": 696,
+    "y": 522,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 14.png",
+   "frame": {
+    "x": 928,
+    "y": 522,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 15.png",
+   "frame": {
+    "x": 0,
+    "y": 783,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-fenrir-enrage 16.png",
+   "frame": {
+    "x": 232,
+    "y": 783,
+    "w": 232,
+    "h": 261
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 261
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 261
+   },
+   "pivot": {
+    "x": 0.5043103448275862,
+    "y": 0.896551724137931
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-fenrir-enrage.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1160,
+   "h": 1044
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 117,
+   "y": 234
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-fenrir-enrage",
+    "from": 0,
+    "to": 16,
+    "direction": "forward"
+   }
+  ]
+ }
+}

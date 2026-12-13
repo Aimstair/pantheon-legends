@@ -1,0 +1,178 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Charge]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a giant bull of heaven rampaging through an ancient Mesopotamian city",
+     "hybrid of 16-bit chiptune and orchestra",
+     "ancient lyre and reed pipe in the texture",
+     "galloping war drums",
+     "low brass and wordless choir",
+     "E minor",
+     "135 BPM",
+     "stampeding, heroic, desperate",
+     "instrumental",
+     "seamless game loop",
+     "galloping drum ostinato and chiptune arpeggios",
+     "brass stabs"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[Stand]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a giant bull of heaven rampaging through an ancient Mesopotamian city",
+     "hybrid of 16-bit chiptune and orchestra",
+     "ancient lyre and reed pipe in the texture",
+     "galloping war drums",
+     "low brass and wordless choir",
+     "E minor",
+     "135 BPM",
+     "stampeding, heroic, desperate",
+     "instrumental",
+     "seamless game loop",
+     "heroic melody on chiptune lead and lyre",
+     "choir chants"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Lull]",
+    "duration_ms": 20000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a giant bull of heaven rampaging through an ancient Mesopotamian city",
+     "hybrid of 16-bit chiptune and orchestra",
+     "ancient lyre and reed pipe in the texture",
+     "galloping war drums",
+     "low brass and wordless choir",
+     "E minor",
+     "135 BPM",
+     "stampeding, heroic, desperate",
+     "instrumental",
+     "seamless game loop",
+     "drums thin out to a heartbeat",
+     "reed pipe lament"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Rampage]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a giant bull of heaven rampaging through an ancient Mesopotamian city",
+     "hybrid of 16-bit chiptune and orchestra",
+     "ancient lyre and reed pipe in the texture",
+     "galloping war drums",
+     "low brass and wordless choir",
+     "E minor",
+     "135 BPM",
+     "stampeding, heroic, desperate",
+     "instrumental",
+     "seamless game loop",
+     "everything at full power",
+     "biggest drums"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 10000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a giant bull of heaven rampaging through an ancient Mesopotamian city",
+     "hybrid of 16-bit chiptune and orchestra",
+     "ancient lyre and reed pipe in the texture",
+     "galloping war drums",
+     "low brass and wordless choir",
+     "E minor",
+     "135 BPM",
+     "stampeding, heroic, desperate",
+     "instrumental",
+     "seamless game loop",
+     "drives straight back to the Charge",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

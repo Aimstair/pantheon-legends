@@ -1,0 +1,197 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Loki Mischief",
+ "fps": 14,
+ "frame_ms": 71,
+ "frames": 18,
+ "loop": false,
+ "canvas": {
+  "w": 152,
+  "h": 147
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 97,
+  "y": 121
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 108,
+    "h": 141
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -94,
+    "y": -118
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 18,
+   "frame": {
+    "w": 146,
+    "h": 141
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -94,
+    "y": -118
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 11,
+   "frame": {
+    "w": 100,
+    "h": 120
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -86,
+    "y": -105
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 102,
+    "h": 141
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -94,
+    "y": -118
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 3,
+   "frame": {
+    "w": 102,
+    "h": 119
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 3,
+     "columns": 2,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -94,
+    "y": -118
+   }
+  },
+  {
+   "name": "part-fire_blast",
+   "title": "the fire blast part",
+   "role": "impact",
+   "part": "fire_blast",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 11,
+   "frame": {
+    "w": 95,
+    "h": 92
+   },
+   "sheets": [
+    {
+     "file": "part-fire_blast.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -86,
+    "y": -105
+   }
+  },
+  {
+   "name": "part-slam_dust",
+   "title": "the slam dust part",
+   "part": "slam_dust",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 8,
+   "frames": 9,
+   "frame": {
+    "w": 92,
+    "h": 64
+   },
+   "sheets": [
+    {
+     "file": "part-slam_dust.png",
+     "first_frame": 0,
+     "frames": 9,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -78,
+    "y": -41
+   }
+  }
+ ]
+}

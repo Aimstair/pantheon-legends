@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/story_boss_theme_take1.mp3",
+ "bpm": 150.0,
+ "bars": 28,
+ "loop_start": 1201152,
+ "loop_end": 3176804,
+ "loop_start_s": 27.237,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.233,
+ "typical_distance_one_bar_apart": 0.361,
+ "seam_waveform_correlation": 0.539,
+ "lufs_in": -14.4,
+ "lufs": -18.0,
+ "true_peak_db": -5.3,
+ "file": "assets/audio/music/story_boss_theme.ogg",
+ "sample_rate": 44100,
+ "seconds": 72.036,
+ "kb": 937
+}

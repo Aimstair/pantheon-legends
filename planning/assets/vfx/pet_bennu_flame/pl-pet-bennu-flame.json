@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-pet-bennu-flame 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 1.png",
+   "frame": {
+    "x": 65,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 2.png",
+   "frame": {
+    "x": 130,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 3.png",
+   "frame": {
+    "x": 195,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 4.png",
+   "frame": {
+    "x": 0,
+    "y": 102,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 5.png",
+   "frame": {
+    "x": 65,
+    "y": 102,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 6.png",
+   "frame": {
+    "x": 130,
+    "y": 102,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 7.png",
+   "frame": {
+    "x": 195,
+    "y": 102,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 8.png",
+   "frame": {
+    "x": 0,
+    "y": 204,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 9.png",
+   "frame": {
+    "x": 65,
+    "y": 204,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 10.png",
+   "frame": {
+    "x": 130,
+    "y": 204,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-pet-bennu-flame 11.png",
+   "frame": {
+    "x": 195,
+    "y": 204,
+    "w": 65,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 65,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 65,
+    "h": 102
+   },
+   "pivot": {
+    "x": 0.49230769230769234,
+    "y": 0.8627450980392157
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-pet-bennu-flame.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 260,
+   "h": 306
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 32,
+   "y": 88
+  },
+  "frameTags": [
+   {
+    "name": "pl-pet-bennu-flame",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

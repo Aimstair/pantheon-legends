@@ -1,0 +1,146 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Kronos hourglass flip",
+ "fps": 15,
+ "frame_ms": 67,
+ "frames": 15,
+ "loop": false,
+ "canvas": {
+  "w": 126,
+  "h": 160
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 63,
+  "y": 157
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 12,
+   "frame": {
+    "w": 37,
+    "h": 47
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 12,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -17,
+    "y": -154
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 15,
+   "frame": {
+    "w": 120,
+    "h": 154
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -60,
+    "y": -154
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 12,
+   "frame": {
+    "w": 37,
+    "h": 47
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 12,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -17,
+    "y": -154
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 11,
+   "frame": {
+    "w": 28,
+    "h": 28
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -14,
+    "y": -154
+   }
+  },
+  {
+   "name": "part-collect_pop",
+   "title": "the collect pop part",
+   "role": "impact",
+   "part": "collect_pop",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 8,
+   "frames": 6,
+   "frame": {
+    "w": 37,
+    "h": 41
+   },
+   "sheets": [
+    {
+     "file": "part-collect_pop.png",
+     "first_frame": 0,
+     "frames": 6,
+     "columns": 3,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -17,
+    "y": -148
+   }
+  }
+ ]
+}

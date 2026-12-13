@@ -1,0 +1,147 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Melee Athena divine spear",
+ "fps": 16,
+ "frame_ms": 63,
+ "frames": 14,
+ "loop": false,
+ "canvas": {
+  "w": 112,
+  "h": 145
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 57,
+  "y": 121
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 95,
+    "h": 129
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -54,
+    "y": -109
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 106,
+    "h": 138
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -54,
+    "y": -118
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 95,
+    "h": 129
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -54,
+    "y": -109
+   }
+  },
+  {
+   "name": "part-thrust_streak",
+   "title": "the thrust streak part",
+   "role": "impact",
+   "part": "thrust_streak",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 61,
+    "h": 10
+   },
+   "sheets": [
+    {
+     "file": "part-thrust_streak.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -20,
+    "y": -70
+   }
+  },
+  {
+   "name": "part-feather_burst",
+   "title": "the feather burst part",
+   "part": "feather_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 10,
+   "frame": {
+    "w": 90,
+    "h": 129
+   },
+   "sheets": [
+    {
+     "file": "part-feather_burst.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -54,
+    "y": -109
+   }
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-fenrir-bite 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 1.png",
+   "frame": {
+    "x": 147,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 2.png",
+   "frame": {
+    "x": 294,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 3.png",
+   "frame": {
+    "x": 441,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 4.png",
+   "frame": {
+    "x": 588,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 5.png",
+   "frame": {
+    "x": 0,
+    "y": 164,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 6.png",
+   "frame": {
+    "x": 147,
+    "y": 164,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 7.png",
+   "frame": {
+    "x": 294,
+    "y": 164,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 8.png",
+   "frame": {
+    "x": 441,
+    "y": 164,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 9.png",
+   "frame": {
+    "x": 588,
+    "y": 164,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 10.png",
+   "frame": {
+    "x": 0,
+    "y": 328,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 11.png",
+   "frame": {
+    "x": 147,
+    "y": 328,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 12.png",
+   "frame": {
+    "x": 294,
+    "y": 328,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 13.png",
+   "frame": {
+    "x": 441,
+    "y": 328,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 14.png",
+   "frame": {
+    "x": 588,
+    "y": 328,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 15.png",
+   "frame": {
+    "x": 0,
+    "y": 492,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 16.png",
+   "frame": {
+    "x": 147,
+    "y": 492,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-fenrir-bite 17.png",
+   "frame": {
+    "x": 294,
+    "y": 492,
+    "w": 147,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5714285714285714,
+    "y": 0.7926829268292683
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-fenrir-bite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 735,
+   "h": 656
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 84,
+   "y": 130
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-fenrir-bite",
+    "from": 0,
+    "to": 17,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "gacha.schema.json",
+ "title": "gacha",
+ "type": "object",
+ "required": [
+  "data_version",
+  "tier_rates",
+  "pity",
+  "price"
+ ],
+ "properties": {
+  "$schema": {
+   "type": "string"
+  },
+  "data_version": {
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  "source": {
+   "type": "string"
+  },
+  "tier_rates": {
+   "type": "object"
+  },
+  "pity": {
+   "type": "object"
+  },
+  "price": {
+   "type": "object"
+  }
+ },
+ "$defs": {
+  "effect": {
+   "type": "object",
+   "required": [
+    "type"
+   ],
+   "properties": {
+    "type": {
+     "enum": [
+      "block_control",
+      "buff",
+      "burn",
+      "chain",
+      "cleanse",
+      "damage",
+      "damage_ignore_def",
+      "damage_ignore_shield",
+      "debuff",
+      "dispel_buffs",
+      "energy",
+      "energy_set",
+      "energy_start",
+      "every_n",
+      "execute",
+      "expose_back_row",
+      "freeze",
+      "heal",
+      "heal_from_damage",
+      "immune",
+      "mark",
+      "multi_hit",
+      "overflow",
+      "passive_stat",
+      "petrify",
+      "poison",
+      "repeat_hit",
+      "revive",
+      "scripted",
+      "shield",
+      "silence",
+      "slow",
+      "spawn",
+      "splash",
+      "status",
+      "stun",
+      "summon",
+      "survive_lethal",
+      "taunt"
+     ]
+    },
+    "target": {
+     "enum": [
+      "adjacent",
+      "all",
+      "all_except_front",
+      "ally.adjacent",
+      "ally.all",
+      "ally.all_split",
+      "ally.any",
+      "ally.back_row",
+      "ally.first_fallen",
+      "ally.front_row",
+      "ally.least_energy",
+      "ally.lowest_hp",
+      "ally.lowest_hp_pct",
+      "ally.random",
+      "ally.revived",
+      "ally.role.striker",
+      "ally.slot_minion",
+      "attacker",
+      "back_most",
+      "back_row",
+      "chain",
+      "chain_first",
+      "chain_next",
+      "enemy.all",
+      "enemy.allies",
+      "front",
+      "front_row",
+      "highest_atk",
+      "highest_atk_n",
+      "highest_hp",
+      "lowest_hp",
+      "marked",
+      "next_lowest_hp",
+      "random",
+      "random_n",
+      "same",
+      "self"
+     ]
+    },
+    "pct": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "s": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "n": {
+     "type": "integer"
+    },
+    "stat": {
+     "type": "string"
+    },
+    "chance": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "condition": {
+     "type": "object"
+    },
+    "handler": {
+     "enum": [
+      "death_roll",
+      "radiance_layers",
+      "same_target_stack"
+     ]
+    },
+    "text_key": {
+     "type": "string"
+    },
+    "params": {
+     "type": "object"
+    }
+   }
+  },
+  "reward": {
+   "type": "object",
+   "required": [
+    "item"
+   ],
+   "properties": {
+    "item": {
+     "type": "string"
+    },
+    "n": {
+     "type": "number",
+     "minimum": 0
+    },
+    "id": {
+     "type": "string"
+    },
+    "shiny": {
+     "type": "boolean"
+    }
+   }
+  },
+  "skill": {
+   "type": "object",
+   "required": [
+    "id",
+    "kind",
+    "name_key",
+    "effects"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z0-9_]+\\.[a-z0-9_]+$"
+    },
+    "kind": {
+     "enum": [
+      "basic",
+      "passive",
+      "ultimate"
+     ]
+    },
+    "name_key": {
+     "type": "string"
+    },
+    "effects": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/effect"
+     }
+    },
+    "trigger": {
+     "type": "object",
+     "required": [
+      "on"
+     ],
+     "properties": {
+      "on": {
+       "enum": [
+        "ally_death",
+        "ally_lethal_hit",
+        "ally_revived",
+        "always",
+        "basic_hit",
+        "crit",
+        "every_s",
+        "hit_taken",
+        "kill",
+        "run_start",
+        "self_death",
+        "self_hp_below",
+        "wave_start"
+       ]
+      }
+     }
+    },
+    "vfx": {
+     "type": "string"
+    }
+   }
+  },
+  "element": {
+   "enum": [
+    "flame",
+    "tide",
+    "storm",
+    "divine",
+    "abyss"
+   ]
+  },
+  "myth": {
+   "enum": [
+    "greek",
+    "norse",
+    "egyptian",
+    "mesopotamian"
+   ]
+  }
+ }
+}

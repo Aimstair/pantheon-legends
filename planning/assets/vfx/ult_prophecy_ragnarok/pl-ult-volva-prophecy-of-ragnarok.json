@@ -1,0 +1,599 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 1.png",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 2.png",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 3.png",
+   "frame": {
+    "x": 600,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 4.png",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 5.png",
+   "frame": {
+    "x": 0,
+    "y": 221,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 6.png",
+   "frame": {
+    "x": 200,
+    "y": 221,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 7.png",
+   "frame": {
+    "x": 400,
+    "y": 221,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 8.png",
+   "frame": {
+    "x": 600,
+    "y": 221,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 9.png",
+   "frame": {
+    "x": 800,
+    "y": 221,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 10.png",
+   "frame": {
+    "x": 0,
+    "y": 442,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 11.png",
+   "frame": {
+    "x": 200,
+    "y": 442,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 12.png",
+   "frame": {
+    "x": 400,
+    "y": 442,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 13.png",
+   "frame": {
+    "x": 600,
+    "y": 442,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 14.png",
+   "frame": {
+    "x": 800,
+    "y": 442,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 15.png",
+   "frame": {
+    "x": 0,
+    "y": 663,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 16.png",
+   "frame": {
+    "x": 200,
+    "y": 663,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 17.png",
+   "frame": {
+    "x": 400,
+    "y": 663,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 18.png",
+   "frame": {
+    "x": 600,
+    "y": 663,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 19.png",
+   "frame": {
+    "x": 800,
+    "y": 663,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 20.png",
+   "frame": {
+    "x": 0,
+    "y": 884,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volva-prophecy-of-ragnarok 21.png",
+   "frame": {
+    "x": 200,
+    "y": 884,
+    "w": 200,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 221
+   },
+   "pivot": {
+    "x": 0.605,
+    "y": 0.8868778280542986
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-volva-prophecy-of-ragnarok.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1000,
+   "h": 1105
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 121,
+   "y": 196
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-volva-prophecy-of-ragnarok",
+    "from": 0,
+    "to": 21,
+    "direction": "forward"
+   }
+  ]
+ }
+}

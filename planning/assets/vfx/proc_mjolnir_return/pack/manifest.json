@@ -1,0 +1,176 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Proc Mjolnir return",
+ "fps": 15,
+ "frame_ms": 67,
+ "frames": 9,
+ "loop": false,
+ "canvas": {
+  "w": 248,
+  "h": 127
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 65,
+  "y": 124
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 8,
+   "frame": {
+    "w": 200,
+    "h": 60
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -20,
+    "y": -100
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 9,
+   "frame": {
+    "w": 242,
+    "h": 121
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 9,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -62,
+    "y": -121
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 8,
+   "frame": {
+    "w": 200,
+    "h": 60
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 8,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -20,
+    "y": -100
+   }
+  },
+  {
+   "name": "part-projectile",
+   "title": "the projectile part, in place",
+   "role": "projectile",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 7,
+   "frame": {
+    "w": 60,
+    "h": 60
+   },
+   "sheets": [
+    {
+     "file": "part-projectile.png",
+     "first_frame": 0,
+     "frames": 7,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": 120,
+    "y": -100
+   },
+   "moves": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": -23.33,
+     "y": 0
+    },
+    {
+     "x": -46.67,
+     "y": 0
+    },
+    {
+     "x": -70,
+     "y": 0
+    },
+    {
+     "x": -93.33,
+     "y": 0
+    },
+    {
+     "x": -116.67,
+     "y": 0
+    },
+    {
+     "x": -140,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "name": "part-collect_pop",
+   "title": "the collect pop part",
+   "part": "collect_pop",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 2,
+   "frame": {
+    "w": 25,
+    "h": 22
+   },
+   "sheets": [
+    {
+     "file": "part-collect_pop.png",
+     "first_frame": 0,
+     "frames": 2,
+     "columns": 2,
+     "rows": 1
+    }
+   ],
+   "offset": {
+    "x": -11,
+    "y": -76
+   }
+  }
+ ]
+}

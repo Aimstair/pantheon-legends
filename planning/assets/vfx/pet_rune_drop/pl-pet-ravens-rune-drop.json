@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-pet-ravens-rune-drop 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 1.png",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 2.png",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 3.png",
+   "frame": {
+    "x": 378,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 4.png",
+   "frame": {
+    "x": 0,
+    "y": 188,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 5.png",
+   "frame": {
+    "x": 126,
+    "y": 188,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 6.png",
+   "frame": {
+    "x": 252,
+    "y": 188,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 7.png",
+   "frame": {
+    "x": 378,
+    "y": 188,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 8.png",
+   "frame": {
+    "x": 0,
+    "y": 376,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 9.png",
+   "frame": {
+    "x": 126,
+    "y": 376,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 10.png",
+   "frame": {
+    "x": 252,
+    "y": 376,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 11.png",
+   "frame": {
+    "x": 378,
+    "y": 376,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 12.png",
+   "frame": {
+    "x": 0,
+    "y": 564,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 13.png",
+   "frame": {
+    "x": 126,
+    "y": 564,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 14.png",
+   "frame": {
+    "x": 252,
+    "y": 564,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-pet-ravens-rune-drop 15.png",
+   "frame": {
+    "x": 378,
+    "y": 564,
+    "w": 126,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 188
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9840425531914894
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-pet-ravens-rune-drop.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 504,
+   "h": 752
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 63,
+   "y": 185
+  },
+  "frameTags": [
+   {
+    "name": "pl-pet-ravens-rune-drop",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Eruption]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a volcano prison of a storm giant",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "Greek bouzouki and lyre in the texture",
+     "pounding volcanic taiko and anvil percussion",
+     "low brass and wordless choir",
+     "C minor",
+     "140 BPM",
+     "fiery, colossal, urgent",
+     "instrumental",
+     "seamless game loop",
+     "relentless brass ostinato and fast chiptune arpeggios",
+     "pounding drums"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[Storm]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a volcano prison of a storm giant",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "Greek bouzouki and lyre in the texture",
+     "pounding volcanic taiko and anvil percussion",
+     "low brass and wordless choir",
+     "C minor",
+     "140 BPM",
+     "fiery, colossal, urgent",
+     "instrumental",
+     "seamless game loop",
+     "heroic counter-melody on chiptune lead and bouzouki",
+     "choir chants",
+     "thunder-like drum hits"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Lull]",
+    "duration_ms": 20000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a volcano prison of a storm giant",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "Greek bouzouki and lyre in the texture",
+     "pounding volcanic taiko and anvil percussion",
+     "low brass and wordless choir",
+     "C minor",
+     "140 BPM",
+     "fiery, colossal, urgent",
+     "instrumental",
+     "seamless game loop",
+     "low toms and tremolo strings",
+     "rumbling tension"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Inferno]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a volcano prison of a storm giant",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "Greek bouzouki and lyre in the texture",
+     "pounding volcanic taiko and anvil percussion",
+     "low brass and wordless choir",
+     "C minor",
+     "140 BPM",
+     "fiery, colossal, urgent",
+     "instrumental",
+     "seamless game loop",
+     "everything at full power",
+     "biggest drums"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 10000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic raid boss battle music, a volcano prison of a storm giant",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "Greek bouzouki and lyre in the texture",
+     "pounding volcanic taiko and anvil percussion",
+     "low brass and wordless choir",
+     "C minor",
+     "140 BPM",
+     "fiery, colossal, urgent",
+     "instrumental",
+     "seamless game loop",
+     "drives straight back to the Eruption",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

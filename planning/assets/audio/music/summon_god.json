@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/summon_god.mp3",
+ "lufs_in": -12.9,
+ "lufs": -18.0,
+ "true_peak_db": -6.15,
+ "file": "assets/audio/music/summon_god.ogg",
+ "sample_rate": 44100,
+ "seconds": 6.524,
+ "kb": 77
+}

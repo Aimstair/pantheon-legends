@@ -1,0 +1,234 @@
+{
+ "$schema": "schemas/unlocks.schema.json",
+ "data_version": "1.0.0",
+ "source": "GDD §7.2, ftue.md §4",
+ "unlocks": [
+  {
+   "system": "combat",
+   "at": "tutorial"
+  },
+  {
+   "system": "summon_x10",
+   "at": "tutorial"
+  },
+  {
+   "system": "squad",
+   "at": "tutorial"
+  },
+  {
+   "system": "equip_best",
+   "at": "tutorial"
+  },
+  {
+   "system": "leveling",
+   "at": "tutorial"
+  },
+  {
+   "system": "auto_next",
+   "at": "tutorial"
+  },
+  {
+   "system": "auto_repeat",
+   "at": "tutorial"
+  },
+  {
+   "system": "summon_x100",
+   "at": {
+    "level": 3
+   }
+  },
+  {
+   "system": "auto_summon",
+   "at": {
+    "level": 3
+   }
+  },
+  {
+   "system": "daily_quests",
+   "at": {
+    "level": 4
+   }
+  },
+  {
+   "system": "rewarded_ads",
+   "at": {
+    "level": 4
+   }
+  },
+  {
+   "system": "shop",
+   "at": {
+    "level": 5
+   }
+  },
+  {
+   "system": "pass",
+   "at": {
+    "level": 5
+   }
+  },
+  {
+   "system": "newcomer_offer",
+   "at": {
+    "level": 5
+   }
+  },
+  {
+   "system": "social",
+   "at": {
+    "level": 6
+   }
+  },
+  {
+   "system": "helper",
+   "at": {
+    "level": 6
+   }
+  },
+  {
+   "system": "chat",
+   "at": {
+    "level": 6
+   }
+  },
+  {
+   "system": "google_link_prompt",
+   "at": {
+    "level": 6
+   }
+  },
+  {
+   "system": "world_chat_post",
+   "at": {
+    "level": 7
+   }
+  },
+  {
+   "system": "ascension",
+   "at": {
+    "level": 7
+   }
+  },
+  {
+   "system": "auto_ult",
+   "at": {
+    "level": 7
+   }
+  },
+  {
+   "system": "altar",
+   "at": {
+    "level": 8
+   }
+  },
+  {
+   "system": "skill_enhance",
+   "at": {
+    "level": 9
+   }
+  },
+  {
+   "system": "codex",
+   "at": {
+    "level": 10
+   }
+  },
+  {
+   "system": "collection",
+   "at": {
+    "level": 10
+   }
+  },
+  {
+   "system": "evolution",
+   "at": {
+    "level": 12
+   }
+  },
+  {
+   "system": "blessings",
+   "at": {
+    "level": 30
+   }
+  },
+  {
+   "system": "events",
+   "at": {
+    "level": 40
+   }
+  },
+  {
+   "system": "featured_shrine",
+   "at": {
+    "level": 42
+   }
+  },
+  {
+   "system": "leaderboards",
+   "at": {
+    "level": 50
+   },
+   "version": "1.1"
+  },
+  {
+   "system": "marketplace",
+   "at": {
+    "level": 50,
+    "account_age_days": 7,
+    "google_linked": true
+   },
+   "version": "1.2"
+  },
+  {
+   "system": "infinite",
+   "at": {
+    "chapter_cleared": 1
+   },
+   "per_chapter": true
+  },
+  {
+   "system": "legend",
+   "at": {
+    "chapter_cleared": 1
+   },
+   "per_chapter": true
+  },
+  {
+   "system": "raid_tickets",
+   "at": {
+    "chapter_reached": 2
+   }
+  },
+  {
+   "system": "raid_1",
+   "at": {
+    "chapter_cleared": 2
+   }
+  },
+  {
+   "system": "gear",
+   "at": {
+    "chapter_cleared": 2
+   }
+  },
+  {
+   "system": "eggs",
+   "at": {
+    "chapter_reached": 3
+   }
+  },
+  {
+   "system": "pets",
+   "at": {
+    "chapter": 3,
+    "act": 1
+   }
+  },
+  {
+   "system": "raid_2",
+   "at": {
+    "chapter_cleared": 4
+   }
+  }
+ ]
+}

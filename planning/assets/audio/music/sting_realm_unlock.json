@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/sting_realm_unlock.mp3",
+ "lufs_in": -21.6,
+ "lufs": -18.0,
+ "true_peak_db": -2.47,
+ "file": "assets/audio/music/sting_realm_unlock.ogg",
+ "sample_rate": 44100,
+ "seconds": 5.637,
+ "kb": 67
+}

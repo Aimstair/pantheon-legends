@@ -1,0 +1,171 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Humbaba seven radiances",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 14,
+ "loop": true,
+ "canvas": {
+  "w": 241,
+  "h": 264
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 120,
+  "y": 240
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 118,
+    "h": 191
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -59,
+    "y": -170
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 235,
+    "h": 258
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -117,
+    "y": -237
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 118,
+    "h": 191
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -59,
+    "y": -170
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 110,
+    "h": 137
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -54,
+    "y": -123
+   }
+  },
+  {
+   "name": "part-orbit_motes",
+   "title": "the orbit motes part",
+   "part": "orbit_motes",
+   "depth": "behind",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 118,
+    "h": 51
+   },
+   "sheets": [
+    {
+     "file": "part-orbit_motes.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -59,
+    "y": -143
+   }
+  },
+  {
+   "name": "part-flame_aura",
+   "title": "the flame aura part",
+   "part": "flame_aura",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 109,
+    "h": 191
+   },
+   "sheets": [
+    {
+     "file": "part-flame_aura.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -54,
+    "y": -170
+   }
+  }
+ ]
+}

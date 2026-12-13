@@ -1,0 +1,131 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-storm-bolt 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 16
+   },
+   "pivot": {
+    "x": 0.8,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-storm-bolt 1.png",
+   "frame": {
+    "x": 50,
+    "y": 0,
+    "w": 50,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 16
+   },
+   "pivot": {
+    "x": 0.8,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-storm-bolt 2.png",
+   "frame": {
+    "x": 0,
+    "y": 16,
+    "w": 50,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 16
+   },
+   "pivot": {
+    "x": 0.8,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-storm-bolt 3.png",
+   "frame": {
+    "x": 50,
+    "y": 16,
+    "w": 50,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 16
+   },
+   "pivot": {
+    "x": 0.8,
+    "y": 0.5
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-storm-bolt.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 100,
+   "h": 32
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 40,
+   "y": 8
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-storm-bolt",
+    "from": 0,
+    "to": 3,
+    "direction": "forward"
+   }
+  ]
+ }
+}

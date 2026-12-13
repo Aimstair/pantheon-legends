@@ -1,0 +1,66 @@
+{
+ "$schema": "schemas/market.schema.json",
+ "data_version": "1.0.0",
+ "source": "GDD §9.11, economy §11.9",
+ "version": "1.2",
+ "currency": "offerings",
+ "fee": {
+  "base": 0.05,
+  "pass": 0.03
+ },
+ "tax": {
+  "base": 0.3,
+  "pass": 0.2
+ },
+ "listings": {
+  "base": 1,
+  "pass": 10
+ },
+ "purchases_per_day": 20,
+ "listing_hours": 48,
+ "relist_hold_days": 7,
+ "pricing": {
+  "open_days": 7,
+  "min_sales_to_cap": 20,
+  "band_pct": 20,
+  "band_pct_range": [
+   10,
+   20
+  ],
+  "average": "trimmed_mean_7d",
+  "trim": 0.1,
+  "recalc": "daily",
+  "floor": 1000,
+  "ceiling": 1000000000
+ },
+ "gates": {
+  "google_linked": true,
+  "account_age_days": 7,
+  "chapter_cleared": 2
+ },
+ "region_block_paid_items": [
+  "BE",
+  "NL",
+  "BR_under18"
+ ],
+ "unit_reset": {
+  "level": 1,
+  "ascension": 0,
+  "form": "kept",
+  "skills": 1,
+  "blessing": null,
+  "gear": "returned",
+  "refund": null
+ },
+ "tradable": [
+  "shiny_tier4",
+  "shiny_tier5",
+  "shiny_evolved",
+  "shiny_season_unit",
+  "raid_gear",
+  "event_gear",
+  "crest",
+  "core",
+  "pass_paid_cosmetic"
+ ]
+}

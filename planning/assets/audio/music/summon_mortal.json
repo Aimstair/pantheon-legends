@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/summon_mortal.mp3",
+ "lufs_in": -24.3,
+ "lufs": -19.1,
+ "true_peak_db": -2.37,
+ "file": "assets/audio/music/summon_mortal.ogg",
+ "sample_rate": 44100,
+ "seconds": 2.913,
+ "kb": 34
+}

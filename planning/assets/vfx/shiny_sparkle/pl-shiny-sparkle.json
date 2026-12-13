@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-shiny-sparkle 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 1.png",
+   "frame": {
+    "x": 117,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 2.png",
+   "frame": {
+    "x": 234,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 3.png",
+   "frame": {
+    "x": 351,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 4.png",
+   "frame": {
+    "x": 0,
+    "y": 137,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 5.png",
+   "frame": {
+    "x": 117,
+    "y": 137,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 6.png",
+   "frame": {
+    "x": 234,
+    "y": 137,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 7.png",
+   "frame": {
+    "x": 351,
+    "y": 137,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 8.png",
+   "frame": {
+    "x": 0,
+    "y": 274,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 9.png",
+   "frame": {
+    "x": 117,
+    "y": 274,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 10.png",
+   "frame": {
+    "x": 234,
+    "y": 274,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 11.png",
+   "frame": {
+    "x": 351,
+    "y": 274,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 12.png",
+   "frame": {
+    "x": 0,
+    "y": 411,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 13.png",
+   "frame": {
+    "x": 117,
+    "y": 411,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 14.png",
+   "frame": {
+    "x": 234,
+    "y": 411,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-shiny-sparkle 15.png",
+   "frame": {
+    "x": 351,
+    "y": 411,
+    "w": 117,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.47863247863247865,
+    "y": 0.9781021897810219
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-shiny-sparkle.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 468,
+   "h": 548
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 56,
+   "y": 134
+  },
+  "frameTags": [
+   {
+    "name": "pl-shiny-sparkle",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

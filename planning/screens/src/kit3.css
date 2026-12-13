@@ -1,0 +1,85 @@
+/* Pantheon Legends UI kit v3 — owner direction: bright and detailed, less chunky, our own Greek identity.
+   Two pixel densities: WORLD (background, units, effects) on a 640 × 360 grid, scaled ×3 on 1080p;
+   UI on a 960 × 540 grid, scaled ×2 on 1080p. In this file 1 CSS px = 1 UI px. */
+@import url(mockup.css);
+
+.s3 { position: relative; width: 960px; height: 540px; overflow: hidden; font-family: Pixelify; color: var(--n6); background: var(--ink); }
+.world { position: absolute; left: 0; top: 0; width: 640px; height: 360px; transform: scale(1.5); transform-origin: 0 0; image-rendering: pixelated; }
+.world img { image-rendering: pixelated; }
+.gshadow { position: absolute; height: 6px; border-radius: 50%; background: rgba(13, 11, 20, .5); }
+
+/* text */
+.L { font-family: Pixelify; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; color: var(--white); }
+.N { font-family: Silk; font-size: 16px; color: var(--white); }   /* numbers: Silkscreen at 16 = 2× its grid, crisp */
+.n8 { font-family: SilkB; font-size: 8px; color: var(--white); }
+.H { font-family: Pixelify; font-weight: 700; font-size: 20px; color: var(--g3); }
+.ol { text-shadow: 1px 0 var(--ink), -1px 0 var(--ink), 0 1px var(--ink), 0 -1px var(--ink), 1px 1px var(--ink), -1px -1px var(--ink), 1px -1px var(--ink), -1px 1px var(--ink), 0 2px var(--ink); }
+
+/* drachma coin button: enamel centre, gold rim, stepped (hard-stop) shading */
+.coin { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 38% 32%, var(--c3) 0 22%, var(--c2) 22% 62%, var(--c1) 62% 100%);
+  box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--g2), 0 0 0 5px var(--g0), 0 0 0 6px var(--ink), inset 0 0 0 2px rgba(255, 242, 179, .35), inset 0 -4px 0 rgba(13, 11, 20, .35); }
+.coin img { width: 32px; height: 32px; image-rendering: pixelated; filter: drop-shadow(0 2px 0 rgba(13, 11, 20, .6)); }
+.coin.sm img { width: 24px; height: 24px; }
+.coin .ct { position: absolute; top: -6px; right: -6px; background: var(--f2); border: 2px solid var(--ink); min-width: 18px; height: 18px; display: flex; align-items: center; justify-content: center; padding: 0 3px; }
+.coin .rd { position: absolute; top: -3px; right: -3px; width: 10px; height: 10px; background: var(--f2); border: 2px solid var(--ink); border-radius: 50%; }
+.coin.on { box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--g3), 0 0 0 5px var(--g1), 0 0 0 6px var(--ink), 0 0 10px 4px rgba(242, 208, 101, .55), inset 0 0 0 2px rgba(255, 242, 179, .45), inset 0 -4px 0 rgba(13, 11, 20, .35); }
+
+/* plaque: small gold-rimmed label under coins and medallions */
+.plq { position: absolute; display: flex; align-items: center; justify-content: center; gap: 4px; height: 18px; padding: 0 6px;
+  background: linear-gradient(var(--n2) 0 50%, var(--n1) 50% 100%); border: 2px solid var(--ink); box-shadow: inset 0 0 0 1px var(--g1); }
+
+/* framed panel with a Greek-key strip along the top edge */
+.fp { position: absolute; background: linear-gradient(#1b2350 0 50%, #151a3c 50% 100%); border: 2px solid var(--ink);
+  box-shadow: inset 0 0 0 2px var(--g2), inset 0 0 0 3px var(--g0), inset 0 0 0 4px #2a4fb8; }
+.fp .key { position: absolute; left: 6px; right: 6px; top: 5px; height: 8px; background: url(img/meander.png) repeat-x; image-rendering: pixelated; opacity: .9; }
+.fp .stud, .stud { position: absolute; width: 6px; height: 6px; background: var(--g3); border: 1px solid var(--g0); box-shadow: inset -1px -1px var(--g1); }
+
+/* pediment (temple gable) wave banner */
+.ped { position: absolute; }
+.ped .roof { position: absolute; left: 0; right: 0; top: 0; height: 30px; background: var(--ink); clip-path: polygon(0 100%, 50% 0, 100% 100%); }
+.ped .roof2 { position: absolute; left: 4px; right: 4px; top: 4px; height: 26px; background: var(--g2); clip-path: polygon(0 100%, 50% 0, 100% 100%); }
+.ped .roof3 { position: absolute; left: 12px; right: 12px; top: 10px; height: 20px; background: #142a6b; clip-path: polygon(0 100%, 50% 0, 100% 100%); }
+.ped .body { position: absolute; left: 0; right: 0; top: 28px; bottom: 0; background: linear-gradient(#1b2350 0 50%, #151a3c 50% 100%); border: 2px solid var(--ink); box-shadow: inset 0 0 0 2px var(--g2), inset 0 0 0 3px var(--g0); }
+.pips { position: absolute; display: flex; gap: 3px; }
+.pip { width: 9px; height: 9px; transform: rotate(45deg); border: 1px solid var(--ink); background: var(--n2); }
+.pip.done { background: var(--g2); } .pip.now { background: var(--white); box-shadow: 0 0 4px 2px var(--g3); } .pip.boss { background: var(--f1); width: 11px; height: 11px; }
+
+/* ultimate medallion: round portrait, Energy ring (conic), HP bar plaque */
+.med { position: absolute; width: 76px; height: 76px; border-radius: 50%;
+  background: conic-gradient(var(--ice2) 0 var(--en), #0d0b14 var(--en) 100%); box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--tf), 0 0 0 5px var(--ink); }
+.med .face { position: absolute; left: 7px; top: 7px; width: 62px; height: 62px; border-radius: 50%; overflow: hidden; background: var(--n2); box-shadow: 0 0 0 2px var(--ink); }
+.med .face img { width: 62px; height: 62px; image-rendering: pixelated; }
+.med .el { position: absolute; right: -2px; top: -2px; transform: scale(1.3); }
+.med.ready { background: conic-gradient(var(--g3) 0 100%); box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--g3), 0 0 0 5px var(--ink), 0 0 14px 5px rgba(242, 208, 101, .7); }
+.med.helper { box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--n5), 0 0 0 5px var(--ink); }
+.med .tap { position: absolute; left: 0; right: 0; bottom: -2px; text-align: center; }
+.hpbar { position: absolute; height: 7px; background: var(--ink); border: 1px solid var(--ink); }
+.hpbar > i { display: block; height: 100%; background: var(--leaf2); box-shadow: inset 0 2px var(--leaf3); }
+.hpbar.foe > i { background: var(--f1); box-shadow: inset 0 2px var(--f2); }
+
+/* currency tablet */
+.tab3 { position: absolute; display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 8px; background: linear-gradient(#1b2350 0 50%, #151a3c 50% 100%); border: 2px solid var(--ink); box-shadow: inset 0 0 0 2px var(--g2), inset 0 0 0 3px var(--g0); }
+.cur { width: 16px; height: 16px; image-rendering: pixelated; vertical-align: middle; }
+.L .cur { position: relative; top: -1px; }   /* caps-only pixel font: centre on the cap height */
+
+/* summon altar */
+.altar .flame { position: absolute; border-radius: 50%; background: radial-gradient(circle at 45% 40%, var(--white) 0 10%, var(--ab3) 10% 30%, var(--ab2) 30% 55%, rgba(82, 32, 110, .9) 55% 70%, rgba(82, 32, 110, 0) 71%); }
+.altar .base { position: absolute; background: linear-gradient(var(--n6) 0 30%, var(--n5) 30% 70%, var(--n4) 70% 100%); border: 2px solid var(--ink); box-shadow: inset 0 3px var(--white), inset 0 -3px var(--n3); }
+.ribbon3 { position: absolute; height: 20px; display: flex; align-items: center; gap: 6px; padding: 0 15px 0 8px; background: linear-gradient(#e0502a 0 30%, #a3261e 30% 80%, #5c1414 80%); border: 2px solid var(--ink); clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 50%, 100% 100%, 0 100%); }
+
+/* ===== centred labels (owner rule 2026-12-12: text sits in the exact centre of its box, equal gaps left/right and top/bottom).
+   .ctr covers the whole plaque / button / chip and centres its content with flex; line-height 1 puts Pixelify caps
+   within 0.25 px of true centre. Silkscreen numbers sit 1 px low in their em box, so a number that is a direct flex
+   item is lifted 1 px. Buttons: centre on the face above the 3-px lip (give the .ctr the face height). */
+.ctr { position: absolute; display: flex; align-items: center; justify-content: center; gap: 4px; line-height: 1; white-space: nowrap; }
+.ctr.col { flex-direction: column; }
+.ctr > .N, .ctr > .num, .ribbon3 > .N { position: relative; top: -1px; }
+.badge3 { position: absolute; display: flex; align-items: center; justify-content: center; line-height: 1; background: var(--f2); border: 2px solid var(--ink); box-sizing: border-box; }
+
+/* PixelLab icons are 32 px art shown in 16 px slots (= 32 screen px at 2x) */
+img[src^="img/ic/"]:not([src*="32."]) { width: 16px; height: 16px; image-rendering: pixelated; }
+
+.pips.sm { gap: 3px; align-items: center; } .pips.sm .pip { width: 7px; height: 7px; } .pips.sm .pip.boss { width: 9px; height: 9px; }
+/* icon beside a number in a flex box: the digit font sits 1 px low, so drop the icon to meet it */
+.ctr.N > img, .ctr.N > span > img { position: relative; top: 1px; }

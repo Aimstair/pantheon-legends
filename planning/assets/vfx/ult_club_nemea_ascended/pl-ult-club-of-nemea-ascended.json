@@ -1,0 +1,521 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 1.png",
+   "frame": {
+    "x": 267,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 2.png",
+   "frame": {
+    "x": 534,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 3.png",
+   "frame": {
+    "x": 801,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 4.png",
+   "frame": {
+    "x": 1068,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 5.png",
+   "frame": {
+    "x": 0,
+    "y": 229,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 6.png",
+   "frame": {
+    "x": 267,
+    "y": 229,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 7.png",
+   "frame": {
+    "x": 534,
+    "y": 229,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 8.png",
+   "frame": {
+    "x": 801,
+    "y": 229,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 9.png",
+   "frame": {
+    "x": 1068,
+    "y": 229,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 10.png",
+   "frame": {
+    "x": 0,
+    "y": 458,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 11.png",
+   "frame": {
+    "x": 267,
+    "y": 458,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 12.png",
+   "frame": {
+    "x": 534,
+    "y": 458,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 13.png",
+   "frame": {
+    "x": 801,
+    "y": 458,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 14.png",
+   "frame": {
+    "x": 1068,
+    "y": 458,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 15.png",
+   "frame": {
+    "x": 0,
+    "y": 687,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 16.png",
+   "frame": {
+    "x": 267,
+    "y": 687,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 17.png",
+   "frame": {
+    "x": 534,
+    "y": 687,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-club-of-nemea-ascended 18.png",
+   "frame": {
+    "x": 801,
+    "y": 687,
+    "w": 267,
+    "h": 229
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 267,
+    "h": 229
+   },
+   "sourceSize": {
+    "w": 267,
+    "h": 229
+   },
+   "pivot": {
+    "x": 0.49812734082397003,
+    "y": 0.7685589519650655
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-club-of-nemea-ascended.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1335,
+   "h": 916
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 133,
+   "y": 176
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-club-of-nemea-ascended",
+    "from": 0,
+    "to": 18,
+    "direction": "forward"
+   }
+  ]
+ }
+}

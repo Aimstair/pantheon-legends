@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ishtar-star-portal 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 1.png",
+   "frame": {
+    "x": 121,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 2.png",
+   "frame": {
+    "x": 242,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 3.png",
+   "frame": {
+    "x": 363,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 4.png",
+   "frame": {
+    "x": 0,
+    "y": 204,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 5.png",
+   "frame": {
+    "x": 121,
+    "y": 204,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 6.png",
+   "frame": {
+    "x": 242,
+    "y": 204,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 7.png",
+   "frame": {
+    "x": 363,
+    "y": 204,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 8.png",
+   "frame": {
+    "x": 0,
+    "y": 408,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 9.png",
+   "frame": {
+    "x": 121,
+    "y": 408,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 10.png",
+   "frame": {
+    "x": 242,
+    "y": 408,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ishtar-star-portal 11.png",
+   "frame": {
+    "x": 363,
+    "y": 408,
+    "w": 121,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 204
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.6176470588235294
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ishtar-star-portal.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 484,
+   "h": 612
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 60,
+   "y": 126
+  },
+  "frameTags": [
+   {
+    "name": "pl-ishtar-star-portal",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Kronos devour time",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 22,
+ "loop": false,
+ "canvas": {
+  "w": 213,
+  "h": 356
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 106,
+  "y": 353
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 21,
+   "frame": {
+    "w": 159,
+    "h": 289
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 21,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -78,
+    "y": -350
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 207,
+    "h": 350
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -103,
+    "y": -350
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 19,
+   "frame": {
+    "w": 126,
+    "h": 149
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -62,
+    "y": -335
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 20,
+   "frame": {
+    "w": 159,
+    "h": 289
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 20,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -78,
+    "y": -350
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 19,
+   "frame": {
+    "w": 126,
+    "h": 126
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -62,
+    "y": -323
+   }
+  },
+  {
+   "name": "part-portal_swirl",
+   "title": "the portal swirl part",
+   "part": "portal_swirl",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 18,
+   "frame": {
+    "w": 125,
+    "h": 179
+   },
+   "sheets": [
+    {
+     "file": "part-portal_swirl.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -62,
+    "y": -350
+   }
+  },
+  {
+   "name": "part-charge_up",
+   "title": "the charge up part",
+   "role": "cast",
+   "part": "charge_up",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 19,
+   "frame": {
+    "w": 159,
+    "h": 158
+   },
+   "sheets": [
+    {
+     "file": "part-charge_up.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -78,
+    "y": -219
+   }
+  }
+ ]
+}

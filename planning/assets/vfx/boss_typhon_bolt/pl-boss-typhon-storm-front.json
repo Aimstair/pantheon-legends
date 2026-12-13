@@ -1,0 +1,599 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-typhon-storm-front 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 1.png",
+   "frame": {
+    "x": 129,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 2.png",
+   "frame": {
+    "x": 258,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 3.png",
+   "frame": {
+    "x": 387,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 4.png",
+   "frame": {
+    "x": 516,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 5.png",
+   "frame": {
+    "x": 0,
+    "y": 279,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 6.png",
+   "frame": {
+    "x": 129,
+    "y": 279,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 7.png",
+   "frame": {
+    "x": 258,
+    "y": 279,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 8.png",
+   "frame": {
+    "x": 387,
+    "y": 279,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 9.png",
+   "frame": {
+    "x": 516,
+    "y": 279,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 10.png",
+   "frame": {
+    "x": 0,
+    "y": 558,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 11.png",
+   "frame": {
+    "x": 129,
+    "y": 558,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 12.png",
+   "frame": {
+    "x": 258,
+    "y": 558,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 13.png",
+   "frame": {
+    "x": 387,
+    "y": 558,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 14.png",
+   "frame": {
+    "x": 516,
+    "y": 558,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 15.png",
+   "frame": {
+    "x": 0,
+    "y": 837,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 16.png",
+   "frame": {
+    "x": 129,
+    "y": 837,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 17.png",
+   "frame": {
+    "x": 258,
+    "y": 837,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 18.png",
+   "frame": {
+    "x": 387,
+    "y": 837,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 19.png",
+   "frame": {
+    "x": 516,
+    "y": 837,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 20.png",
+   "frame": {
+    "x": 0,
+    "y": 1116,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-typhon-storm-front 21.png",
+   "frame": {
+    "x": 129,
+    "y": 1116,
+    "w": 129,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 129,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 129,
+    "h": 279
+   },
+   "pivot": {
+    "x": 0.4883720930232558,
+    "y": 0.8530465949820788
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-typhon-storm-front.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 645,
+   "h": 1395
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 63,
+   "y": 238
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-typhon-storm-front",
+    "from": 0,
+    "to": 21,
+    "direction": "forward"
+   }
+  ]
+ }
+}

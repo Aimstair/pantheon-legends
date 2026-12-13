@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-status-poison 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 4.png",
+   "frame": {
+    "x": 0,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 5.png",
+   "frame": {
+    "x": 109,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 6.png",
+   "frame": {
+    "x": 218,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 7.png",
+   "frame": {
+    "x": 327,
+    "y": 124,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 8.png",
+   "frame": {
+    "x": 0,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 9.png",
+   "frame": {
+    "x": 109,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 10.png",
+   "frame": {
+    "x": 218,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 11.png",
+   "frame": {
+    "x": 327,
+    "y": 248,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 12.png",
+   "frame": {
+    "x": 0,
+    "y": 372,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 13.png",
+   "frame": {
+    "x": 109,
+    "y": 372,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 14.png",
+   "frame": {
+    "x": 218,
+    "y": 372,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-poison 15.png",
+   "frame": {
+    "x": 327,
+    "y": 372,
+    "w": 109,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9758064516129032
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-status-poison.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 496
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-status-poison",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

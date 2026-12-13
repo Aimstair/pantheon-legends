@@ -1,0 +1,261 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 1.png",
+   "frame": {
+    "x": 111,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 2.png",
+   "frame": {
+    "x": 222,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 3.png",
+   "frame": {
+    "x": 0,
+    "y": 124,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 4.png",
+   "frame": {
+    "x": 111,
+    "y": 124,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 5.png",
+   "frame": {
+    "x": 222,
+    "y": 124,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 6.png",
+   "frame": {
+    "x": 0,
+    "y": 248,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 7.png",
+   "frame": {
+    "x": 111,
+    "y": 248,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gorgon-slayer-stone-glint 8.png",
+   "frame": {
+    "x": 222,
+    "y": 248,
+    "w": 111,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5045045045045045,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-gorgon-slayer-stone-glint.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 333,
+   "h": 372
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 56,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-gorgon-slayer-stone-glint",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ]
+ }
+}

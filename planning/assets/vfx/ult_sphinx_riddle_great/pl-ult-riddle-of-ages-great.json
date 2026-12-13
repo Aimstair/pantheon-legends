@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-riddle-of-ages-great 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 1.png",
+   "frame": {
+    "x": 203,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 2.png",
+   "frame": {
+    "x": 406,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 3.png",
+   "frame": {
+    "x": 609,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 4.png",
+   "frame": {
+    "x": 0,
+    "y": 274,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 5.png",
+   "frame": {
+    "x": 203,
+    "y": 274,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 6.png",
+   "frame": {
+    "x": 406,
+    "y": 274,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 7.png",
+   "frame": {
+    "x": 609,
+    "y": 274,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 8.png",
+   "frame": {
+    "x": 0,
+    "y": 548,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 9.png",
+   "frame": {
+    "x": 203,
+    "y": 548,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 10.png",
+   "frame": {
+    "x": 406,
+    "y": 548,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 11.png",
+   "frame": {
+    "x": 609,
+    "y": 548,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 12.png",
+   "frame": {
+    "x": 0,
+    "y": 822,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 13.png",
+   "frame": {
+    "x": 203,
+    "y": 822,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 14.png",
+   "frame": {
+    "x": 406,
+    "y": 822,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-riddle-of-ages-great 15.png",
+   "frame": {
+    "x": 609,
+    "y": 822,
+    "w": 203,
+    "h": 274
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 274
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 274
+   },
+   "pivot": {
+    "x": 0.4975369458128079,
+    "y": 0.8503649635036497
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-riddle-of-ages-great.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 812,
+   "h": 1096
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 101,
+   "y": 233
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-riddle-of-ages-great",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

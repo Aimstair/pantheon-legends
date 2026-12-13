@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/sting_defeat.mp3",
+ "lufs_in": -24.3,
+ "lufs": -18.0,
+ "true_peak_db": -4.43,
+ "file": "assets/audio/music/sting_defeat.ogg",
+ "sample_rate": 44100,
+ "seconds": 3.937,
+ "kb": 47
+}

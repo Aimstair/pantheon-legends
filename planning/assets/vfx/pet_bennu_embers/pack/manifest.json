@@ -1,0 +1,172 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Pet Bennu embers",
+ "fps": 14,
+ "frame_ms": 71,
+ "frames": 14,
+ "loop": false,
+ "canvas": {
+  "w": 126,
+  "h": 180
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 63,
+  "y": 177
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 68,
+    "h": 126
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -40,
+    "y": -174
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 120,
+    "h": 174
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -60,
+    "y": -174
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 4,
+   "frame": {
+    "w": 26,
+    "h": 25
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 4,
+     "columns": 2,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -13,
+    "y": -73
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 68,
+    "h": 122
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -40,
+    "y": -174
+   }
+  },
+  {
+   "name": "part-cooling_sparks",
+   "title": "the cooling sparks part",
+   "role": "impact",
+   "part": "cooling_sparks",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 68,
+    "h": 61
+   },
+   "sheets": [
+    {
+     "file": "part-cooling_sparks.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -40,
+    "y": -174
+   }
+  },
+  {
+   "name": "part-heal_plus",
+   "title": "the heal plus part",
+   "part": "heal_plus",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 9,
+   "frame": {
+    "w": 26,
+    "h": 47
+   },
+   "sheets": [
+    {
+     "file": "part-heal_plus.png",
+     "first_frame": 0,
+     "frames": 9,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -13,
+    "y": -95
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/summon_primordial.mp3",
+ "lufs_in": -11.2,
+ "lufs": -18.0,
+ "true_peak_db": -7.75,
+ "file": "assets/audio/music/summon_primordial.ogg",
+ "sample_rate": 44100,
+ "seconds": 8.691,
+ "kb": 105
+}

@@ -1,0 +1,172 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Melee Valkyrie Queen golden feathers",
+ "fps": 16,
+ "frame_ms": 63,
+ "frames": 14,
+ "loop": false,
+ "canvas": {
+  "w": 148,
+  "h": 190
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 85,
+  "y": 132
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 13,
+   "frame": {
+    "w": 142,
+    "h": 184
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 13,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -82,
+    "y": -129
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 14,
+   "frame": {
+    "w": 142,
+    "h": 184
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -82,
+    "y": -129
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 7,
+   "frame": {
+    "w": 98,
+    "h": 24
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 7,
+     "columns": 3,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -61,
+    "y": -87
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 10,
+   "frame": {
+    "w": 142,
+    "h": 184
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -82,
+    "y": -129
+   }
+  },
+  {
+   "name": "part-spin_slash",
+   "title": "the spin slash part",
+   "role": "impact",
+   "part": "spin_slash",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 13,
+   "frame": {
+    "w": 142,
+    "h": 63
+   },
+   "sheets": [
+    {
+     "file": "part-spin_slash.png",
+     "first_frame": 0,
+     "frames": 13,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -82,
+    "y": -96
+   }
+  },
+  {
+   "name": "part-feather_burst",
+   "title": "the feather burst part",
+   "part": "feather_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 10,
+   "frame": {
+    "w": 137,
+    "h": 184
+   },
+   "sheets": [
+    {
+     "file": "part-feather_burst.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -80,
+    "y": -129
+   }
+  }
+ ]
+}

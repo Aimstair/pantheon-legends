@@ -1,0 +1,146 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Ride of the Valkyries",
+ "fps": 20,
+ "frame_ms": 50,
+ "frames": 34,
+ "loop": false,
+ "canvas": {
+  "w": 652,
+  "h": 285
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 329,
+  "y": 185
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 30,
+   "frame": {
+    "w": 646,
+    "h": 279
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 30,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -326,
+    "y": -182
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 34,
+   "frame": {
+    "w": 646,
+    "h": 279
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 34,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -326,
+    "y": -182
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 30,
+   "frame": {
+    "w": 646,
+    "h": 279
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 30,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -326,
+    "y": -182
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 3,
+   "frames": 22,
+   "frame": {
+    "w": 646,
+    "h": 170
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -326,
+    "y": -182
+   }
+  },
+  {
+   "name": "part-feather_burst",
+   "title": "the feather burst part",
+   "role": "impact",
+   "part": "feather_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 12,
+   "frames": 21,
+   "frame": {
+    "w": 176,
+    "h": 241
+   },
+   "sheets": [
+    {
+     "file": "part-feather_burst.png",
+     "first_frame": 0,
+     "frames": 21,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -85,
+    "y": -144
+   }
+  }
+ ]
+}

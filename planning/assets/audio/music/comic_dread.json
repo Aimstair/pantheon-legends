@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/comic_dread.mp3",
+ "bpm": 70.0,
+ "bars": 14,
+ "loop_start": 758784,
+ "loop_end": 2875712,
+ "loop_start_s": 17.206,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.024,
+ "typical_distance_one_bar_apart": 0.089,
+ "seam_waveform_correlation": 0.611,
+ "lufs_in": -20.6,
+ "lufs": -18.4,
+ "true_peak_db": -3.24,
+ "file": "assets/audio/music/comic_dread.ogg",
+ "sample_rate": 44100,
+ "seconds": 65.209,
+ "kb": 694
+}

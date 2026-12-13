@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-shield-jarl-wolf-flash 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 1.png",
+   "frame": {
+    "x": 117,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 2.png",
+   "frame": {
+    "x": 234,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 3.png",
+   "frame": {
+    "x": 351,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 4.png",
+   "frame": {
+    "x": 0,
+    "y": 126,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 5.png",
+   "frame": {
+    "x": 117,
+    "y": 126,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 6.png",
+   "frame": {
+    "x": 234,
+    "y": 126,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 7.png",
+   "frame": {
+    "x": 351,
+    "y": 126,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 8.png",
+   "frame": {
+    "x": 0,
+    "y": 252,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 9.png",
+   "frame": {
+    "x": 117,
+    "y": 252,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 10.png",
+   "frame": {
+    "x": 234,
+    "y": 252,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 11.png",
+   "frame": {
+    "x": 351,
+    "y": 252,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 12.png",
+   "frame": {
+    "x": 0,
+    "y": 378,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shield-jarl-wolf-flash 13.png",
+   "frame": {
+    "x": 117,
+    "y": 378,
+    "w": 117,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 126
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9761904761904762
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-shield-jarl-wolf-flash.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 468,
+   "h": 504
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 58,
+   "y": 123
+  },
+  "frameTags": [
+   {
+    "name": "pl-shield-jarl-wolf-flash",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

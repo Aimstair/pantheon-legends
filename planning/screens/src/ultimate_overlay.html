@@ -1,0 +1,20 @@
+  <!-- focus dim: ~30% darker except the caster and the targets (fades in with the hit-stop, out with the frieze) -->
+  <div class="t" style="left:0;top:0;width:960px;height:540px;z-index:40;background:rgba(13,11,20,.32);
+     -webkit-mask-image:radial-gradient(ellipse 80px 110px at 142px 330px, transparent 0 70%, #000 100%), radial-gradient(ellipse 210px 110px at 690px 330px, transparent 0 70%, #000 100%);
+     -webkit-mask-composite:source-in; mask-composite:intersect"></div>
+  <!-- ULTIMATE, 0.4 s after the tap: the 0.3 s hit-stop is over and the battle runs at full speed.
+       Spotlight fading on the caster; compact Living Frieze in the sky band; taps pass through it. -->
+  <div class="t" style="left:96px;top:0;width:92px;height:392px;z-index:41;background:linear-gradient(rgba(255,242,179,.04),rgba(255,242,179,.22));clip-path:polygon(40% 0,60% 0,100% 100%,0 100%)"></div>
+  <div class="t" style="left:84px;top:372px;width:118px;height:22px;z-index:41;border-radius:50%;background:rgba(255,242,179,.22)"></div>
+  <!-- chain lightning travelling through the enemies (effect placeholder) -->
+  <svg class="t" style="left:0;top:0;z-index:41" width="960" height="540"><polyline points="250,300 330,262 420,300 470,272 560,320 600,300 690,288 720,262 800,320" fill="none" stroke="#fff2b3" stroke-width="3"/><polyline points="250,300 330,262 420,300 470,272 560,320 600,300 690,288 720,262 800,320" fill="none" stroke="#f2d065" stroke-width="7" stroke-opacity=".35"/></svg>
+  <div class="t N ol" style="left:588px;top:280px;z-index:42;color:var(--g3);font-size:24px">3,912</div>
+  <div class="t N ol" style="left:700px;top:238px;z-index:42;color:var(--g3);font-size:24px">3,640</div>
+  <div class="t N ol" style="left:790px;top:284px;z-index:42;color:var(--g3);font-size:24px">4,105</div>
+
+  <img class="ui" src="img/ui/frieze_compact.png" style="left:250px;top:112px;z-index:43">
+  <img class="ui" src="img/zeus.png" style="left:238px;top:92px;width:112px;height:112px;z-index:44">
+  <!-- name + caption centred in the frieze's open marble band (frieze rows 45-85, columns 110-398 right of the bust) -->
+  <div class="ctr" style="left:360px;top:157px;width:288px;height:40px;flex-direction:column;gap:2px;z-index:45"><span style="font-family:Pixelify;font-weight:700;font-size:22px;line-height:1;letter-spacing:1px;color:var(--g3);text-shadow:0 2px 0 #5e3d0f,1px 0 var(--ink),-1px 0 var(--ink),0 -1px var(--ink),0 3px var(--ink)">AEGIS STORM</span><span class="L" style="font-size:10px;line-height:1;color:#3a3350;text-shadow:0 1px #ffffff">Zeus · God · all enemies</span></div>
+  <div class="t" style="left:700px;top:118px;z-index:45;display:flex;flex-direction:column;align-items:center">
+     <div class="N ol" style="font-size:16px;color:var(--g4)">CHAIN x2</div><div class="L ol" style="font-size:11px;color:var(--g3)">+20% · tap another!</div></div>

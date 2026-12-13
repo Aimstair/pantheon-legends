@@ -1,0 +1,235 @@
+{
+ "frames": [
+  {
+   "filename": "pl-proc-perseus-mirror-block 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 1.png",
+   "frame": {
+    "x": 117,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 2.png",
+   "frame": {
+    "x": 234,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 3.png",
+   "frame": {
+    "x": 0,
+    "y": 129,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 4.png",
+   "frame": {
+    "x": 117,
+    "y": 129,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 5.png",
+   "frame": {
+    "x": 234,
+    "y": 129,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 6.png",
+   "frame": {
+    "x": 0,
+    "y": 258,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-perseus-mirror-block 7.png",
+   "frame": {
+    "x": 117,
+    "y": 258,
+    "w": 117,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49572649572649574,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-proc-perseus-mirror-block.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 351,
+   "h": 387
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 58,
+   "y": 126
+  },
+  "frameTags": [
+   {
+    "name": "pl-proc-perseus-mirror-block",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ]
+ }
+}

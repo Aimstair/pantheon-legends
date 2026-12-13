@@ -1,0 +1,172 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Typhon storm front",
+ "fps": 20,
+ "frame_ms": 50,
+ "frames": 22,
+ "loop": false,
+ "canvas": {
+  "w": 129,
+  "h": 279
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 63,
+  "y": 238
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 113,
+    "h": 273
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -50,
+    "y": -235
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 123,
+    "h": 273
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -60,
+    "y": -235
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 67,
+    "h": 239
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -31,
+    "y": -235
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 2,
+   "frames": 19,
+   "frame": {
+    "w": 113,
+    "h": 241
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -50,
+    "y": -203
+   }
+  },
+  {
+   "name": "part-storm_strike",
+   "title": "the storm strike part",
+   "role": "impact",
+   "part": "storm_strike",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 113,
+    "h": 273
+   },
+   "sheets": [
+    {
+     "file": "part-storm_strike.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -50,
+    "y": -235
+   }
+  },
+  {
+   "name": "part-zap_hit",
+   "title": "the zap hit part",
+   "part": "zap_hit",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 15,
+   "frame": {
+    "w": 65,
+    "h": 45
+   },
+   "sheets": [
+    {
+     "file": "part-zap_hit.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -26,
+    "y": -79
+   }
+  }
+ ]
+}

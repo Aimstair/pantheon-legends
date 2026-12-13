@@ -1,0 +1,231 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Projectile Tiamat water serpent",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 12,
+ "loop": false,
+ "canvas": {
+  "w": 211,
+  "h": 69
+ },
+ "anchor": {
+  "kind": "origin",
+  "x": 152,
+  "y": 186
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 205,
+    "h": 63
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -149,
+    "y": -183
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 188,
+    "h": 53
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -140,
+    "y": -177
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 205,
+    "h": 63
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -149,
+    "y": -183
+   }
+  },
+  {
+   "name": "part-projectile",
+   "title": "the projectile part, in place",
+   "role": "projectile",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 41,
+    "h": 17
+   },
+   "sheets": [
+    {
+     "file": "part-projectile.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -149,
+    "y": -137
+   },
+   "moves": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 18.18,
+     "y": 0
+    },
+    {
+     "x": 36.36,
+     "y": 0
+    },
+    {
+     "x": 54.55,
+     "y": 0
+    },
+    {
+     "x": 72.73,
+     "y": 0
+    },
+    {
+     "x": 90.91,
+     "y": 0
+    },
+    {
+     "x": 109.09,
+     "y": 0
+    },
+    {
+     "x": 127.27,
+     "y": 0
+    },
+    {
+     "x": 145.45,
+     "y": 0
+    },
+    {
+     "x": 163.64,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "name": "part-bubbles_rise",
+   "title": "the bubbles rise part, in place",
+   "role": "projectile",
+   "part": "bubbles_rise",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 10,
+   "frame": {
+    "w": 39,
+    "h": 60
+   },
+   "sheets": [
+    {
+     "file": "part-bubbles_rise.png",
+     "first_frame": 0,
+     "frames": 10,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -145,
+    "y": -183
+   },
+   "moves": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 18.18,
+     "y": 0
+    },
+    {
+     "x": 36.36,
+     "y": 0
+    },
+    {
+     "x": 54.55,
+     "y": 0
+    },
+    {
+     "x": 72.73,
+     "y": 0
+    },
+    {
+     "x": 90.91,
+     "y": 0
+    },
+    {
+     "x": 109.09,
+     "y": 0
+    },
+    {
+     "x": 127.27,
+     "y": 0
+    },
+    {
+     "x": 145.45,
+     "y": 0
+    },
+    {
+     "x": 163.64,
+     "y": 0
+    }
+   ]
+  }
+ ]
+}

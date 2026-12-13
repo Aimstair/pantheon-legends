@@ -1,0 +1,293 @@
+{
+ "$schema": "schemas/shop.schema.json",
+ "data_version": "1.0.0",
+ "source": "GDD §10, economy §11.7–§11.8",
+ "products": [
+  {
+   "id": "pl_ad_free",
+   "type": "non_consumable",
+   "usd": 4.99,
+   "grants": [
+    {
+     "item": "perk",
+     "id": "ad_free"
+    }
+   ]
+  },
+  {
+   "id": "pl_pass_s1",
+   "type": "non_consumable_seasonal",
+   "usd": 4.99,
+   "grants": [
+    {
+     "item": "pass_paid",
+     "season": 1
+    }
+   ]
+  },
+  {
+   "id": "pl_newcomer",
+   "type": "non_consumable",
+   "usd": 1.99,
+   "window_h": 72,
+   "once": true,
+   "grants": [
+    {
+     "item": "unit_choice",
+     "tier": 4,
+     "pool": "launch_gods",
+     "paid_origin": true
+    },
+    {
+     "item": "xp_scroll",
+     "n": 500
+    },
+    {
+     "item": "gold",
+     "n": 300000
+    },
+    {
+     "item": "ore",
+     "n": 3000
+    },
+    {
+     "item": "perk",
+     "id": "speed_3x",
+     "days": 3
+    },
+    {
+     "item": "frame",
+     "id": "frame_laurel_summoner"
+    }
+   ]
+  },
+  {
+   "id": "pl_supporter",
+   "type": "non_consumable",
+   "usd": 2.99,
+   "grants": [
+    {
+     "item": "frame",
+     "id": "frame_founder"
+    },
+    {
+     "item": "title",
+     "id": "title.founder"
+    },
+    {
+     "item": "ichor",
+     "n": 200
+    }
+   ]
+  },
+  {
+   "id": "pl_ichor_60",
+   "type": "consumable",
+   "usd": 0.99,
+   "grants": [
+    {
+     "item": "ichor",
+     "n": 60
+    }
+   ]
+  },
+  {
+   "id": "pl_ichor_330",
+   "type": "consumable",
+   "usd": 4.99,
+   "grants": [
+    {
+     "item": "ichor",
+     "n": 330
+    }
+   ]
+  },
+  {
+   "id": "pl_ichor_700",
+   "type": "consumable",
+   "usd": 9.99,
+   "grants": [
+    {
+     "item": "ichor",
+     "n": 700
+    }
+   ]
+  },
+  {
+   "id": "pl_ichor_1500",
+   "type": "consumable",
+   "usd": 19.99,
+   "grants": [
+    {
+     "item": "ichor",
+     "n": 1500
+    }
+   ]
+  },
+  {
+   "id": "pl_offerings_20k",
+   "type": "consumable",
+   "usd": 0.99,
+   "region_switch": "ff_offering_packs",
+   "grants": [
+    {
+     "item": "offerings",
+     "n": 20000,
+     "counts_toward_cap": false
+    }
+   ]
+  },
+  {
+   "id": "pl_offerings_110k",
+   "type": "consumable",
+   "usd": 4.99,
+   "region_switch": "ff_offering_packs",
+   "grants": [
+    {
+     "item": "offerings",
+     "n": 110000,
+     "counts_toward_cap": false
+    }
+   ]
+  },
+  {
+   "id": "pl_offerings_240k",
+   "type": "consumable",
+   "usd": 9.99,
+   "region_switch": "ff_offering_packs",
+   "grants": [
+    {
+     "item": "offerings",
+     "n": 240000,
+     "counts_toward_cap": false
+    }
+   ]
+  },
+  {
+   "id": "pl_offerings_500k",
+   "type": "consumable",
+   "usd": 19.99,
+   "region_switch": "ff_offering_packs",
+   "grants": [
+    {
+     "item": "offerings",
+     "n": 500000,
+     "counts_toward_cap": false
+    }
+   ]
+  },
+  {
+   "id": "pl_skin_zeus_storm_tyrant",
+   "type": "non_consumable",
+   "usd": 4.99,
+   "ichor": 1000,
+   "grants": [
+    {
+     "item": "skin",
+     "id": "skin_zeus_storm_tyrant"
+    }
+   ]
+  },
+  {
+   "id": "pl_skin_thor_ragnarok",
+   "type": "non_consumable",
+   "usd": 4.99,
+   "ichor": 1000,
+   "grants": [
+    {
+     "item": "skin",
+     "id": "skin_thor_ragnarok"
+    }
+   ]
+  },
+  {
+   "id": "pl_skin_ra_sun_forged",
+   "type": "non_consumable",
+   "usd": 2.99,
+   "ichor": 600,
+   "grants": [
+    {
+     "item": "skin",
+     "id": "skin_ra_sun_forged"
+    }
+   ]
+  },
+  {
+   "id": "pl_skin_ishtar_queen_heaven",
+   "type": "non_consumable",
+   "usd": 2.99,
+   "ichor": 600,
+   "grants": [
+    {
+     "item": "skin",
+     "id": "skin_ishtar_queen_heaven"
+    }
+   ]
+  }
+ ],
+ "skins": {
+  "skin_zeus_storm_tyrant": {
+   "unit": "zeus",
+   "fx_colour": "violet",
+   "vfx_set": "skin_zeus_storm_tyrant"
+  },
+  "skin_thor_ragnarok": {
+   "unit": "thor",
+   "fx_colour": "red_orange",
+   "vfx_set": "skin_thor_ragnarok"
+  },
+  "skin_ra_sun_forged": {
+   "unit": "ra",
+   "fx_colour": "molten_orange",
+   "vfx_set": "skin_ra_sun_forged"
+  },
+  "skin_ishtar_queen_heaven": {
+   "unit": "ishtar",
+   "fx_colour": "lapis_gold",
+   "vfx_set": "skin_ishtar_queen_heaven"
+  },
+  "skin_loki_rune_bound": {
+   "unit": "loki",
+   "fx_colour": "violet",
+   "vfx_set": "skin_loki_rune_bound",
+   "source": "pass_s1_paid"
+  }
+ },
+ "ads": {
+  "placements": {
+   "offerings_2x": {
+    "per_day": 3,
+    "minutes": 30,
+    "ad_free": "still_needs_ad"
+   },
+   "offline_2x": {
+    "per_day": 1,
+    "ad_free": "auto"
+   },
+   "extra_chest": {
+    "per_day": 3,
+    "minutes_of_best_wave": 30,
+    "ad_free": "auto"
+   },
+   "revive": {
+    "per": "act_or_run",
+    "ad_free": "instant",
+    "no_fill": "free"
+   },
+   "legend_attempt": {
+    "per_day_per_line": 1,
+    "ad_free": "auto"
+   },
+   "ore_2x": {
+    "per_day": 2,
+    "minutes": 30,
+    "ad_free": "auto"
+   }
+  },
+  "no_interstitials": true,
+  "no_banners": true,
+  "unlock": {
+   "level": 4
+  }
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-loki-fire-dagger 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 1.png",
+   "frame": {
+    "x": 325,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 2.png",
+   "frame": {
+    "x": 650,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 3.png",
+   "frame": {
+    "x": 975,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 4.png",
+   "frame": {
+    "x": 0,
+    "y": 180,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 5.png",
+   "frame": {
+    "x": 325,
+    "y": 180,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 6.png",
+   "frame": {
+    "x": 650,
+    "y": 180,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 7.png",
+   "frame": {
+    "x": 975,
+    "y": 180,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 8.png",
+   "frame": {
+    "x": 0,
+    "y": 360,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 9.png",
+   "frame": {
+    "x": 325,
+    "y": 360,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 10.png",
+   "frame": {
+    "x": 650,
+    "y": 360,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-loki-fire-dagger 11.png",
+   "frame": {
+    "x": 975,
+    "y": 360,
+    "w": 325,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 325,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 325,
+    "h": 180
+   },
+   "pivot": {
+    "x": 0.4707692307692308,
+    "y": 0.9555555555555556
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-loki-fire-dagger.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1300,
+   "h": 540
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 153,
+   "y": 172
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-loki-fire-dagger",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

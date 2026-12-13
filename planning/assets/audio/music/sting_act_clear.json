@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/sting_act_clear.mp3",
+ "lufs_in": -16.5,
+ "lufs": -18.0,
+ "true_peak_db": -3.08,
+ "file": "assets/audio/music/sting_act_clear.ogg",
+ "sample_rate": 44100,
+ "seconds": 3.456,
+ "kb": 43
+}

@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 1.png",
+   "frame": {
+    "x": 331,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 2.png",
+   "frame": {
+    "x": 662,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 3.png",
+   "frame": {
+    "x": 993,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 4.png",
+   "frame": {
+    "x": 0,
+    "y": 159,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 5.png",
+   "frame": {
+    "x": 331,
+    "y": 159,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 6.png",
+   "frame": {
+    "x": 662,
+    "y": 159,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 7.png",
+   "frame": {
+    "x": 993,
+    "y": 159,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 8.png",
+   "frame": {
+    "x": 0,
+    "y": 318,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 9.png",
+   "frame": {
+    "x": 331,
+    "y": 318,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 10.png",
+   "frame": {
+    "x": 662,
+    "y": 318,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-ishtar-star-arrow 11.png",
+   "frame": {
+    "x": 993,
+    "y": 318,
+    "w": 331,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 331,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 331,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.48036253776435045,
+    "y": 0.949685534591195
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-ishtar-star-arrow.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1324,
+   "h": 477
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 159,
+   "y": 151
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-ishtar-star-arrow",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 1.png",
+   "frame": {
+    "x": 114,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 2.png",
+   "frame": {
+    "x": 228,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 3.png",
+   "frame": {
+    "x": 342,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 4.png",
+   "frame": {
+    "x": 0,
+    "y": 111,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 5.png",
+   "frame": {
+    "x": 114,
+    "y": 111,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 6.png",
+   "frame": {
+    "x": 228,
+    "y": 111,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 7.png",
+   "frame": {
+    "x": 342,
+    "y": 111,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 8.png",
+   "frame": {
+    "x": 0,
+    "y": 222,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 9.png",
+   "frame": {
+    "x": 114,
+    "y": 222,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 10.png",
+   "frame": {
+    "x": 228,
+    "y": 222,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 11.png",
+   "frame": {
+    "x": 342,
+    "y": 222,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 12.png",
+   "frame": {
+    "x": 0,
+    "y": 333,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 13.png",
+   "frame": {
+    "x": 114,
+    "y": 333,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 14.png",
+   "frame": {
+    "x": 228,
+    "y": 333,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-shieldmaiden-knotwork-shield 15.png",
+   "frame": {
+    "x": 342,
+    "y": 333,
+    "w": 114,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 111
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.972972972972973
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-shieldmaiden-knotwork-shield.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 456,
+   "h": 444
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 57,
+   "y": 108
+  },
+  "frameTags": [
+   {
+    "name": "pl-shieldmaiden-knotwork-shield",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

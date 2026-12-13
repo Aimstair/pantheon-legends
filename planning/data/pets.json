@@ -1,0 +1,194 @@
+{
+ "$schema": "schemas/pets.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat §10, GDD §5.7, economy §11.1",
+ "pets": [
+  {
+   "id": "scarab",
+   "name_key": "pet.scarab.name",
+   "sprite": "pets/pet_scarab.png",
+   "shiny_sprite": "pets/pet_scarab_shiny.png",
+   "skill_name_key": "pet.scarab.skill",
+   "tier": 2,
+   "element": "flame",
+   "myth": "egyptian",
+   "passive": {
+    "type": "passive_stat",
+    "target": "ally.all",
+    "stat": "def",
+    "pct": 5
+   },
+   "active": [
+    {
+     "type": "shield",
+     "target": "ally.front_row",
+     "pct": 10,
+     "source": "target.max_hp"
+    }
+   ],
+   "vfx": "pet_scarab_sunball"
+  },
+  {
+   "id": "ravens",
+   "name_key": "pet.ravens.name",
+   "sprite": "pets/pet_ravens.png",
+   "shiny_sprite": "pets/pet_ravens_shiny.png",
+   "skill_name_key": "pet.ravens.skill",
+   "tier": 2,
+   "element": "abyss",
+   "myth": "norse",
+   "passive": {
+    "type": "passive_stat",
+    "target": "ally.all",
+    "stat": "energy_gain",
+    "pct": 8
+   },
+   "active": [
+    {
+     "type": "energy",
+     "target": "ally.least_energy",
+     "n": 25
+    }
+   ],
+   "vfx": "pet_ravens_swoop"
+  },
+  {
+   "id": "pegasus",
+   "name_key": "pet.pegasus.name",
+   "sprite": "pets/pet_pegasus.png",
+   "shiny_sprite": "pets/pet_pegasus_shiny.png",
+   "skill_name_key": "pet.pegasus.skill",
+   "tier": 3,
+   "element": "divine",
+   "myth": "greek",
+   "passive": {
+    "type": "passive_stat",
+    "target": "ally.all",
+    "stat": "hp",
+    "pct": 5
+   },
+   "active": [
+    {
+     "type": "heal",
+     "target": "ally.lowest_hp",
+     "pct": 15,
+     "stat": "target.max_hp"
+    }
+   ],
+   "vfx": "pet_pegasus_feather"
+  },
+  {
+   "id": "cerberus",
+   "name_key": "pet.cerberus.name",
+   "sprite": "pets/pet_cerberus.png",
+   "shiny_sprite": "pets/pet_cerberus_shiny.png",
+   "skill_name_key": "pet.cerberus.skill",
+   "tier": 3,
+   "element": "abyss",
+   "myth": "greek",
+   "passive": {
+    "type": "passive_stat",
+    "target": "ally.all",
+    "stat": "atk",
+    "pct": 5
+   },
+   "active": [
+    {
+     "type": "multi_hit",
+     "target": "random",
+     "n": 3,
+     "pct": 80,
+     "atk_source": "squad_avg"
+    }
+   ],
+   "vfx": "pet_cerberus_bite"
+  },
+  {
+   "id": "sleipnir",
+   "name_key": "pet.sleipnir.name",
+   "sprite": "pets/pet_sleipnir.png",
+   "shiny_sprite": "pets/pet_sleipnir_shiny.png",
+   "skill_name_key": "pet.sleipnir.skill",
+   "tier": 3,
+   "element": "storm",
+   "myth": "norse",
+   "passive": {
+    "type": "passive_stat",
+    "target": "ally.all",
+    "stat": "spd",
+    "pct": 5
+   },
+   "active": [
+    {
+     "type": "buff",
+     "target": "ally.all",
+     "stat": "spd",
+     "pct": 30,
+     "s": 4
+    }
+   ],
+   "vfx": "pet_sleipnir_gallop"
+  },
+  {
+   "id": "bennu",
+   "name_key": "pet.bennu.name",
+   "sprite": "pets/pet_bennu.png",
+   "shiny_sprite": "pets/pet_bennu_shiny.png",
+   "skill_name_key": "pet.bennu.skill",
+   "tier": 4,
+   "element": "flame",
+   "myth": "egyptian",
+   "passive": {
+    "type": "passive_stat",
+    "target": "ally.all",
+    "stat": "healing",
+    "pct": 5
+   },
+   "active": [
+    {
+     "type": "heal",
+     "target": "ally.all",
+     "pct": 6,
+     "stat": "target.max_hp"
+    },
+    {
+     "type": "cleanse",
+     "target": "ally.all",
+     "n": 1
+    }
+   ],
+   "vfx": "pet_bennu_flame"
+  }
+ ],
+ "rules": {
+  "level_max": 60,
+  "level_scale_at_max": 2.0,
+  "ascension_mult": {
+   "0": 1.0,
+   "1": 1.05,
+   "2": 1.1,
+   "3": 1.2,
+   "4": 1.35,
+   "5": 1.5
+  },
+  "shiny_mult": 1.2,
+  "first_cast_s": 6,
+  "cooldown_s": 12,
+  "can_crit": false,
+  "storage_slots": 100
+ },
+ "eggs": {
+  "amduat": {
+   "chapter": 3,
+   "pets": {
+    "scarab": 0.35,
+    "ravens": 0.35,
+    "pegasus": 0.09,
+    "cerberus": 0.09,
+    "sleipnir": 0.09,
+    "bennu": 0.03
+   },
+   "shiny_chance": 0.01
+  }
+ }
+}

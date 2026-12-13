@@ -1,0 +1,182 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Assault]",
+    "duration_ms": 26000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic boss battle music for a mythology pixel-art RPG",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "heavy taiko and orchestral percussion",
+     "low brass and deep strings",
+     "powerful wordless choir chants",
+     "D Phrygian dominant avoided, use D natural minor",
+     "150 BPM",
+     "intense, menacing, heroic struggle",
+     "instrumental",
+     "seamless game loop",
+     "relentless ostinato strings and chiptune arpeggios",
+     "pounding drums",
+     "menacing brass motif"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "Hijaz scale",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[Clash]",
+    "duration_ms": 26000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic boss battle music for a mythology pixel-art RPG",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "heavy taiko and orchestral percussion",
+     "low brass and deep strings",
+     "powerful wordless choir chants",
+     "D Phrygian dominant avoided, use D natural minor",
+     "150 BPM",
+     "intense, menacing, heroic struggle",
+     "instrumental",
+     "seamless game loop",
+     "heroic counter-theme on chiptune lead against the brass",
+     "choir chants",
+     "double-time drums"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "Hijaz scale"
+    ]
+   },
+   {
+    "text": "[Desperate]",
+    "duration_ms": 20000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic boss battle music for a mythology pixel-art RPG",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "heavy taiko and orchestral percussion",
+     "low brass and deep strings",
+     "powerful wordless choir chants",
+     "D Phrygian dominant avoided, use D natural minor",
+     "150 BPM",
+     "intense, menacing, heroic struggle",
+     "instrumental",
+     "seamless game loop",
+     "drums drop to low toms",
+     "tremolo strings and choir swell",
+     "tension"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "Hijaz scale",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Onslaught]",
+    "duration_ms": 26000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic boss battle music for a mythology pixel-art RPG",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "heavy taiko and orchestral percussion",
+     "low brass and deep strings",
+     "powerful wordless choir chants",
+     "D Phrygian dominant avoided, use D natural minor",
+     "150 BPM",
+     "intense, menacing, heroic struggle",
+     "instrumental",
+     "seamless game loop",
+     "full orchestra and chiptune together",
+     "biggest drums",
+     "brass and choir at full power"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "Hijaz scale"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 10000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic boss battle music for a mythology pixel-art RPG",
+     "hybrid of 16-bit chiptune and dark orchestra",
+     "heavy taiko and orchestral percussion",
+     "low brass and deep strings",
+     "powerful wordless choir chants",
+     "D Phrygian dominant avoided, use D natural minor",
+     "150 BPM",
+     "intense, menacing, heroic struggle",
+     "instrumental",
+     "seamless game loop",
+     "ostinato drives straight back into the Assault",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "modern pop",
+     "Hijaz scale",
+     "final chord",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

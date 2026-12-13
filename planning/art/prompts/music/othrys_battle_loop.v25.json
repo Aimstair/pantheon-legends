@@ -1,0 +1,169 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[A groove]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "upbeat adventurous battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real bouzouki and lyre plucks and aulos flute",
+     "steady driving retro drums",
+     "D Dorian",
+     "128 BPM",
+     "instrumental",
+     "energetic but easy to listen to for hours",
+     "seamless game loop",
+     "driving bouzouki ostinato and chiptune arpeggios",
+     "triangle-wave bass",
+     "first phrase of a heroic D Dorian melody on the chiptune lead"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[B countermelody]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "upbeat adventurous battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real bouzouki and lyre plucks and aulos flute",
+     "steady driving retro drums",
+     "D Dorian",
+     "128 BPM",
+     "instrumental",
+     "energetic but easy to listen to for hours",
+     "seamless game loop",
+     "aulos flute countermelody over the same groove",
+     "lyre strums",
+     "lighter drums"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[A full]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "upbeat adventurous battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real bouzouki and lyre plucks and aulos flute",
+     "steady driving retro drums",
+     "D Dorian",
+     "128 BPM",
+     "instrumental",
+     "energetic but easy to listen to for hours",
+     "seamless game loop",
+     "full heroic melody on chiptune lead doubled by lyre",
+     "fuller drums",
+     "strings pad"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Bridge]",
+    "duration_ms": 18000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "upbeat adventurous battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real bouzouki and lyre plucks and aulos flute",
+     "steady driving retro drums",
+     "D Dorian",
+     "128 BPM",
+     "instrumental",
+     "energetic but easy to listen to for hours",
+     "seamless game loop",
+     "lighter breakdown with lyre and soft pad",
+     "drums on hi-hat only",
+     "tension rising"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 12000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "upbeat adventurous battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real bouzouki and lyre plucks and aulos flute",
+     "steady driving retro drums",
+     "D Dorian",
+     "128 BPM",
+     "instrumental",
+     "energetic but easy to listen to for hours",
+     "seamless game loop",
+     "drums and bouzouki return",
+     "leads straight back into the A groove",
+     "no ending"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord",
+     "fade out",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

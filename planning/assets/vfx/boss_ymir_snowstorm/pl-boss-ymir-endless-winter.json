@@ -1,0 +1,521 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-ymir-endless-winter 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 1.png",
+   "frame": {
+    "x": 255,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 2.png",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 3.png",
+   "frame": {
+    "x": 765,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 4.png",
+   "frame": {
+    "x": 1020,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 5.png",
+   "frame": {
+    "x": 0,
+    "y": 145,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 6.png",
+   "frame": {
+    "x": 255,
+    "y": 145,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 7.png",
+   "frame": {
+    "x": 510,
+    "y": 145,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 8.png",
+   "frame": {
+    "x": 765,
+    "y": 145,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 9.png",
+   "frame": {
+    "x": 1020,
+    "y": 145,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 10.png",
+   "frame": {
+    "x": 0,
+    "y": 290,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 11.png",
+   "frame": {
+    "x": 255,
+    "y": 290,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 12.png",
+   "frame": {
+    "x": 510,
+    "y": 290,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 13.png",
+   "frame": {
+    "x": 765,
+    "y": 290,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 14.png",
+   "frame": {
+    "x": 1020,
+    "y": 290,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 15.png",
+   "frame": {
+    "x": 0,
+    "y": 435,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 16.png",
+   "frame": {
+    "x": 255,
+    "y": 435,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 17.png",
+   "frame": {
+    "x": 510,
+    "y": 435,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-ymir-endless-winter 18.png",
+   "frame": {
+    "x": 765,
+    "y": 435,
+    "w": 255,
+    "h": 145
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 255,
+    "h": 145
+   },
+   "sourceSize": {
+    "w": 255,
+    "h": 145
+   },
+   "pivot": {
+    "x": 0.5058823529411764,
+    "y": 0.8551724137931035
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-ymir-endless-winter.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1275,
+   "h": 580
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 129,
+   "y": 124
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-ymir-endless-winter",
+    "from": 0,
+    "to": 18,
+    "direction": "forward"
+   }
+  ]
+ }
+}

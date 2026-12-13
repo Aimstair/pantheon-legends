@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ishtar-golden-return 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 1.png",
+   "frame": {
+    "x": 121,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 2.png",
+   "frame": {
+    "x": 242,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 3.png",
+   "frame": {
+    "x": 363,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 4.png",
+   "frame": {
+    "x": 0,
+    "y": 129,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 5.png",
+   "frame": {
+    "x": 121,
+    "y": 129,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 6.png",
+   "frame": {
+    "x": 242,
+    "y": 129,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 7.png",
+   "frame": {
+    "x": 363,
+    "y": 129,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 8.png",
+   "frame": {
+    "x": 0,
+    "y": 258,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 9.png",
+   "frame": {
+    "x": 121,
+    "y": 258,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 10.png",
+   "frame": {
+    "x": 242,
+    "y": 258,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 11.png",
+   "frame": {
+    "x": 363,
+    "y": 258,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 12.png",
+   "frame": {
+    "x": 0,
+    "y": 387,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 13.png",
+   "frame": {
+    "x": 121,
+    "y": 387,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 14.png",
+   "frame": {
+    "x": 242,
+    "y": 387,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ishtar-golden-return 15.png",
+   "frame": {
+    "x": 363,
+    "y": 387,
+    "w": 121,
+    "h": 129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 129
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 129
+   },
+   "pivot": {
+    "x": 0.49586776859504134,
+    "y": 0.9767441860465116
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ishtar-golden-return.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 484,
+   "h": 516
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 60,
+   "y": 126
+  },
+  "frameTags": [
+   {
+    "name": "pl-ishtar-golden-return",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

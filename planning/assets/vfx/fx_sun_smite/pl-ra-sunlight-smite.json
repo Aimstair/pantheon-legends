@@ -1,0 +1,365 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ra-sunlight-smite 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 4.png",
+   "frame": {
+    "x": 0,
+    "y": 157,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 5.png",
+   "frame": {
+    "x": 109,
+    "y": 157,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 6.png",
+   "frame": {
+    "x": 218,
+    "y": 157,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 7.png",
+   "frame": {
+    "x": 327,
+    "y": 157,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 8.png",
+   "frame": {
+    "x": 0,
+    "y": 314,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 9.png",
+   "frame": {
+    "x": 109,
+    "y": 314,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 10.png",
+   "frame": {
+    "x": 218,
+    "y": 314,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 11.png",
+   "frame": {
+    "x": 327,
+    "y": 314,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ra-sunlight-smite 12.png",
+   "frame": {
+    "x": 0,
+    "y": 471,
+    "w": 109,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8726114649681529
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ra-sunlight-smite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 628
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 137
+  },
+  "frameTags": [
+   {
+    "name": "pl-ra-sunlight-smite",
+    "from": 0,
+    "to": 12,
+    "direction": "forward"
+   }
+  ]
+ }
+}

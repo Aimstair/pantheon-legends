@@ -1,0 +1,149 @@
+/* Pantheon Legends — screen mockups. Layout per design/ui-spec.md v1.0.
+   1 CSS px = 1 logical px on the 640 × 360 safe area. Colours are PL-49 only. */
+@font-face { font-family: Pixelify; src: url(../../assets/fonts/PixelifySans.ttf); }
+@font-face { font-family: Silk; src: url(../../assets/fonts/Silkscreen-Regular.ttf); }
+@font-face { font-family: SilkB; src: url(../../assets/fonts/Silkscreen-Bold.ttf); }
+
+:root {
+  --ink: #0d0b14; --n1: #1f1a2e; --n2: #3a3350; --n3: #5c5470; --n4: #847c96; --n5: #b3abc0; --n6: #dcd6e4; --white: #ffffff;
+  --g0: #5e3d0f; --g1: #9a6a1c; --g2: #d4a02a; --g3: #f2d065; --g4: #fff2b3;
+  --ice1: #3a6f9e; --ice2: #6fb2e0; --ice3: #bfe8ff;
+  --f1: #a3261e; --f2: #e0502a; --f3: #ff9a3c;
+  --leaf1: #2f6b34; --leaf2: #5aa848; --leaf3: #a8dc6a;
+  --ab1: #52206e; --ab2: #8a3fb0; --ab3: #c98ce8;
+  --lap: #2a4fb8; --tq: #22a8a0;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--ink); }
+.screen { position: relative; width: 640px; height: 360px; overflow: hidden; font-family: Silk; font-size: 8px; color: var(--n6); }
+img, .px { image-rendering: pixelated; }
+.abs { position: absolute; }
+.bg { position: absolute; inset: 0; width: 640px; height: 360px; }
+.dim { position: absolute; inset: 0; background: rgba(13, 11, 20, .6); }
+.t12 { font-family: Pixelify; font-size: 12px; } .t16 { font-family: Pixelify; font-size: 16px; } .t24 { font-family: Pixelify; font-size: 24px; }
+.pix { font-family: Pixelify; }
+.gold { color: var(--g3); } .red { color: var(--f2); } .green { color: var(--leaf3); } .muted { color: var(--n5); } .blue { color: var(--ice3); }
+.shadow { text-shadow: 1px 0 var(--ink), -1px 0 var(--ink), 0 1px var(--ink), 0 -1px var(--ink); }
+
+/* 9-slice stand-ins */
+.panel { background: var(--n1); border: 2px solid var(--ink); box-shadow: inset 0 0 0 1px var(--n3), inset 0 0 0 2px var(--n1), inset 0 0 0 3px var(--g1); }
+.panel-plain { background: var(--n1); border: 2px solid var(--ink); box-shadow: inset 0 0 0 1px var(--n3); }
+.pill { background: rgba(13, 11, 20, .78); border: 1px solid var(--n3); border-radius: 0; display: flex; align-items: center; gap: 3px; padding: 0 4px; }
+.btn { display: flex; align-items: center; justify-content: center; flex-direction: column; border: 2px solid var(--ink); font-family: Pixelify; font-size: 16px; line-height: 1; }
+.btn-primary { background: var(--g2); color: var(--ink); box-shadow: inset 0 2px var(--g3), inset 0 -3px var(--g1); }
+.btn-secondary { background: var(--n2); color: var(--n6); box-shadow: inset 0 2px var(--n3), inset 0 -3px var(--n1); }
+.btn-danger { background: var(--f1); color: var(--white); box-shadow: inset 0 2px var(--f2), inset 0 -3px #5c1414; }
+.btn-icon { background: rgba(31, 26, 46, .9); color: var(--n6); box-shadow: inset 0 0 0 1px var(--n3); font-size: 12px; }
+.btn small, .cost { font-family: Silk; font-size: 8px; margin-top: 2px; }
+.locked { filter: grayscale(1) brightness(.6); }
+.dot { position: absolute; width: 7px; height: 7px; background: var(--f2); border: 1px solid var(--ink); top: -2px; right: -2px; }
+.badge { position: absolute; top: -4px; right: -4px; background: var(--f2); color: var(--white); border: 1px solid var(--ink); font-size: 8px; padding: 0 2px; line-height: 9px; }
+
+/* icons drawn as simple shapes (real icons come from B3) */
+.ic { display: inline-block; width: 12px; height: 12px; position: relative; flex: none; }
+.ic-off { background: var(--g2); transform: rotate(45deg) scale(.75); box-shadow: 0 0 0 1px var(--ink); }
+.ic-gold { background: var(--g3); border-radius: 50%; box-shadow: 0 0 0 1px var(--g0); }
+.ic-ich { background: var(--ab2); clip-path: polygon(50% 0, 100% 60%, 50% 100%, 0 60%); }
+.ic-ess { background: var(--ice2); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.ic-sword { background: var(--n5); clip-path: polygon(45% 0, 55% 0, 58% 65%, 80% 70%, 58% 76%, 58% 100%, 42% 100%, 42% 76%, 20% 70%, 42% 65%); }
+
+/* elements: shape + colour (style guide §7) */
+.el { display: inline-block; width: 12px; height: 12px; border: 1px solid var(--ink); }
+.el-flame { background: var(--f2); clip-path: polygon(50% 0, 100% 100%, 0 100%); border: 0; }
+.el-storm { background: var(--g3); clip-path: polygon(60% 0, 20% 55%, 50% 55%, 35% 100%, 85% 40%, 55% 40%); border: 0; }
+.el-tide { background: var(--ice2); border-radius: 50%; }
+.el-divine { background: var(--g4); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); border: 0; }
+.el-abyss { background: var(--ab2); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); border: 0; }
+
+/* tier frames */
+.tier1 { --tf: var(--n4); } .tier2 { --tf: #c4823e; } .tier3 { --tf: var(--n6); } .tier4 { --tf: var(--g2); }
+.tier5 { --tf: var(--ab3); }
+
+/* unit tile (ui-spec §5.4) */
+.tile { position: relative; width: 64px; height: 64px; background: var(--n2); border: 2px solid var(--tf, var(--n4)); box-shadow: 0 0 0 1px var(--ink); overflow: hidden; }
+.tile.abs { position: absolute; }
+.tile img { position: absolute; left: 0; top: 0; width: 60px; height: 60px; }
+.tile .lv { position: absolute; left: 1px; top: 1px; font-size: 8px; color: var(--white); background: rgba(13,11,20,.8); padding: 0 2px; }
+.tile .el { position: absolute; right: 1px; top: 1px; }
+.tile .stars { position: absolute; left: 1px; bottom: 1px; color: var(--g3); font-size: 8px; letter-spacing: -1px; text-shadow: 1px 1px var(--ink); }
+.tile .role { position: absolute; right: 1px; bottom: 1px; font-size: 8px; background: rgba(13,11,20,.8); padding: 0 1px; }
+.sil { position: absolute; left: 14px; top: 8px; width: 32px; height: 52px; background: rgba(92,84,112,.55); outline: 1px dashed var(--n5); border-radius: 16px 16px 4px 4px; }
+.sil::before { content: ""; position: absolute; left: 8px; top: -6px; width: 16px; height: 16px; border-radius: 50%; background: rgba(92,84,112,.55); }
+.ph-label { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; font-size: 8px; color: var(--n6); }
+
+/* bars */
+.bar { position: absolute; height: 4px; background: var(--ink); }
+.bar > i { display: block; height: 100%; }
+.hp > i { background: var(--leaf2); } .en > i { background: var(--ice2); } .en.ready > i { background: var(--g3); }
+.xp > i { background: var(--ab2); } .pity > i { background: var(--g2); }
+
+/* battlefield sprites */
+.unit { position: absolute; width: 96px; height: 96px; }
+.unit.boss { width: 192px; height: 192px; }
+.shadow-ell { position: absolute; width: 44px; height: 6px; background: rgba(13,11,20,.45); border-radius: 50%; }
+.dmg { position: absolute; font-family: Pixelify; font-size: 16px; color: var(--white); text-shadow: 1px 0 var(--ink), -1px 0 var(--ink), 0 1px var(--ink), 0 -1px var(--ink); }
+.dmg.crit { color: var(--g3); font-size: 24px; }
+
+/* annotation callouts (not part of the game UI) */
+.note { position: absolute; background: #ff00ff; color: #fff; font-family: Silk; font-size: 8px; padding: 1px 3px; z-index: 99; opacity: .9; }
+.mock-tag { position: absolute; right: 2px; bottom: 1px; font-size: 8px; color: rgba(255,255,255,.35); z-index: 99; }
+
+/* header bar for full screens (ui-spec §5.2) */
+.header { position: absolute; left: 0; top: 0; width: 640px; height: 48px; background: var(--n1); border-bottom: 2px solid var(--ink); box-shadow: inset 0 -1px var(--g1); display: flex; align-items: center; padding: 0 8px; gap: 8px; }
+.header .back { width: 40px; height: 40px; }
+.header .title { font-family: Pixelify; font-size: 16px; color: var(--g3); flex: 1; }
+.tabs { display: flex; gap: 2px; }
+.tab { height: 32px; padding: 0 10px; display: flex; align-items: center; background: var(--n2); border: 2px solid var(--ink); font-size: 8px; color: var(--n5); position: relative; }
+.tab.on { background: var(--n1); color: var(--g3); box-shadow: inset 0 -2px var(--g2); }
+.full { position: absolute; left: 0; top: 0; width: 640px; height: 360px; background: var(--n1); }
+
+/* ===== v2 kit: bright, chunky, gold-framed (owner direction, after Anime Pixel Legends' UI) ===== */
+.o1 { text-shadow: 1px 0 var(--ink), -1px 0 var(--ink), 0 1px var(--ink), 0 -1px var(--ink), 1px 1px var(--ink), -1px -1px var(--ink), 1px -1px var(--ink), -1px 1px var(--ink); }
+.lbl { font-family: SilkB; font-size: 8px; text-transform: uppercase; color: var(--white); }
+.big { font-family: Pixelify; font-weight: 700; color: var(--white); }
+/* gold-framed panel with rivets */
+.gframe { position: absolute; background: var(--n1); border: 2px solid var(--ink);
+  box-shadow: inset 0 0 0 2px var(--g2), inset 0 0 0 3px var(--g0), inset 0 0 0 4px var(--n2); }
+.gframe.lapis { background: #142a6b; box-shadow: inset 0 0 0 2px var(--g2), inset 0 0 0 3px var(--g0), inset 0 0 0 4px #2a4fb8; }
+.gframe::before, .gframe::after { content: ""; position: absolute; top: 3px; width: 3px; height: 3px; background: var(--g4); box-shadow: 0 calc(100% - 0px) 0 transparent; }
+.gframe::before { left: 3px; } .gframe::after { right: 3px; }
+/* colour-coded bevel buttons */
+.cb { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; border: 2px solid var(--ink);
+  background: var(--c2); box-shadow: inset 0 2px var(--c3), inset 2px 0 var(--c3), inset 0 -3px var(--c1), inset -2px 0 var(--c1); }
+.cb img { width: 32px; height: 32px; image-rendering: pixelated; }
+.c-red { --c1: #5c1414; --c2: #a3261e; --c3: #e0502a; }
+.c-purple { --c1: #2a1240; --c2: #52206e; --c3: #8a3fb0; }
+.c-orange { --c1: #5a2e14; --c2: #8f5527; --c3: #c4823e; }
+.c-green { --c1: #1d3b22; --c2: #2f6b34; --c3: #5aa848; }
+.c-blue { --c1: #142a6b; --c2: #2a4fb8; --c3: #5c86e8; }
+.c-teal { --c1: #0f6b6b; --c2: #22a8a0; --c3: #7ee8d6; }
+.c-pink { --c1: #52206e; --c2: #8a3fb0; --c3: #c98ce8; }
+.c-gold { --c1: #5e3d0f; --c2: #d4a02a; --c3: #fff2b3; }
+.c-navy { --c1: #0d0b14; --c2: #1f1a2e; --c3: #3a3350; }
+.ribbon { position: absolute; height: 16px; background: #a3261e; border: 2px solid var(--ink); box-shadow: inset 0 2px #e0502a, inset 0 -2px #5c1414; display: flex; align-items: center; padding: 0 6px; }
+/* floating HP bar over fighters */
+.fhp { position: absolute; width: 36px; height: 6px; background: var(--ink); border: 1px solid var(--ink); }
+.fhp > i { display: block; height: 100%; background: var(--leaf2); box-shadow: inset 0 1px var(--leaf3); }
+.fhp.foe > i { background: var(--f1); box-shadow: inset 0 1px var(--f2); }
+.fhp-n { position: absolute; font-family: SilkB; font-size: 8px; color: var(--white); }
+/* wide unit card */
+.ucard { position: absolute; width: 120px; height: 52px; background: var(--n1); border: 2px solid var(--ink);
+  box-shadow: inset 0 0 0 2px var(--tf), inset 0 0 0 3px var(--ink), inset 0 0 0 4px var(--n2); }
+.ucard .por { position: absolute; left: 4px; top: 4px; width: 40px; height: 40px; background: var(--n2); overflow: hidden; border-right: 1px solid var(--ink); }
+.ucard .por img { width: 40px; height: 40px; image-rendering: pixelated; }
+.ucard .nm { position: absolute; left: 47px; top: 4px; }
+.ucard .ic2 { position: absolute; left: 47px; top: 13px; display: flex; gap: 2px; align-items: center; }
+.ucard .lvl { position: absolute; left: 4px; top: 36px; font-family: SilkB; font-size: 8px; color: var(--g3); background: rgba(13,11,20,.85); padding: 0 2px; line-height: 9px; }
+.ucard .hpb { position: absolute; left: 47px; top: 25px; width: 68px; height: 9px; background: var(--ink); }
+.ucard .hpb > i { display: block; height: 100%; background: var(--leaf2); box-shadow: inset 0 1px var(--leaf3); }
+.ucard .hpb > span { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-family: SilkB; font-size: 8px; line-height: 9px; color: var(--white); }
+.ucard .enb { position: absolute; left: 47px; top: 37px; width: 68px; height: 5px; background: var(--ink); }
+.ucard .enb > i { display: block; height: 100%; background: var(--ice2); box-shadow: inset 0 1px var(--ice3); }
+.ucard.ready { box-shadow: inset 0 0 0 2px var(--g3), inset 0 0 0 3px var(--ink), inset 0 0 0 4px var(--n2), 0 0 0 1px var(--g3), 0 0 8px 2px var(--g3); }
+.ucard.ready .enb > i { background: var(--g3); box-shadow: inset 0 1px var(--g4); }
+.ucard.helper { border-style: dashed; }
+.stars8 { font-family: SilkB; font-size: 8px; color: var(--g3); letter-spacing: -1px; }
+.ice3 { color: var(--ice3); }
+
+/* PixelLab icons are 32 px art shown in 16 px slots (= 32 screen px at 2x) */
+img[src^="img/ic/"]:not([src*="32."]) { width: 16px; height: 16px; image-rendering: pixelated; }

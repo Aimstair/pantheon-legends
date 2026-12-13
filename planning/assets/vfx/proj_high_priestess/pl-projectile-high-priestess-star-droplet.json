@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 1.png",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 2.png",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 3.png",
+   "frame": {
+    "x": 960,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 4.png",
+   "frame": {
+    "x": 0,
+    "y": 164,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 5.png",
+   "frame": {
+    "x": 320,
+    "y": 164,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 6.png",
+   "frame": {
+    "x": 640,
+    "y": 164,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 7.png",
+   "frame": {
+    "x": 960,
+    "y": 164,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 8.png",
+   "frame": {
+    "x": 0,
+    "y": 328,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 9.png",
+   "frame": {
+    "x": 320,
+    "y": 328,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 10.png",
+   "frame": {
+    "x": 640,
+    "y": 328,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-high-priestess-star-droplet 11.png",
+   "frame": {
+    "x": 960,
+    "y": 328,
+    "w": 320,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.4625,
+    "y": 0.9512195121951219
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-high-priestess-star-droplet.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1280,
+   "h": 492
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 148,
+   "y": 156
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-high-priestess-star-droplet",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

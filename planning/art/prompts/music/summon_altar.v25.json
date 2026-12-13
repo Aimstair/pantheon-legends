@@ -1,0 +1,106 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Bed A]",
+    "duration_ms": 35000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "calm sacred ambient music for a summoning altar in a mythology game",
+     "sustained warm pads and soft choir hum",
+     "gentle lyre harmonics and soft bells",
+     "sparse, low, spacious",
+     "70 BPM, no drums",
+     "anticipation without tension",
+     "instrumental",
+     "seamless game loop",
+     "slow pad chords",
+     "occasional lyre harmonics"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "drums",
+     "melody lead"
+    ]
+   },
+   {
+    "text": "[Bed B]",
+    "duration_ms": 35000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "calm sacred ambient music for a summoning altar in a mythology game",
+     "sustained warm pads and soft choir hum",
+     "gentle lyre harmonics and soft bells",
+     "sparse, low, spacious",
+     "70 BPM, no drums",
+     "anticipation without tension",
+     "instrumental",
+     "seamless game loop",
+     "soft choir hum enters",
+     "distant bells"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "drums",
+     "melody lead"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 5000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "calm sacred ambient music for a summoning altar in a mythology game",
+     "sustained warm pads and soft choir hum",
+     "gentle lyre harmonics and soft bells",
+     "sparse, low, spacious",
+     "70 BPM, no drums",
+     "anticipation without tension",
+     "instrumental",
+     "seamless game loop",
+     "returns to the opening pad chord",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

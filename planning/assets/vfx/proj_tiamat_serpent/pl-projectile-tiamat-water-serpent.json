@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 1.png",
+   "frame": {
+    "x": 211,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 2.png",
+   "frame": {
+    "x": 422,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 3.png",
+   "frame": {
+    "x": 633,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 4.png",
+   "frame": {
+    "x": 0,
+    "y": 69,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 5.png",
+   "frame": {
+    "x": 211,
+    "y": 69,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 6.png",
+   "frame": {
+    "x": 422,
+    "y": 69,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 7.png",
+   "frame": {
+    "x": 633,
+    "y": 69,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 8.png",
+   "frame": {
+    "x": 0,
+    "y": 138,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 9.png",
+   "frame": {
+    "x": 211,
+    "y": 138,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 10.png",
+   "frame": {
+    "x": 422,
+    "y": 138,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-tiamat-water-serpent 11.png",
+   "frame": {
+    "x": 633,
+    "y": 138,
+    "w": 211,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.7203791469194313,
+    "y": 2.6956521739130435
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-tiamat-water-serpent.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 844,
+   "h": 207
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 152,
+   "y": 186
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-tiamat-water-serpent",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

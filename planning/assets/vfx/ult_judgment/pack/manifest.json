@@ -1,0 +1,172 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Judgment",
+ "fps": 16,
+ "frame_ms": 63,
+ "frames": 26,
+ "loop": false,
+ "canvas": {
+  "w": 109,
+  "h": 174
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 54,
+  "y": 171
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 25,
+   "frame": {
+    "w": 78,
+    "h": 160
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 25,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -41,
+    "y": -168
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 26,
+   "frame": {
+    "w": 103,
+    "h": 168
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 26,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -51,
+    "y": -168
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 25,
+   "frame": {
+    "w": 78,
+    "h": 160
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 25,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -41,
+    "y": -168
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 61,
+    "h": 62
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -30,
+    "y": -168
+   }
+  },
+  {
+   "name": "part-claw_swipe",
+   "title": "the claw swipe part",
+   "role": "impact",
+   "part": "claw_swipe",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 11,
+   "frames": 15,
+   "frame": {
+    "w": 72,
+    "h": 74
+   },
+   "sheets": [
+    {
+     "file": "part-claw_swipe.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -38,
+    "y": -91
+   }
+  },
+  {
+   "name": "part-crit_hit",
+   "title": "the crit hit part",
+   "part": "crit_hit",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 12,
+   "frames": 13,
+   "frame": {
+    "w": 78,
+    "h": 85
+   },
+   "sheets": [
+    {
+     "file": "part-crit_hit.png",
+     "first_frame": 0,
+     "frames": 13,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -41,
+    "y": -93
+   }
+  }
+ ]
+}

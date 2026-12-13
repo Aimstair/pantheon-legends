@@ -1,0 +1,235 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 1.png",
+   "frame": {
+    "x": 181,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 2.png",
+   "frame": {
+    "x": 362,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 3.png",
+   "frame": {
+    "x": 0,
+    "y": 158,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 4.png",
+   "frame": {
+    "x": 181,
+    "y": 158,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 5.png",
+   "frame": {
+    "x": 362,
+    "y": 158,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 6.png",
+   "frame": {
+    "x": 0,
+    "y": 316,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-bronze-colossus-shockwave-thrust 7.png",
+   "frame": {
+    "x": 181,
+    "y": 316,
+    "w": 181,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 181,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 181,
+    "h": 158
+   },
+   "pivot": {
+    "x": 0.4972375690607735,
+    "y": 0.7658227848101266
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-bronze-colossus-shockwave-thrust.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 543,
+   "h": 474
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 90,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-bronze-colossus-shockwave-thrust",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ]
+ }
+}

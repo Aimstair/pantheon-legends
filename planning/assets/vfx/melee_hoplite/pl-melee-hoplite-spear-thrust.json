@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 1.png",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 2.png",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 3.png",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 4.png",
+   "frame": {
+    "x": 0,
+    "y": 124,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 5.png",
+   "frame": {
+    "x": 128,
+    "y": 124,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 6.png",
+   "frame": {
+    "x": 256,
+    "y": 124,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 7.png",
+   "frame": {
+    "x": 384,
+    "y": 124,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 8.png",
+   "frame": {
+    "x": 0,
+    "y": 248,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 9.png",
+   "frame": {
+    "x": 128,
+    "y": 248,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 10.png",
+   "frame": {
+    "x": 256,
+    "y": 248,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-hoplite-spear-thrust 11.png",
+   "frame": {
+    "x": 384,
+    "y": 248,
+    "w": 128,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.4453125,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-hoplite-spear-thrust.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 372
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 57,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-hoplite-spear-thrust",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

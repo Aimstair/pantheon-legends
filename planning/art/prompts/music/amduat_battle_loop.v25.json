@@ -1,0 +1,182 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[A groove]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Egyptian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real oud, harp and sistrum",
+     "warm synth drones",
+     "darbuka and frame drum groove",
+     "A Phrygian mode without the augmented second",
+     "100 BPM",
+     "mysterious, sun-baked, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "oud ostinato and chiptune arpeggios",
+     "steady darbuka",
+     "melody begins on oud"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "intro",
+     "build from silence"
+    ]
+   },
+   {
+    "text": "[B]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Egyptian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real oud, harp and sistrum",
+     "warm synth drones",
+     "darbuka and frame drum groove",
+     "A Phrygian mode without the augmented second",
+     "100 BPM",
+     "mysterious, sun-baked, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "harp countermelody",
+     "sistrum shimmer",
+     "low synth drone swells"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[A full]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Egyptian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real oud, harp and sistrum",
+     "warm synth drones",
+     "darbuka and frame drum groove",
+     "A Phrygian mode without the augmented second",
+     "100 BPM",
+     "mysterious, sun-baked, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "melody on chiptune lead doubled by oud",
+     "fuller drums"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence"
+    ]
+   },
+   {
+    "text": "[Calm]",
+    "duration_ms": 18000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Egyptian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real oud, harp and sistrum",
+     "warm synth drones",
+     "darbuka and frame drum groove",
+     "A Phrygian mode without the augmented second",
+     "100 BPM",
+     "mysterious, sun-baked, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "oud and drone only",
+     "light hand drums",
+     "desert-night pad"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "silence"
+    ]
+   },
+   {
+    "text": "[Turnaround]",
+    "duration_ms": 12000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "Egyptian mythology battle music for a pixel-art idle RPG",
+     "16-bit chiptune foundation with real oud, harp and sistrum",
+     "warm synth drones",
+     "darbuka and frame drum groove",
+     "A Phrygian mode without the augmented second",
+     "100 BPM",
+     "mysterious, sun-baked, determined",
+     "instrumental",
+     "easy to listen to for hours",
+     "seamless game loop",
+     "drums return",
+     "leads straight back to the A groove",
+     "no ending"
+    ],
+    "negative_styles": [
+     "lyrics",
+     "sung words",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "harsh lead synth",
+     "modern pop",
+     "trap beats",
+     "fade out",
+     "final cadence",
+     "long silence",
+     "final chord",
+     "ritardando"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

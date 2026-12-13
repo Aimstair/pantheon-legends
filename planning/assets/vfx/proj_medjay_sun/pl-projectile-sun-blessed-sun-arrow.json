@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 1.png",
+   "frame": {
+    "x": 330,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 2.png",
+   "frame": {
+    "x": 660,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 3.png",
+   "frame": {
+    "x": 990,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 4.png",
+   "frame": {
+    "x": 0,
+    "y": 162,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 5.png",
+   "frame": {
+    "x": 330,
+    "y": 162,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 6.png",
+   "frame": {
+    "x": 660,
+    "y": 162,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 7.png",
+   "frame": {
+    "x": 990,
+    "y": 162,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 8.png",
+   "frame": {
+    "x": 0,
+    "y": 324,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 9.png",
+   "frame": {
+    "x": 330,
+    "y": 324,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 10.png",
+   "frame": {
+    "x": 660,
+    "y": 324,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-sun-blessed-sun-arrow 11.png",
+   "frame": {
+    "x": 990,
+    "y": 324,
+    "w": 330,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 330,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 162
+   },
+   "pivot": {
+    "x": 0.47878787878787876,
+    "y": 0.9506172839506173
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-sun-blessed-sun-arrow.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1320,
+   "h": 486
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 158,
+   "y": 154
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-sun-blessed-sun-arrow",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

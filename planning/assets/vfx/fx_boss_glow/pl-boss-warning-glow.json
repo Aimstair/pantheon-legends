@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-warning-glow 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 1.png",
+   "frame": {
+    "x": 249,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 2.png",
+   "frame": {
+    "x": 498,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 3.png",
+   "frame": {
+    "x": 747,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 4.png",
+   "frame": {
+    "x": 0,
+    "y": 262,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 5.png",
+   "frame": {
+    "x": 249,
+    "y": 262,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 6.png",
+   "frame": {
+    "x": 498,
+    "y": 262,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 7.png",
+   "frame": {
+    "x": 747,
+    "y": 262,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 8.png",
+   "frame": {
+    "x": 0,
+    "y": 524,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 9.png",
+   "frame": {
+    "x": 249,
+    "y": 524,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 10.png",
+   "frame": {
+    "x": 498,
+    "y": 524,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-warning-glow 11.png",
+   "frame": {
+    "x": 747,
+    "y": 524,
+    "w": 249,
+    "h": 262
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 262
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 262
+   },
+   "pivot": {
+    "x": 0.4979919678714859,
+    "y": 0.9389312977099237
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-warning-glow.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 996,
+   "h": 786
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 124,
+   "y": 246
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-warning-glow",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

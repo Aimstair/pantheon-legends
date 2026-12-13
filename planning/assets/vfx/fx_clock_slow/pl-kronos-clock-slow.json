@@ -1,0 +1,417 @@
+{
+ "frames": [
+  {
+   "filename": "pl-kronos-clock-slow 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 4.png",
+   "frame": {
+    "x": 0,
+    "y": 159,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 5.png",
+   "frame": {
+    "x": 109,
+    "y": 159,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 6.png",
+   "frame": {
+    "x": 218,
+    "y": 159,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 7.png",
+   "frame": {
+    "x": 327,
+    "y": 159,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 8.png",
+   "frame": {
+    "x": 0,
+    "y": 318,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 9.png",
+   "frame": {
+    "x": 109,
+    "y": 318,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 10.png",
+   "frame": {
+    "x": 218,
+    "y": 318,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 11.png",
+   "frame": {
+    "x": 327,
+    "y": 318,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 12.png",
+   "frame": {
+    "x": 0,
+    "y": 477,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 13.png",
+   "frame": {
+    "x": 109,
+    "y": 477,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-clock-slow 14.png",
+   "frame": {
+    "x": 218,
+    "y": 477,
+    "w": 109,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 159
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9811320754716981
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-kronos-clock-slow.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 636
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 156
+  },
+  "frameTags": [
+   {
+    "name": "pl-kronos-clock-slow",
+    "from": 0,
+    "to": 14,
+    "direction": "forward"
+   }
+  ]
+ }
+}

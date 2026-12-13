@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-heal 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 1.png",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 2.png",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 3.png",
+   "frame": {
+    "x": 378,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 4.png",
+   "frame": {
+    "x": 0,
+    "y": 157,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 5.png",
+   "frame": {
+    "x": 126,
+    "y": 157,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 6.png",
+   "frame": {
+    "x": 252,
+    "y": 157,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 7.png",
+   "frame": {
+    "x": 378,
+    "y": 157,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 8.png",
+   "frame": {
+    "x": 0,
+    "y": 314,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 9.png",
+   "frame": {
+    "x": 126,
+    "y": 314,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 10.png",
+   "frame": {
+    "x": 252,
+    "y": 314,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 11.png",
+   "frame": {
+    "x": 378,
+    "y": 314,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 12.png",
+   "frame": {
+    "x": 0,
+    "y": 471,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-heal 13.png",
+   "frame": {
+    "x": 126,
+    "y": 471,
+    "w": 126,
+    "h": 157
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 157
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 157
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9808917197452229
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-heal.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 504,
+   "h": 628
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 63,
+   "y": 154
+  },
+  "frameTags": [
+   {
+    "name": "pl-heal",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

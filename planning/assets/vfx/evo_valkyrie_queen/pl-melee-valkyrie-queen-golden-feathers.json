@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 1.png",
+   "frame": {
+    "x": 148,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 2.png",
+   "frame": {
+    "x": 296,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 3.png",
+   "frame": {
+    "x": 444,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 4.png",
+   "frame": {
+    "x": 0,
+    "y": 190,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 5.png",
+   "frame": {
+    "x": 148,
+    "y": 190,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 6.png",
+   "frame": {
+    "x": 296,
+    "y": 190,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 7.png",
+   "frame": {
+    "x": 444,
+    "y": 190,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 8.png",
+   "frame": {
+    "x": 0,
+    "y": 380,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 9.png",
+   "frame": {
+    "x": 148,
+    "y": 380,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 10.png",
+   "frame": {
+    "x": 296,
+    "y": 380,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 11.png",
+   "frame": {
+    "x": 444,
+    "y": 380,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 12.png",
+   "frame": {
+    "x": 0,
+    "y": 570,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-queen-golden-feathers 13.png",
+   "frame": {
+    "x": 148,
+    "y": 570,
+    "w": 148,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 148,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5743243243243243,
+    "y": 0.6947368421052632
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-valkyrie-queen-golden-feathers.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 592,
+   "h": 760
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 85,
+   "y": 132
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-valkyrie-queen-golden-feathers",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

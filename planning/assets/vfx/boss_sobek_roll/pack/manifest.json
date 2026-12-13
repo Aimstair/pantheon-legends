@@ -1,0 +1,197 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Boss Sobek death roll",
+ "fps": 20,
+ "frame_ms": 50,
+ "frames": 36,
+ "loop": false,
+ "canvas": {
+  "w": 133,
+  "h": 199
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 70,
+  "y": 131
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 36,
+   "frame": {
+    "w": 124,
+    "h": 193
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 36,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -67,
+    "y": -128
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 36,
+   "frame": {
+    "w": 127,
+    "h": 193
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 36,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -67,
+    "y": -128
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 36,
+   "frame": {
+    "w": 92,
+    "h": 36
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 36,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -46,
+    "y": -18
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 36,
+   "frame": {
+    "w": 124,
+    "h": 193
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 36,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -67,
+    "y": -128
+   }
+  },
+  {
+   "name": "part-churn_pool",
+   "title": "the churn pool part",
+   "part": "churn_pool",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 36,
+   "frame": {
+    "w": 92,
+    "h": 56
+   },
+   "sheets": [
+    {
+     "file": "part-churn_pool.png",
+     "first_frame": 0,
+     "frames": 36,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -46,
+    "y": -38
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 32,
+   "frame": {
+    "w": 115,
+    "h": 193
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 32,
+     "columns": 6,
+     "rows": 6
+    }
+   ],
+   "offset": {
+    "x": -58,
+    "y": -128
+   }
+  },
+  {
+   "name": "part-bite_side",
+   "title": "the bite side part",
+   "role": "impact",
+   "part": "bite_side",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 16,
+   "frames": 18,
+   "frame": {
+    "w": 107,
+    "h": 129
+   },
+   "sheets": [
+    {
+     "file": "part-bite_side.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -67,
+    "y": -114
+   }
+  }
+ ]
+}

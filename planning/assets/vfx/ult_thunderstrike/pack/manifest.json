@@ -1,0 +1,270 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Thunderstrike",
+ "fps": 18,
+ "frame_ms": 56,
+ "frames": 25,
+ "loop": false,
+ "canvas": {
+  "w": 268,
+  "h": 270
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 202,
+  "y": 258
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 25,
+   "frame": {
+    "w": 262,
+    "h": 264
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 25,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -199,
+    "y": -255
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 25,
+   "frame": {
+    "w": 262,
+    "h": 264
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 25,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -199,
+    "y": -255
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 10,
+   "frames": 15,
+   "frame": {
+    "w": 55,
+    "h": 264
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -25,
+    "y": -255
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 24,
+   "frame": {
+    "w": 262,
+    "h": 234
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 24,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -199,
+    "y": -228
+   }
+  },
+  {
+   "name": "part-projectile",
+   "title": "the projectile part, in place",
+   "role": "projectile",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 11,
+   "frame": {
+    "w": 60,
+    "h": 60
+   },
+   "sheets": [
+    {
+     "file": "part-projectile.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -199,
+    "y": -139
+   },
+   "moves": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 17.71,
+     "y": 5.21
+    },
+    {
+     "x": 35.42,
+     "y": 10.42
+    },
+    {
+     "x": 53.13,
+     "y": 15.63
+    },
+    {
+     "x": 70.83,
+     "y": 20.83
+    },
+    {
+     "x": 88.54,
+     "y": 26.04
+    },
+    {
+     "x": 106.25,
+     "y": 31.25
+    },
+    {
+     "x": 123.96,
+     "y": 36.46
+    },
+    {
+     "x": 141.67,
+     "y": 41.67
+    },
+    {
+     "x": 159.38,
+     "y": 46.88
+    },
+    {
+     "x": 170,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "name": "part-storm_strike",
+   "title": "the storm strike part",
+   "role": "impact",
+   "part": "storm_strike",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 10,
+   "frames": 15,
+   "frame": {
+    "w": 80,
+    "h": 228
+   },
+   "sheets": [
+    {
+     "file": "part-storm_strike.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -38,
+    "y": -255
+   }
+  },
+  {
+   "name": "part-zap_hit",
+   "title": "the zap hit part",
+   "part": "zap_hit",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 11,
+   "frames": 13,
+   "frame": {
+    "w": 101,
+    "h": 72
+   },
+   "sheets": [
+    {
+     "file": "part-zap_hit.png",
+     "first_frame": 0,
+     "frames": 13,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -38,
+    "y": -89
+   }
+  },
+  {
+   "name": "part-scorch_mark",
+   "title": "the scorch mark part",
+   "part": "scorch_mark",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 13,
+   "frames": 12,
+   "frame": {
+    "w": 42,
+    "h": 18
+   },
+   "sheets": [
+    {
+     "file": "part-scorch_mark.png",
+     "first_frame": 0,
+     "frames": 12,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -21,
+    "y": -9
+   }
+  }
+ ]
+}

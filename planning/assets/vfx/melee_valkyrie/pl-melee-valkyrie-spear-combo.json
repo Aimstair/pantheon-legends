@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 4.png",
+   "frame": {
+    "x": 0,
+    "y": 134,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 5.png",
+   "frame": {
+    "x": 109,
+    "y": 134,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 6.png",
+   "frame": {
+    "x": 218,
+    "y": 134,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 7.png",
+   "frame": {
+    "x": 327,
+    "y": 134,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 8.png",
+   "frame": {
+    "x": 0,
+    "y": 268,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 9.png",
+   "frame": {
+    "x": 109,
+    "y": 268,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 10.png",
+   "frame": {
+    "x": 218,
+    "y": 268,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 11.png",
+   "frame": {
+    "x": 327,
+    "y": 268,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 12.png",
+   "frame": {
+    "x": 0,
+    "y": 402,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-valkyrie-spear-combo 13.png",
+   "frame": {
+    "x": 109,
+    "y": 402,
+    "w": 109,
+    "h": 134
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 134
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 134
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9029850746268657
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-valkyrie-spear-combo.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 536
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-valkyrie-spear-combo",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

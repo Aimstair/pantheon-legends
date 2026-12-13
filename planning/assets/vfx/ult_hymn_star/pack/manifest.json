@@ -1,0 +1,172 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Hymn of Inanna star",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 19,
+ "loop": false,
+ "canvas": {
+  "w": 200,
+  "h": 164
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 100,
+  "y": 124
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 17,
+   "frame": {
+    "w": 194,
+    "h": 74
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 17,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -97,
+    "y": -37
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 19,
+   "frame": {
+    "w": 194,
+    "h": 158
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 19,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -97,
+    "y": -121
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 17,
+   "frame": {
+    "w": 194,
+    "h": 74
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 17,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -97,
+    "y": -37
+   }
+  },
+  {
+   "name": "part-rune_circle",
+   "title": "the rune circle part",
+   "role": "cast",
+   "part": "rune_circle",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 17,
+   "frame": {
+    "w": 194,
+    "h": 74
+   },
+   "sheets": [
+    {
+     "file": "part-rune_circle.png",
+     "first_frame": 0,
+     "frames": 17,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -97,
+    "y": -37
+   }
+  },
+  {
+   "name": "part-soft_glow",
+   "title": "the soft glow part",
+   "part": "soft_glow",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 17,
+   "frame": {
+    "w": 50,
+    "h": 20
+   },
+   "sheets": [
+    {
+     "file": "part-soft_glow.png",
+     "first_frame": 0,
+     "frames": 17,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -25,
+    "y": -10
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 16,
+   "frame": {
+    "w": 112,
+    "h": 44
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -56,
+    "y": -24
+   }
+  }
+ ]
+}

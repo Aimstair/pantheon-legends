@@ -1,0 +1,495 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-shield-wall-champion 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 1.png",
+   "frame": {
+    "x": 248,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 2.png",
+   "frame": {
+    "x": 496,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 3.png",
+   "frame": {
+    "x": 744,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 4.png",
+   "frame": {
+    "x": 992,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 5.png",
+   "frame": {
+    "x": 0,
+    "y": 160,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 6.png",
+   "frame": {
+    "x": 248,
+    "y": 160,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 7.png",
+   "frame": {
+    "x": 496,
+    "y": 160,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 8.png",
+   "frame": {
+    "x": 744,
+    "y": 160,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 9.png",
+   "frame": {
+    "x": 992,
+    "y": 160,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 10.png",
+   "frame": {
+    "x": 0,
+    "y": 320,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 11.png",
+   "frame": {
+    "x": 248,
+    "y": 320,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 12.png",
+   "frame": {
+    "x": 496,
+    "y": 320,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 13.png",
+   "frame": {
+    "x": 744,
+    "y": 320,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 14.png",
+   "frame": {
+    "x": 992,
+    "y": 320,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 15.png",
+   "frame": {
+    "x": 0,
+    "y": 480,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 16.png",
+   "frame": {
+    "x": 248,
+    "y": 480,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-shield-wall-champion 17.png",
+   "frame": {
+    "x": 496,
+    "y": 480,
+    "w": 248,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 248,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 248,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.25806451612903225,
+    "y": 0.76875
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-shield-wall-champion.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1240,
+   "h": 640
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 64,
+   "y": 123
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-shield-wall-champion",
+    "from": 0,
+    "to": 17,
+    "direction": "forward"
+   }
+  ]
+ }
+}

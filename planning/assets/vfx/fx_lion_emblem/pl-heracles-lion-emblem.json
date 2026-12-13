@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-heracles-lion-emblem 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 1.png",
+   "frame": {
+    "x": 118,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 2.png",
+   "frame": {
+    "x": 236,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 3.png",
+   "frame": {
+    "x": 354,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 4.png",
+   "frame": {
+    "x": 0,
+    "y": 146,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 5.png",
+   "frame": {
+    "x": 118,
+    "y": 146,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 6.png",
+   "frame": {
+    "x": 236,
+    "y": 146,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 7.png",
+   "frame": {
+    "x": 354,
+    "y": 146,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 8.png",
+   "frame": {
+    "x": 0,
+    "y": 292,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 9.png",
+   "frame": {
+    "x": 118,
+    "y": 292,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 10.png",
+   "frame": {
+    "x": 236,
+    "y": 292,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 11.png",
+   "frame": {
+    "x": 354,
+    "y": 292,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 12.png",
+   "frame": {
+    "x": 0,
+    "y": 438,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-heracles-lion-emblem 13.png",
+   "frame": {
+    "x": 118,
+    "y": 438,
+    "w": 118,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 146
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9794520547945206
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-heracles-lion-emblem.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 472,
+   "h": 584
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 59,
+   "y": 143
+  },
+  "frameTags": [
+   {
+    "name": "pl-heracles-lion-emblem",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

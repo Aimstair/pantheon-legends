@@ -1,0 +1,224 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Revive angel light",
+ "fps": 14,
+ "frame_ms": 71,
+ "frames": 22,
+ "loop": false,
+ "canvas": {
+  "w": 148,
+  "h": 212
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 74,
+  "y": 173
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 15,
+   "frame": {
+    "w": 142,
+    "h": 199
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -71,
+    "y": -170
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 22,
+   "frame": {
+    "w": 142,
+    "h": 199
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 22,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -71,
+    "y": -170
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 15,
+   "frame": {
+    "w": 142,
+    "h": 182
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -71,
+    "y": -154
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 14,
+   "frame": {
+    "w": 133,
+    "h": 199
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -65,
+    "y": -170
+   }
+  },
+  {
+   "name": "part-sky_beam",
+   "title": "the sky beam part",
+   "role": "impact",
+   "part": "sky_beam",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 6,
+   "frames": 14,
+   "frame": {
+    "w": 98,
+    "h": 173
+   },
+   "sheets": [
+    {
+     "file": "part-sky_beam.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -49,
+    "y": -154
+   }
+  },
+  {
+   "name": "part-feather_burst",
+   "title": "the feather burst part",
+   "part": "feather_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 7,
+   "frames": 14,
+   "frame": {
+    "w": 133,
+    "h": 199
+   },
+   "sheets": [
+    {
+     "file": "part-feather_burst.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -65,
+    "y": -170
+   }
+  },
+  {
+   "name": "part-shockwave_ring",
+   "title": "the shockwave ring part",
+   "part": "shockwave_ring",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 9,
+   "frames": 12,
+   "frame": {
+    "w": 142,
+    "h": 56
+   },
+   "sheets": [
+    {
+     "file": "part-shockwave_ring.png",
+     "first_frame": 0,
+     "frames": 12,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -71,
+    "y": -28
+   }
+  },
+  {
+   "name": "part-level_up",
+   "title": "the level up part",
+   "part": "level_up",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 10,
+   "frames": 11,
+   "frame": {
+    "w": 48,
+    "h": 84
+   },
+   "sheets": [
+    {
+     "file": "part-level_up.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -24,
+    "y": -75
+   }
+  }
+ ]
+}

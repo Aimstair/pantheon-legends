@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/raid_uruk_bull.mp3",
+ "bpm": 135.0,
+ "bars": 36,
+ "loop_start": 784896,
+ "loop_end": 3607044,
+ "loop_start_s": 17.798,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.253,
+ "typical_distance_one_bar_apart": 0.301,
+ "seam_waveform_correlation": 0.391,
+ "lufs_in": -13.0,
+ "lufs": -18.0,
+ "true_peak_db": -5.55,
+ "file": "assets/audio/music/raid_uruk_bull.ogg",
+ "sample_rate": 44100,
+ "seconds": 81.792,
+ "kb": 1071
+}

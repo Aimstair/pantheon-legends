@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-level-up 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 1.png",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 2.png",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 3.png",
+   "frame": {
+    "x": 378,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 4.png",
+   "frame": {
+    "x": 0,
+    "y": 191,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 5.png",
+   "frame": {
+    "x": 126,
+    "y": 191,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 6.png",
+   "frame": {
+    "x": 252,
+    "y": 191,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 7.png",
+   "frame": {
+    "x": 378,
+    "y": 191,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 8.png",
+   "frame": {
+    "x": 0,
+    "y": 382,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 9.png",
+   "frame": {
+    "x": 126,
+    "y": 382,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 10.png",
+   "frame": {
+    "x": 252,
+    "y": 382,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 11.png",
+   "frame": {
+    "x": 378,
+    "y": 382,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 12.png",
+   "frame": {
+    "x": 0,
+    "y": 573,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-level-up 13.png",
+   "frame": {
+    "x": 126,
+    "y": 573,
+    "w": 126,
+    "h": 191
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 191
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8795811518324608
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-level-up.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 504,
+   "h": 764
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 63,
+   "y": 168
+  },
+  "frameTags": [
+   {
+    "name": "pl-level-up",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

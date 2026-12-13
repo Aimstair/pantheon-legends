@@ -1,0 +1,755 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-swallow-the-light 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 1.png",
+   "frame": {
+    "x": 125,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 2.png",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 3.png",
+   "frame": {
+    "x": 375,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 4.png",
+   "frame": {
+    "x": 500,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 5.png",
+   "frame": {
+    "x": 625,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 6.png",
+   "frame": {
+    "x": 0,
+    "y": 198,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 7.png",
+   "frame": {
+    "x": 125,
+    "y": 198,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 8.png",
+   "frame": {
+    "x": 250,
+    "y": 198,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 9.png",
+   "frame": {
+    "x": 375,
+    "y": 198,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 10.png",
+   "frame": {
+    "x": 500,
+    "y": 198,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 11.png",
+   "frame": {
+    "x": 625,
+    "y": 198,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 12.png",
+   "frame": {
+    "x": 0,
+    "y": 396,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 13.png",
+   "frame": {
+    "x": 125,
+    "y": 396,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 14.png",
+   "frame": {
+    "x": 250,
+    "y": 396,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 15.png",
+   "frame": {
+    "x": 375,
+    "y": 396,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 16.png",
+   "frame": {
+    "x": 500,
+    "y": 396,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 17.png",
+   "frame": {
+    "x": 625,
+    "y": 396,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 18.png",
+   "frame": {
+    "x": 0,
+    "y": 594,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 19.png",
+   "frame": {
+    "x": 125,
+    "y": 594,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 20.png",
+   "frame": {
+    "x": 250,
+    "y": 594,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 21.png",
+   "frame": {
+    "x": 375,
+    "y": 594,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 22.png",
+   "frame": {
+    "x": 500,
+    "y": 594,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 23.png",
+   "frame": {
+    "x": 625,
+    "y": 594,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 24.png",
+   "frame": {
+    "x": 0,
+    "y": 792,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 25.png",
+   "frame": {
+    "x": 125,
+    "y": 792,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 26.png",
+   "frame": {
+    "x": 250,
+    "y": 792,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-ult-swallow-the-light 27.png",
+   "frame": {
+    "x": 375,
+    "y": 792,
+    "w": 125,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 198
+   },
+   "pivot": {
+    "x": 0.552,
+    "y": 0.6818181818181818
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-swallow-the-light.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 750,
+   "h": 990
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 69,
+   "y": 135
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-swallow-the-light",
+    "from": 0,
+    "to": 27,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "_about": "Style v2 enemies, bosses and pets (2026-12-13). create_image_pro, PL-49 palette, style_copy outline/detail/shading. Enemies 128x128 (anchor assets/units/unit_hoplite.png), Story bosses 256x256 and Raid bosses 336x336 (anchor art/anchors/ref_showcase_zeus_256.png), pets 64x64 (anchor unit_hoplite). Primordial Story bosses reuse their 256 showcase sprite mirrored to face left.",
+ "enemy_prefix": "Chibi anime-style HD pixel art game ENEMY monster in the same chibi style as the style image, full body, three-quarter view facing LEFT, aggressive attacking pose, centered.",
+ "enemy_suffix": "Dark outlines, flat 2 to 3 tone cel shading, minimal dithering, saturated colors, clean readable silhouette, menacing but cute chibi proportions, no halo, no background, no text.",
+ "boss_prefix": "Chibi anime-style HD pixel art BOSS monster in the same chibi style as the style image, large and imposing, full body, three-quarter view facing LEFT, menacing pose, centered.",
+ "boss_suffix": "Glowing eyes, dark outlines with gold or element-colored outlines on armor, flat 2 to 3 tone cel shading, minimal dithering, saturated colors, powerful emblem silhouette, no halo, no background, no text.",
+ "pet_prefix": "Chibi anime-style HD pixel art small companion pet creature, cute and heroic, floating, three-quarter view facing RIGHT, centered.",
+ "pet_suffix": "Dark outlines, flat 2 to 3 tone cel shading, minimal dithering, saturated colors, simple readable silhouette, no background, no text.",
+ "enemies": [
+  ["minotaur", "Minotaur: bull-headed brute warrior with dark brown fur, bronze nose ring, bronze labrys double axe, studded leather kilt, crackling yellow storm sparks on the axe."],
+  ["satyr_piper", "Satyr Piper: goat-legged satyr with curled horns and a mischievous grin, playing pan pipes that blow out burning orange flame notes, leaf crown."],
+  ["harpy", "Harpy: bird-woman with grey and yellow feathered wings for arms, sharp talons, wild hair, diving to attack, small yellow lightning streaks on her feathers."],
+  ["cyclops", "Cyclops: one-eyed giant blacksmith with a single huge eye, leather apron, raising a heavy forge hammer glowing orange-hot."],
+  ["draugr", "Draugr: undead Norse warrior with grey-blue skin, rusted iron helmet, torn mail, frost on its beard, glowing pale-blue eyes, rusty sword."],
+  ["frost_giant_hurler", "Frost Giant Hurler: stocky blue-skinned frost giant with an icicle beard, lifting a huge boulder of ice over his head to throw."],
+  ["frost_wolf", "Frost Wolf: lean white wolf with icy blue fur tips and crackling blue-white lightning along its back, snarling and lunging."],
+  ["troll", "Troll: hulking mossy rock troll with a long nose, stone skin, swinging a tree-trunk club, small yellow sparks from the impact."],
+  ["mummy", "Mummy: shambling bandaged mummy with glowing violet eyes, loose wrappings trailing, dark curse smoke rising, arms reaching out."],
+  ["serpent_priest", "Serpent Priest: hooded cultist in black and green robes with a cobra-hood headdress, casting a ball of green poison from a serpent staff."],
+  ["scarab_swarm", "Scarab Swarm: a swarm of many small golden beetles with burning orange wings flying together in the rough shape of a charging figure."],
+  ["jackal_guard", "Jackal Guard: jackal-headed tomb guard in black and gold armor holding a curved khopesh sword and a small round shield, fiery orange trim."],
+  ["galla", "Galla Demon: shadowy underworld demon with smoky black body, long claws, horns and glowing violet eyes, reaching forward."],
+  ["scorpion_archer", "Scorpion-Man Archer: upper body of a bearded warrior with a gold headband, lower body of a giant scorpion with a raised stinger, drawing a glowing golden bow."],
+  ["anzu", "Anzu Bird: lion-headed giant eagle with blue and teal feathers, water droplets streaming from its wings, talons out, screeching."],
+  ["mushhushshu_enemy", "Mushhushshu: serpent-dragon with scaly teal body, a forked tongue, lion front legs and eagle back legs, a horned head, coiling to strike."],
+  ["titan", "Titan: hulking stone-skinned giant warrior in black obsidian armor with glowing violet cracks, a huge stone maul, summoned by Kronos."],
+  ["chaos_monster", "Chaos Monster: a blob-like monster of dark sea water with many glowing eyes, small tentacles and sharp teeth, born from the primordial deep."]
+ ],
+ "bosses": [
+  ["medusa", 256, "Medusa, the Gorgon: woman with a crown of living green snakes for hair, eyes glowing with petrifying green light, scaled serpent tail instead of legs, bronze armor and a bronze bow, stone statues' dust swirling around her."],
+  ["fenrir", 256, "Fenrir, the bound wolf unbound: enormous grey-black wolf with broken silk-thin fetters trailing from its legs, glowing yellow eyes, crackling lightning in its fur, jaws open."],
+  ["sobek", 256, "Sobek, crocodile god of the river: crocodile-headed god with green scales, a golden headdress with a sun disc, holding a was-staff, water splashing around his legs, jaws open."],
+  ["humbaba", 256, "Humbaba, guardian of the Cedar Forest: hulking forest ogre with a lion-like face and long fangs, bark-like skin and cedar branches growing from his shoulders, wrapped in seven layered shining rings of fiery orange light."],
+  ["typhon", 336, "Typhon, father of monsters: colossal storm titan with a giant upper body, huge leathery wings, writhing serpent coils for legs, many small snake heads sprouting from his shoulders, volcanic cracks glowing in his skin, storm clouds and yellow lightning around him."],
+  ["bull_heaven", 336, "The Bull of Heaven: gigantic celestial bull with a golden hide covered in star patterns, horns of pure light, glowing white eyes, stamping its hooves, golden dust and starlight around it."]
+ ],
+ "pets": [
+  ["scarab", "Sacred Scarab: a round golden scarab beetle holding a tiny glowing sun disc, little orange flame wings."],
+  ["ravens", "Odin's Ravens: two small black ravens flying together, one with glowing white eyes, faint violet sparkles."],
+  ["pegasus", "Pegasus Foal: a tiny white winged horse foal with soft golden-white feathered wings and a fluffy mane, gentle glow."],
+  ["cerberus", "Cerberus Pup: a tiny three-headed black puppy with red eyes, each head with a different expression, a spiked collar."],
+  ["sleipnir", "Sleipnir Foal: a tiny grey eight-legged horse foal with a braided mane and small yellow lightning sparks at its hooves."],
+  ["bennu", "Bennu Chick: a fluffy heron chick with fiery orange and red feathers, a small golden crest, little flames on its wing tips."]
+ ]
+}

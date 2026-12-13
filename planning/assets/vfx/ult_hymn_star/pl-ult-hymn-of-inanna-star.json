@@ -1,0 +1,521 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 1.png",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 2.png",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 3.png",
+   "frame": {
+    "x": 600,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 4.png",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 5.png",
+   "frame": {
+    "x": 0,
+    "y": 164,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 6.png",
+   "frame": {
+    "x": 200,
+    "y": 164,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 7.png",
+   "frame": {
+    "x": 400,
+    "y": 164,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 8.png",
+   "frame": {
+    "x": 600,
+    "y": 164,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 9.png",
+   "frame": {
+    "x": 800,
+    "y": 164,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 10.png",
+   "frame": {
+    "x": 0,
+    "y": 328,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 11.png",
+   "frame": {
+    "x": 200,
+    "y": 328,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 12.png",
+   "frame": {
+    "x": 400,
+    "y": 328,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 13.png",
+   "frame": {
+    "x": 600,
+    "y": 328,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 14.png",
+   "frame": {
+    "x": 800,
+    "y": 328,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 15.png",
+   "frame": {
+    "x": 0,
+    "y": 492,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 16.png",
+   "frame": {
+    "x": 200,
+    "y": 492,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 17.png",
+   "frame": {
+    "x": 400,
+    "y": 492,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-ult-hymn-of-inanna-star 18.png",
+   "frame": {
+    "x": 600,
+    "y": 492,
+    "w": 200,
+    "h": 164
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 164
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 164
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7560975609756098
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-hymn-of-inanna-star.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1000,
+   "h": 656
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 100,
+   "y": 124
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-hymn-of-inanna-star",
+    "from": 0,
+    "to": 18,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-proc-loki-dodge-v2 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 1.png",
+   "frame": {
+    "x": 280,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 2.png",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 3.png",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 4.png",
+   "frame": {
+    "x": 0,
+    "y": 190,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 5.png",
+   "frame": {
+    "x": 280,
+    "y": 190,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 6.png",
+   "frame": {
+    "x": 560,
+    "y": 190,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 7.png",
+   "frame": {
+    "x": 840,
+    "y": 190,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 8.png",
+   "frame": {
+    "x": 0,
+    "y": 380,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 9.png",
+   "frame": {
+    "x": 280,
+    "y": 380,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 10.png",
+   "frame": {
+    "x": 560,
+    "y": 380,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-proc-loki-dodge-v2 11.png",
+   "frame": {
+    "x": 840,
+    "y": 380,
+    "w": 280,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5357142857142857,
+    "y": 0.9210526315789473
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-proc-loki-dodge-v2.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1120,
+   "h": 570
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 150,
+   "y": 175
+  },
+  "frameTags": [
+   {
+    "name": "pl-proc-loki-dodge-v2",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

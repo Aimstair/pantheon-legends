@@ -1,0 +1,277 @@
+{
+ "$schema": "schemas/combat.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat-balance.md §1–§6, §12",
+ "constants": {
+  "version": 1,
+  "source": "design/combat-balance.md v1.3",
+  "roles": {
+   "guardian": {
+    "hp": 1200,
+    "atk": 60,
+    "def": 80,
+    "spd": 90,
+    "crit": 0.05,
+    "crit_dmg": 1.5,
+    "energy_gain": 1.0
+   },
+   "striker": {
+    "hp": 700,
+    "atk": 120,
+    "def": 40,
+    "spd": 110,
+    "crit": 0.15,
+    "crit_dmg": 1.6,
+    "energy_gain": 1.0
+   },
+   "mystic": {
+    "hp": 650,
+    "atk": 100,
+    "def": 35,
+    "spd": 95,
+    "crit": 0.08,
+    "crit_dmg": 1.5,
+    "energy_gain": 1.15
+   },
+   "support": {
+    "hp": 800,
+    "atk": 70,
+    "def": 50,
+    "spd": 100,
+    "crit": 0.05,
+    "crit_dmg": 1.5,
+    "energy_gain": 1.1
+   }
+  },
+  "hybrid_blend": {
+   "primary": 0.6,
+   "secondary": 0.4
+  },
+  "tweak_limit": 0.15,
+  "tiers": {
+   "1": {
+    "name_key": "unit.tier.t1",
+    "mult": 0.8,
+    "level_cap": 30
+   },
+   "2": {
+    "name_key": "unit.tier.t2",
+    "mult": 1.0,
+    "level_cap": 40
+   },
+   "3": {
+    "name_key": "unit.tier.t3",
+    "mult": 1.4,
+    "level_cap": 60
+   },
+   "4": {
+    "name_key": "unit.tier.t4",
+    "mult": 2.0,
+    "level_cap": 80
+   },
+   "5": {
+    "name_key": "unit.tier.t5",
+    "mult": 2.6,
+    "level_cap": 100
+   }
+  },
+  "level_factor_per_level": 0.06,
+  "ascension_mult": {
+   "0": 0.0,
+   "1": 0.05,
+   "2": 0.1,
+   "3": 0.2,
+   "4": 0.35,
+   "5": 0.5
+  },
+  "ascension_passive_mult": {
+   "0": 1.0,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.15,
+   "4": 1.15,
+   "5": 1.3
+  },
+  "shiny_mult": 0.2,
+  "caps": {
+   "crit": 1.0,
+   "dodge": 0.4,
+   "damage_reduction": 0.75
+  },
+  "attack_interval_base_s": 1.6,
+  "first_attack_jitter_s": [
+   0.0,
+   0.4
+  ],
+  "mitigation": {
+   "def_ratio_k": 2.5,
+   "min": 0.2
+  },
+  "element_mult": {
+   "advantage": 1.25,
+   "disadvantage": 0.85,
+   "neutral": 1.0
+  },
+  "element_crit_bonus": 0.1,
+  "shield_default_s": 6,
+  "energy": {
+   "basic_hit": 20,
+   "hit_taken": 10,
+   "kill": 10,
+   "max": 100
+  },
+  "auto_ult": {
+   "healer_hp_threshold": 0.6,
+   "healer_max_wait_s": 5
+  },
+  "hit_stop_s": {
+   "1": 0,
+   "2": 0,
+   "3": 0.15,
+   "4": 0.3,
+   "5": 0.5,
+   "chain": 0.1,
+   "auto": 0
+  },
+  "chain": {
+   "window_s": 2.0,
+   "bonus_per_link": 0.1,
+   "max_links": 4
+  },
+  "wave_transition": {
+   "duration_s": 1.0,
+   "heal_pct_max_hp": 0.1
+  },
+  "revive": {
+   "hp_pct": 0.5,
+   "energy": 50
+  },
+  "boss_control_duration_mult": 0.5,
+  "skill_level_bonus_per_level": 0.1,
+  "skill_level_max": 5,
+  "power": {
+   "hp_div": 8,
+   "atk_mult": 2,
+   "def_mult": 1.5,
+   "skill_level_bonus": 0.05,
+   "pet_factor_l1": 0.03,
+   "pet_factor_l60": 0.08
+  },
+  "recommended_power": {
+   "source": "stages.recommended_power"
+  },
+  "power_colours": {
+   "green_at": 1.0,
+   "yellow_at": 0.8
+  },
+  "enemy_growth": 1.024,
+  "enemy_crit": 0.0,
+  "enemy_mechanic_charge": "timer"
+ },
+ "elements": {
+  "flame": {
+   "strong_vs": [
+    "storm"
+   ],
+   "weak_vs": [
+    "tide"
+   ]
+  },
+  "tide": {
+   "strong_vs": [
+    "flame"
+   ],
+   "weak_vs": [
+    "storm"
+   ]
+  },
+  "storm": {
+   "strong_vs": [
+    "tide"
+   ],
+   "weak_vs": [
+    "flame"
+   ]
+  },
+  "divine": {
+   "strong_vs": [
+    "abyss"
+   ],
+   "weak_vs": []
+  },
+  "abyss": {
+   "strong_vs": [
+    "divine"
+   ],
+   "weak_vs": []
+  }
+ },
+ "statuses": {
+  "stun": {
+   "control": true,
+   "stack": "replace_if_longer"
+  },
+  "freeze": {
+   "control": true,
+   "stack": "replace_if_longer"
+  },
+  "petrify": {
+   "control": true,
+   "stack": "replace_if_longer",
+   "damage_taken_mult": 0.5
+  },
+  "slow": {
+   "control": false,
+   "stack": "strongest"
+  },
+  "silence": {
+   "control": false,
+   "stack": "refresh"
+  },
+  "mark": {
+   "control": false,
+   "stack": "move",
+   "damage_taken_bonus": 0.15,
+   "until": "wave_end"
+  },
+  "burn": {
+   "control": false,
+   "stack": "per_caster",
+   "max_stacks": 3
+  },
+  "poison": {
+   "control": false,
+   "stack": "per_caster_refresh",
+   "ramp_per_s": 0.1
+  },
+  "atk_down": {
+   "control": false,
+   "stack": "strongest"
+  },
+  "def_down": {
+   "control": false,
+   "stack": "strongest"
+  },
+  "atk_up": {
+   "control": false,
+   "stack": "strongest"
+  },
+  "spd_up": {
+   "control": false,
+   "stack": "strongest"
+  },
+  "taunt": {
+   "control": false,
+   "stack": "latest"
+  },
+  "shield": {
+   "control": false,
+   "stack": "stack_oldest_first"
+  },
+  "darkness": {
+   "control": false,
+   "stack": "refresh",
+   "healing_mult": 0.5
+  }
+ }
+}

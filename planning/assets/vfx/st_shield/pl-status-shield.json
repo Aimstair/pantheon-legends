@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-status-shield 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 1.png",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 2.png",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 3.png",
+   "frame": {
+    "x": 378,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 4.png",
+   "frame": {
+    "x": 0,
+    "y": 127,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 5.png",
+   "frame": {
+    "x": 126,
+    "y": 127,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 6.png",
+   "frame": {
+    "x": 252,
+    "y": 127,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 7.png",
+   "frame": {
+    "x": 378,
+    "y": 127,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 8.png",
+   "frame": {
+    "x": 0,
+    "y": 254,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 9.png",
+   "frame": {
+    "x": 126,
+    "y": 254,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 10.png",
+   "frame": {
+    "x": 252,
+    "y": 254,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pl-status-shield 11.png",
+   "frame": {
+    "x": 378,
+    "y": 254,
+    "w": 126,
+    "h": 127
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 127
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 127
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9763779527559056
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-status-shield.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 504,
+   "h": 381
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 63,
+   "y": 124
+  },
+  "frameTags": [
+   {
+    "name": "pl-status-shield",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

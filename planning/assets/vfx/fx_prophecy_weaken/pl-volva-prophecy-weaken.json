@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-volva-prophecy-weaken 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 4.png",
+   "frame": {
+    "x": 0,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 5.png",
+   "frame": {
+    "x": 109,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 6.png",
+   "frame": {
+    "x": 218,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 7.png",
+   "frame": {
+    "x": 327,
+    "y": 137,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 8.png",
+   "frame": {
+    "x": 0,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 9.png",
+   "frame": {
+    "x": 109,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 10.png",
+   "frame": {
+    "x": 218,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-prophecy-weaken 11.png",
+   "frame": {
+    "x": 327,
+    "y": 274,
+    "w": 109,
+    "h": 137
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 137
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 137
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8832116788321168
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-volva-prophecy-weaken.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 411
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-volva-prophecy-weaken",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

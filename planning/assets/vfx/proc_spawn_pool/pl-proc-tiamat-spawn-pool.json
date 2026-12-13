@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 1.png",
+   "frame": {
+    "x": 124,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 2.png",
+   "frame": {
+    "x": 248,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 3.png",
+   "frame": {
+    "x": 372,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 4.png",
+   "frame": {
+    "x": 0,
+    "y": 136,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 5.png",
+   "frame": {
+    "x": 124,
+    "y": 136,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 6.png",
+   "frame": {
+    "x": 248,
+    "y": 136,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 7.png",
+   "frame": {
+    "x": 372,
+    "y": 136,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 8.png",
+   "frame": {
+    "x": 0,
+    "y": 272,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 9.png",
+   "frame": {
+    "x": 124,
+    "y": 272,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 10.png",
+   "frame": {
+    "x": 248,
+    "y": 272,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 11.png",
+   "frame": {
+    "x": 372,
+    "y": 272,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 12.png",
+   "frame": {
+    "x": 0,
+    "y": 408,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-proc-tiamat-spawn-pool 13.png",
+   "frame": {
+    "x": 124,
+    "y": 408,
+    "w": 124,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 124,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8529411764705882
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-proc-tiamat-spawn-pool.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 496,
+   "h": 544
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 62,
+   "y": 116
+  },
+  "frameTags": [
+   {
+    "name": "pl-proc-tiamat-spawn-pool",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

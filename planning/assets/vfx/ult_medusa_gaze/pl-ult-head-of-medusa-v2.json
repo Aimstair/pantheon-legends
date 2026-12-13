@@ -1,0 +1,599 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-head-of-medusa-v2 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 1.png",
+   "frame": {
+    "x": 580,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 2.png",
+   "frame": {
+    "x": 1160,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 3.png",
+   "frame": {
+    "x": 1740,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 4.png",
+   "frame": {
+    "x": 2320,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 5.png",
+   "frame": {
+    "x": 0,
+    "y": 250,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 6.png",
+   "frame": {
+    "x": 580,
+    "y": 250,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 7.png",
+   "frame": {
+    "x": 1160,
+    "y": 250,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 8.png",
+   "frame": {
+    "x": 1740,
+    "y": 250,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 9.png",
+   "frame": {
+    "x": 2320,
+    "y": 250,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 10.png",
+   "frame": {
+    "x": 0,
+    "y": 500,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 11.png",
+   "frame": {
+    "x": 580,
+    "y": 500,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 12.png",
+   "frame": {
+    "x": 1160,
+    "y": 500,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 13.png",
+   "frame": {
+    "x": 1740,
+    "y": 500,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 14.png",
+   "frame": {
+    "x": 2320,
+    "y": 500,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 15.png",
+   "frame": {
+    "x": 0,
+    "y": 750,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 16.png",
+   "frame": {
+    "x": 580,
+    "y": 750,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 17.png",
+   "frame": {
+    "x": 1160,
+    "y": 750,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 18.png",
+   "frame": {
+    "x": 1740,
+    "y": 750,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 19.png",
+   "frame": {
+    "x": 2320,
+    "y": 750,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 20.png",
+   "frame": {
+    "x": 0,
+    "y": 1000,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-head-of-medusa-v2 21.png",
+   "frame": {
+    "x": 580,
+    "y": 1000,
+    "w": 580,
+    "h": 250
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 580,
+    "h": 250
+   },
+   "pivot": {
+    "x": 0.13793103448275862,
+    "y": 0.804
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-head-of-medusa-v2.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2900,
+   "h": 1250
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 80,
+   "y": 201
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-head-of-medusa-v2",
+    "from": 0,
+    "to": 21,
+    "direction": "forward"
+   }
+  ]
+ }
+}

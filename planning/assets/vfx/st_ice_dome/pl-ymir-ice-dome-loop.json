@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ymir-ice-dome-loop 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 1.png",
+   "frame": {
+    "x": 172,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 2.png",
+   "frame": {
+    "x": 344,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 3.png",
+   "frame": {
+    "x": 516,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 4.png",
+   "frame": {
+    "x": 0,
+    "y": 176,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 5.png",
+   "frame": {
+    "x": 172,
+    "y": 176,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 6.png",
+   "frame": {
+    "x": 344,
+    "y": 176,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 7.png",
+   "frame": {
+    "x": 516,
+    "y": 176,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 8.png",
+   "frame": {
+    "x": 0,
+    "y": 352,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 9.png",
+   "frame": {
+    "x": 172,
+    "y": 352,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 10.png",
+   "frame": {
+    "x": 344,
+    "y": 352,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-loop 11.png",
+   "frame": {
+    "x": 516,
+    "y": 352,
+    "w": 172,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 172,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8579545454545454
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ymir-ice-dome-loop.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 688,
+   "h": 528
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 86,
+   "y": 151
+  },
+  "frameTags": [
+   {
+    "name": "pl-ymir-ice-dome-loop",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

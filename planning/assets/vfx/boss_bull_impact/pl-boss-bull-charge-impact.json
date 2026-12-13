@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-bull-charge-impact 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 1.png",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 2.png",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 3.png",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 4.png",
+   "frame": {
+    "x": 0,
+    "y": 169,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 5.png",
+   "frame": {
+    "x": 224,
+    "y": 169,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 6.png",
+   "frame": {
+    "x": 448,
+    "y": 169,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 7.png",
+   "frame": {
+    "x": 672,
+    "y": 169,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 8.png",
+   "frame": {
+    "x": 0,
+    "y": 338,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 9.png",
+   "frame": {
+    "x": 224,
+    "y": 338,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 10.png",
+   "frame": {
+    "x": 448,
+    "y": 338,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-bull-charge-impact 11.png",
+   "frame": {
+    "x": 672,
+    "y": 338,
+    "w": 224,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 169
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7337278106508875
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-bull-charge-impact.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 896,
+   "h": 507
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 112,
+   "y": 124
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-bull-charge-impact",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["epic mythological fantasy video game main theme", "memorable heroic melody in D Dorian", "retro 16-bit chiptune lead blended with real ancient Greek lyre and aulos", "warm orchestral strings and frame drums", "100 BPM", "instrumental", "bright, adventurous, wondrous"],
+  "negative_global_styles": ["vocals", "singing", "lyrics", "Hijaz scale", "duduk", "dubstep", "EDM drop", "modern pop", "trap beats", "distorted guitar"],
+  "sections": [
+    {"section_name": "Intro", "positive_local_styles": ["solo plucked lyre arpeggios", "soft shimmering synth pad", "mysterious, dawn breaking over a mountain temple", "gradual build"], "negative_local_styles": ["drums", "heavy bass"], "duration_ms": 12000, "lines": []},
+    {"section_name": "Theme", "positive_local_styles": ["the main melody stated clearly on a square-wave chiptune lead doubled by lyre", "punchy retro drums", "bouncy triangle-wave bass", "heroic and catchy"], "negative_local_styles": ["ambient drift"], "duration_ms": 32000, "lines": []},
+    {"section_name": "Grand Theme", "positive_local_styles": ["the same main melody restated an octave higher with full ensemble", "soaring strings and wordless choir pad", "brass-like synth stabs", "triumphant climax"], "negative_local_styles": ["new unrelated melody"], "duration_ms": 30000, "lines": []},
+    {"section_name": "Outro", "positive_local_styles": ["first phrase of the melody on solo lyre", "final held D minor add9 chord", "clean ending"], "negative_local_styles": ["fade out", "drums"], "duration_ms": 10000, "lines": []}
+  ]
+}

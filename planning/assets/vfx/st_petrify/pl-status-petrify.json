@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-status-petrify 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 4.png",
+   "frame": {
+    "x": 0,
+    "y": 131,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 5.png",
+   "frame": {
+    "x": 109,
+    "y": 131,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 6.png",
+   "frame": {
+    "x": 218,
+    "y": 131,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 7.png",
+   "frame": {
+    "x": 327,
+    "y": 131,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 8.png",
+   "frame": {
+    "x": 0,
+    "y": 262,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 9.png",
+   "frame": {
+    "x": 109,
+    "y": 262,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 10.png",
+   "frame": {
+    "x": 218,
+    "y": 262,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 11.png",
+   "frame": {
+    "x": 327,
+    "y": 262,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 12.png",
+   "frame": {
+    "x": 0,
+    "y": 393,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 13.png",
+   "frame": {
+    "x": 109,
+    "y": 393,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 14.png",
+   "frame": {
+    "x": 218,
+    "y": 393,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-status-petrify 15.png",
+   "frame": {
+    "x": 327,
+    "y": 393,
+    "w": 109,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 131
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9236641221374046
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-status-petrify.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 524
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-status-petrify",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/sting_frieze_primordial.mp3",
+ "lufs_in": -12.2,
+ "lufs": -18.0,
+ "true_peak_db": -6.58,
+ "file": "assets/audio/music/sting_frieze_primordial.ogg",
+ "sample_rate": 44100,
+ "seconds": 4.034,
+ "kb": 49
+}

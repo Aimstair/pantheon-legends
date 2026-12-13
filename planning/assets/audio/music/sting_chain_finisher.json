@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/sting_chain_finisher.mp3",
+ "lufs_in": -16.9,
+ "lufs": -18.0,
+ "true_peak_db": -2.48,
+ "file": "assets/audio/music/sting_chain_finisher.ogg",
+ "sample_rate": 44100,
+ "seconds": 2.922,
+ "kb": 36
+}

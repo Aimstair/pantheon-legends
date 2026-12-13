@@ -1,0 +1,340 @@
+{
+ "$schema": "schemas/economy.schema.json",
+ "data_version": "1.0.0",
+ "source": "design/economy.md v1.1",
+ "version": 1,
+ "offerings": {
+  "wave_value": {
+   "base": 53,
+   "growth": 1.007
+  },
+  "infinite": {
+   "per_wave_w": 1,
+   "boss_wave_every": 10,
+   "boss_wave_mult": 5
+  },
+  "story_replay_w": 9,
+  "story_first_clear": {
+   "base": 1000,
+   "per_act": 0.1,
+   "boss_act_mult": 2,
+   "boss_acts": [
+    5,
+    10
+   ]
+  },
+  "legend_w": 24,
+  "raid_w": {
+   "bronze": 50,
+   "silver": 80,
+   "gold": 120,
+   "divine": 200
+  },
+  "infinite_first_milestone_w": 50,
+  "daily_cap_by_chapters_cleared": {
+   "0": 100000,
+   "1": 250000,
+   "2": 500000,
+   "3": 750000,
+   "4": 1000000
+  },
+  "cap_counts": [
+   "infinite",
+   "story_replay",
+   "legend",
+   "raid",
+   "offline"
+  ],
+  "manual_ult_bonus": 0.1,
+  "ad_boost": {
+   "mult": 2,
+   "minutes": 30,
+   "per_day": 3,
+   "counts_toward_cap": true
+  }
+ },
+ "xp_gold": {
+  "xp_to_next": {
+   "k": 40,
+   "exp": 2
+  },
+  "gold_per_xp": 1,
+  "xp_scroll": 100,
+  "per_wave": {
+   "xp": {
+    "base": 800,
+    "growth": 1.004
+   },
+   "gold": {
+    "base": 1200,
+    "growth": 1.004
+   }
+  },
+  "act_finish_waves": 15,
+  "first_clear_mult": 3
+ },
+ "ore": {
+  "per_wave": {
+   "base": 0.5,
+   "growth": 1.006
+  },
+  "boss_wave_mult": 10,
+  "raid": {
+   "bronze": 50,
+   "silver": 100,
+   "gold": 200,
+   "divine": 400
+  }
+ },
+ "sigils": {
+  "first_clear": 10,
+  "replay": 2,
+  "replay_boosted": 4,
+  "boosted_replays_per_day": 3,
+  "infinite_wave_chance": 0.02,
+  "infinite_boss_wave": 2,
+  "infinite_first_milestone": 10,
+  "daily_cap_per_myth": 100
+ },
+ "crests": {
+  "first_clear": [
+   2,
+   2,
+   3,
+   3,
+   5
+  ],
+  "replay": [
+   1,
+   1,
+   1,
+   2,
+   2
+  ]
+ },
+ "dust": {
+  "infinite_boss_first": 10,
+  "infinite_boss_repeat": 1,
+  "daily_cap": 40,
+  "offline_per_hour": 1
+ },
+ "cores": {
+  "raid": {
+   "gold": 1,
+   "divine": 2
+  },
+  "weekly_quests": 1,
+  "event": [
+   3,
+   5
+  ]
+ },
+ "relics": {
+  "infinite_first_milestone": 5,
+  "infinite_repeat_milestone": 1,
+  "daily_cap_per_myth": 30,
+  "raid": {
+   "bronze": 2,
+   "silver": 4,
+   "gold": 6,
+   "divine": 10
+  },
+  "event": [
+   10,
+   20
+  ]
+ },
+ "skill_upgrade": {
+  "relics": [
+   5,
+   10,
+   20,
+   40
+  ],
+  "gold": [
+   10000,
+   30000,
+   80000,
+   200000
+  ]
+ },
+ "shiny_transfer": {
+  "gold": 50000,
+  "relics": 20
+ },
+ "raid_gear_drops": {
+  "bronze": [
+   "common"
+  ],
+  "silver": [
+   "rare",
+   "common"
+  ],
+  "gold": [
+   "epic",
+   "rare"
+  ],
+  "divine": [
+   "legendary",
+   "epic"
+  ]
+ },
+ "raid_tickets": {
+  "chance": {
+   "regular": 0.005,
+   "elite": 0.03,
+   "boss": 0.1
+  },
+  "daily_cap": 6,
+  "hold_cap": 10,
+  "from_chapter": 2,
+  "cost_per_raid": 1
+ },
+ "friendship": {
+  "shop": [
+   {
+    "item": "raid_ticket",
+    "n": 1,
+    "fp": 300,
+    "limit": "weekly"
+   },
+   {
+    "item": "xp_scroll",
+    "n": 10,
+    "fp": 50
+   },
+   {
+    "item": "ore",
+    "n": 20,
+    "fp": 50
+   },
+   {
+    "item": "gold",
+    "n": 20000,
+    "fp": 50
+   }
+  ],
+  "fp_lender_per_borrow": 10,
+  "fp_lender_daily_cap": 300,
+  "fp_borrower_per_borrow": 5,
+  "fp_per_send": 5,
+  "daily_send_cap": 30
+ },
+ "fate_threads": {
+  "story_first_clear": 1,
+  "story_boss_first_clear": 3,
+  "legend_first_clear": 2,
+  "infinite_first_milestone": 1,
+  "raid": {
+   "silver": 1,
+   "gold": 1,
+   "divine": 2
+  },
+  "login_daily": 1,
+  "daily_quests": 2,
+  "weekly_quests": 10,
+  "pass_free_tiers": {
+   "10": 10,
+   "20": 10,
+   "30": 10,
+   "40": 10
+  },
+  "event": 30,
+  "unlock_gift": 20
+ },
+ "eggs": {
+  "chance": {
+   "regular": 0.002,
+   "elite": 0.02,
+   "boss": 0.25
+  },
+  "daily_cap_kills": 5,
+  "infinite_milestone": {
+   "every": 50,
+   "repeat_daily_cap": 3
+  },
+  "raid": {
+   "gold": 0.3,
+   "divine": 1.0
+  },
+  "first_egg": {
+   "chapter": 3,
+   "act": 1
+  }
+ },
+ "beast_spirit": {
+  "per_level_k": 10,
+  "salvage": {
+   "2": 50,
+   "3": 150,
+   "4": 500
+  },
+  "salvage_level_div": 20,
+  "infinite_boss_wave": 1,
+  "daily_cap": 50
+ },
+ "pet_sell_gold": {
+  "2": 2000,
+  "3": 6000,
+  "4": 20000
+ },
+ "offline": {
+  "hours_base": 8,
+  "hours_per_chapter": 1,
+  "hours_max": 12,
+  "waves_per_hour_gold_xp_ore": 150,
+  "offerings_waves_per_hour": 15,
+  "dust_per_hour": 1,
+  "requires_chapter_cleared_for_offerings": 1,
+  "ad_mult": 2
+ },
+ "pass_xp": {
+  "per_waves": 10,
+  "daily_cap": 200,
+  "per_tier": 300,
+  "tiers": 50,
+  "season_days": 42
+ },
+ "summoner_level": {
+  "cap": 100,
+  "xp_to_next": [
+   {
+    "levels": [
+     1,
+     49
+    ],
+    "formula": "linear",
+    "k": 18
+   },
+   {
+    "levels": [
+     50,
+     99
+    ],
+    "formula": "base_plus_square",
+    "base": 2000,
+    "k": 53,
+    "offset": 49
+   }
+  ],
+  "xp_per_kill": {
+   "regular": 1,
+   "elite": 5,
+   "boss": 25,
+   "raid_boss": 25
+  },
+  "offline_xp": {
+   "waves_worth_per_hour": 50,
+   "per_wave": "enemy count of the best Infinite wave",
+   "inside_offline_cap": true
+  },
+  "excluded": [
+   "tutorial cold open"
+  ],
+  "counts_for_player": [
+   "kills by the helper, pet and summoned minions"
+  ],
+  "reward_gold_per_level": 1000,
+  "frame_every": 25
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-tiamat-water-splash 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 1.png",
+   "frame": {
+    "x": 118,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 2.png",
+   "frame": {
+    "x": 236,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 3.png",
+   "frame": {
+    "x": 354,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 4.png",
+   "frame": {
+    "x": 0,
+    "y": 136,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 5.png",
+   "frame": {
+    "x": 118,
+    "y": 136,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 6.png",
+   "frame": {
+    "x": 236,
+    "y": 136,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 7.png",
+   "frame": {
+    "x": 354,
+    "y": 136,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 8.png",
+   "frame": {
+    "x": 0,
+    "y": 272,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 9.png",
+   "frame": {
+    "x": 118,
+    "y": 272,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 10.png",
+   "frame": {
+    "x": 236,
+    "y": 272,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 11.png",
+   "frame": {
+    "x": 354,
+    "y": 272,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 12.png",
+   "frame": {
+    "x": 0,
+    "y": 408,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-tiamat-water-splash 13.png",
+   "frame": {
+    "x": 118,
+    "y": 408,
+    "w": 118,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.4576271186440678,
+    "y": 0.8897058823529411
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-tiamat-water-splash.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 472,
+   "h": 544
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-tiamat-water-splash",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

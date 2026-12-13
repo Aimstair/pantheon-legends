@@ -1,0 +1,963 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-sobek-death-roll 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 1.png",
+   "frame": {
+    "x": 133,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 2.png",
+   "frame": {
+    "x": 266,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 3.png",
+   "frame": {
+    "x": 399,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 4.png",
+   "frame": {
+    "x": 532,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 5.png",
+   "frame": {
+    "x": 665,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 6.png",
+   "frame": {
+    "x": 0,
+    "y": 199,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 7.png",
+   "frame": {
+    "x": 133,
+    "y": 199,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 8.png",
+   "frame": {
+    "x": 266,
+    "y": 199,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 9.png",
+   "frame": {
+    "x": 399,
+    "y": 199,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 10.png",
+   "frame": {
+    "x": 532,
+    "y": 199,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 11.png",
+   "frame": {
+    "x": 665,
+    "y": 199,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 12.png",
+   "frame": {
+    "x": 0,
+    "y": 398,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 13.png",
+   "frame": {
+    "x": 133,
+    "y": 398,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 14.png",
+   "frame": {
+    "x": 266,
+    "y": 398,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 15.png",
+   "frame": {
+    "x": 399,
+    "y": 398,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 16.png",
+   "frame": {
+    "x": 532,
+    "y": 398,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 17.png",
+   "frame": {
+    "x": 665,
+    "y": 398,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 18.png",
+   "frame": {
+    "x": 0,
+    "y": 597,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 19.png",
+   "frame": {
+    "x": 133,
+    "y": 597,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 20.png",
+   "frame": {
+    "x": 266,
+    "y": 597,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 21.png",
+   "frame": {
+    "x": 399,
+    "y": 597,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 22.png",
+   "frame": {
+    "x": 532,
+    "y": 597,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 23.png",
+   "frame": {
+    "x": 665,
+    "y": 597,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 24.png",
+   "frame": {
+    "x": 0,
+    "y": 796,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 25.png",
+   "frame": {
+    "x": 133,
+    "y": 796,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 26.png",
+   "frame": {
+    "x": 266,
+    "y": 796,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 27.png",
+   "frame": {
+    "x": 399,
+    "y": 796,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 28.png",
+   "frame": {
+    "x": 532,
+    "y": 796,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 29.png",
+   "frame": {
+    "x": 665,
+    "y": 796,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 30.png",
+   "frame": {
+    "x": 0,
+    "y": 995,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 31.png",
+   "frame": {
+    "x": 133,
+    "y": 995,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 32.png",
+   "frame": {
+    "x": 266,
+    "y": 995,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 33.png",
+   "frame": {
+    "x": 399,
+    "y": 995,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 34.png",
+   "frame": {
+    "x": 532,
+    "y": 995,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-boss-sobek-death-roll 35.png",
+   "frame": {
+    "x": 665,
+    "y": 995,
+    "w": 133,
+    "h": 199
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 199
+   },
+   "pivot": {
+    "x": 0.5263157894736842,
+    "y": 0.6582914572864321
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-sobek-death-roll.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 798,
+   "h": 1194
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 70,
+   "y": 131
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-sobek-death-roll",
+    "from": 0,
+    "to": 35,
+    "direction": "forward"
+   }
+  ]
+ }
+}

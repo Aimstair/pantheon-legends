@@ -1,0 +1,469 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-titans-climb-out 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 1.png",
+   "frame": {
+    "x": 158,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 2.png",
+   "frame": {
+    "x": 316,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 3.png",
+   "frame": {
+    "x": 474,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 4.png",
+   "frame": {
+    "x": 632,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 5.png",
+   "frame": {
+    "x": 0,
+    "y": 156,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 6.png",
+   "frame": {
+    "x": 158,
+    "y": 156,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 7.png",
+   "frame": {
+    "x": 316,
+    "y": 156,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 8.png",
+   "frame": {
+    "x": 474,
+    "y": 156,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 9.png",
+   "frame": {
+    "x": 632,
+    "y": 156,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 10.png",
+   "frame": {
+    "x": 0,
+    "y": 312,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 11.png",
+   "frame": {
+    "x": 158,
+    "y": 312,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 12.png",
+   "frame": {
+    "x": 316,
+    "y": 312,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 13.png",
+   "frame": {
+    "x": 474,
+    "y": 312,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 14.png",
+   "frame": {
+    "x": 632,
+    "y": 312,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 15.png",
+   "frame": {
+    "x": 0,
+    "y": 468,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-titans-climb-out 16.png",
+   "frame": {
+    "x": 158,
+    "y": 468,
+    "w": 158,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 156
+   },
+   "pivot": {
+    "x": 0.4936708860759494,
+    "y": 0.8012820512820513
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-titans-climb-out.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 790,
+   "h": 624
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 78,
+   "y": 125
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-titans-climb-out",
+    "from": 0,
+    "to": 16,
+    "direction": "forward"
+   }
+  ]
+ }
+}

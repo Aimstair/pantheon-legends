@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/comic_tale.mp3",
+ "bpm": 80.0,
+ "bars": 16,
+ "loop_start": 3584,
+ "loop_end": 2120236,
+ "loop_start_s": 0.081,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.107,
+ "typical_distance_one_bar_apart": 0.236,
+ "seam_waveform_correlation": 0.57,
+ "lufs_in": -12.2,
+ "lufs": -18.0,
+ "true_peak_db": -7.25,
+ "file": "assets/audio/music/comic_tale.ogg",
+ "sample_rate": 44100,
+ "seconds": 48.078,
+ "kb": 561
+}

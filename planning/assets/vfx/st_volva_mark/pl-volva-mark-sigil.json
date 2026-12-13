@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-volva-mark-sigil 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 4.png",
+   "frame": {
+    "x": 0,
+    "y": 171,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 5.png",
+   "frame": {
+    "x": 109,
+    "y": 171,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 6.png",
+   "frame": {
+    "x": 218,
+    "y": 171,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 7.png",
+   "frame": {
+    "x": 327,
+    "y": 171,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 8.png",
+   "frame": {
+    "x": 0,
+    "y": 342,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 9.png",
+   "frame": {
+    "x": 109,
+    "y": 342,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 10.png",
+   "frame": {
+    "x": 218,
+    "y": 342,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-volva-mark-sigil 11.png",
+   "frame": {
+    "x": 327,
+    "y": 342,
+    "w": 109,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 171
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.9824561403508771
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-volva-mark-sigil.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 513
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 168
+  },
+  "frameTags": [
+   {
+    "name": "pl-volva-mark-sigil",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

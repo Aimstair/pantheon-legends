@@ -1,0 +1,1276 @@
+{
+ "$schema": "schemas/rewards.schema.json",
+ "data_version": "1.0.0",
+ "source": "economy.md §10–§11, GDD §9.8–§9.9",
+ "login": {
+  "loop_days": 7,
+  "miss_pauses": true,
+  "days": [
+   {
+    "day": 1,
+    "rewards": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "rewards": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "rewards": [
+     {
+      "item": "ore",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "rewards": [
+     {
+      "item": "dust",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "day": 6,
+    "rewards": [
+     {
+      "item": "raid_ticket",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "day": 7,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 30000
+     }
+    ]
+   }
+  ],
+  "fate_thread_daily": {
+   "n": 1,
+   "unlock": {
+    "level": 30
+   }
+  }
+ },
+ "quests": {
+  "daily": {
+   "pick": 5,
+   "pass_xp_each": 10,
+   "bonus": [
+    {
+     "item": "offerings",
+     "n": 5000
+    },
+    {
+     "item": "fate_thread",
+     "n": 2
+    },
+    {
+     "item": "pass_xp",
+     "n": 50
+    }
+   ],
+   "pool": [
+    {
+     "id": "d_clear_acts",
+     "key": "quest.clear_acts",
+     "n": 3,
+     "event": "story_act_cleared"
+    },
+    {
+     "id": "d_infinite",
+     "key": "quest.infinite_wave",
+     "n": 20,
+     "event": "infinite_wave_reached",
+     "unlock": {
+      "chapter_cleared": 1
+     }
+    },
+    {
+     "id": "d_summon",
+     "key": "quest.summon",
+     "n": 100,
+     "event": "summon"
+    },
+    {
+     "id": "d_level",
+     "key": "quest.level_unit",
+     "n": 5,
+     "event": "unit_level_up"
+    },
+    {
+     "id": "d_ults",
+     "key": "quest.ultimates",
+     "n": 10,
+     "event": "manual_ult"
+    },
+    {
+     "id": "d_offline",
+     "key": "quest.offline",
+     "n": 1,
+     "event": "offline_claimed"
+    },
+    {
+     "id": "d_fp",
+     "key": "quest.friend_fp",
+     "n": 3,
+     "event": "fp_sent",
+     "unlock": {
+      "level": 6
+     }
+    },
+    {
+     "id": "d_raid",
+     "key": "quest.raid",
+     "n": 1,
+     "event": "raid_done",
+     "unlock": {
+      "chapter_cleared": 2
+     }
+    },
+    {
+     "id": "d_legend",
+     "key": "quest.legend",
+     "n": 1,
+     "event": "legend_cleared",
+     "unlock": {
+      "chapter_cleared": 1
+     }
+    }
+   ]
+  },
+  "weekly": {
+   "pick": 5,
+   "pass_xp_each": 100,
+   "bonus": [
+    {
+     "item": "offerings",
+     "n": 50000
+    },
+    {
+     "item": "fate_thread",
+     "n": 10
+    },
+    {
+     "item": "core",
+     "n": 1
+    },
+    {
+     "item": "pass_xp",
+     "n": 300
+    }
+   ],
+   "pool": [
+    {
+     "id": "w_clear_acts",
+     "key": "quest.clear_acts",
+     "n": 25,
+     "event": "story_act_cleared"
+    },
+    {
+     "id": "w_summon",
+     "key": "quest.summon",
+     "n": 2000,
+     "event": "summon"
+    },
+    {
+     "id": "w_ults",
+     "key": "quest.ultimates",
+     "n": 100,
+     "event": "manual_ult"
+    },
+    {
+     "id": "w_level",
+     "key": "quest.level_unit",
+     "n": 40,
+     "event": "unit_level_up"
+    },
+    {
+     "id": "w_ascend",
+     "key": "quest.ascend",
+     "n": 1,
+     "event": "unit_ascended",
+     "unlock": {
+      "level": 7
+     }
+    },
+    {
+     "id": "w_raid",
+     "key": "quest.raid",
+     "n": 5,
+     "event": "raid_done",
+     "unlock": {
+      "chapter_cleared": 2
+     }
+    },
+    {
+     "id": "w_legend",
+     "key": "quest.legend",
+     "n": 10,
+     "event": "legend_cleared",
+     "unlock": {
+      "chapter_cleared": 1
+     }
+    }
+   ]
+  },
+  "rule": "No quest ever needs an ad or a purchase (GDD §9.9)."
+ },
+ "achievements": [
+  {
+   "id": "first_steps",
+   "name_key": "achievement.first_steps.name",
+   "event": "story_act_cleared",
+   "tiers": [
+    {
+     "n": 10,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 40,
+     "ichor": 10,
+     "fate": 10
+    }
+   ],
+   "title": "title.pilgrim"
+  },
+  {
+   "id": "summoner",
+   "name_key": "achievement.summoner.name",
+   "event": "summon",
+   "tiers": [
+    {
+     "n": 1000,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 10000,
+     "ichor": 10,
+     "fate": 5
+    },
+    {
+     "n": 100000,
+     "ichor": 20,
+     "fate": 10
+    }
+   ],
+   "title": "title.summoner"
+  },
+  {
+   "id": "god_seeker",
+   "name_key": "achievement.god_seeker.name",
+   "event": "tier4_pulled",
+   "tiers": [
+    {
+     "n": 1,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 8,
+     "ichor": 10,
+     "fate": 10
+    },
+    {
+     "n": 50,
+     "ichor": 20,
+     "fate": 10
+    }
+   ],
+   "title": null
+  },
+  {
+   "id": "titan_slayer",
+   "name_key": "achievement.titan_slayer.name",
+   "event": "boss_defeated",
+   "tiers": [
+    {
+     "n": 2,
+     "ichor": 10,
+     "fate": 5
+    },
+    {
+     "n": 8,
+     "ichor": 20,
+     "fate": 10
+    }
+   ],
+   "title": "title.titan_slayer"
+  },
+  {
+   "id": "endless",
+   "name_key": "achievement.endless.name",
+   "event": "infinite_best_wave",
+   "tiers": [
+    {
+     "n": 50,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 200,
+     "ichor": 10,
+     "fate": 10
+    },
+    {
+     "n": 500,
+     "ichor": 20,
+     "fate": 10
+    }
+   ],
+   "title": null
+  },
+  {
+   "id": "raider",
+   "name_key": "achievement.raider.name",
+   "event": "raid_tier_reached",
+   "tiers": [
+    {
+     "n": 1,
+     "ichor": 5,
+     "fate": 5,
+     "tier": "silver"
+    },
+    {
+     "n": 1,
+     "ichor": 10,
+     "fate": 10,
+     "tier": "gold"
+    },
+    {
+     "n": 1,
+     "ichor": 20,
+     "fate": 10,
+     "tier": "divine"
+    }
+   ],
+   "title": "title.raider"
+  },
+  {
+   "id": "evolver",
+   "name_key": "achievement.evolver.name",
+   "event": "unit_evolved",
+   "tiers": [
+    {
+     "n": 1,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 5,
+     "ichor": 10,
+     "fate": 10
+    },
+    {
+     "n": 13,
+     "ichor": 20,
+     "fate": 10
+    }
+   ],
+   "title": null
+  },
+  {
+   "id": "ascendant",
+   "name_key": "achievement.ascendant.name",
+   "event": "unit_max_ascension",
+   "tiers": [
+    {
+     "n": 1,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 10,
+     "ichor": 10,
+     "fate": 10
+    }
+   ],
+   "title": null
+  },
+  {
+   "id": "chain_master",
+   "name_key": "achievement.chain_master.name",
+   "event": "chain_x4",
+   "tiers": [
+    {
+     "n": 1,
+     "ichor": 10,
+     "fate": 5
+    },
+    {
+     "n": 50,
+     "ichor": 20,
+     "fate": 10
+    }
+   ],
+   "title": "title.chain_master"
+  },
+  {
+   "id": "beast_keeper",
+   "name_key": "achievement.beast_keeper.name",
+   "event": "pet_hatched",
+   "tiers": [
+    {
+     "n": 10,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 100,
+     "ichor": 10,
+     "fate": 10
+    }
+   ],
+   "title": null
+  },
+  {
+   "id": "blessed",
+   "name_key": "achievement.blessed.name",
+   "event": "blessing_rolled_rarity",
+   "tiers": [
+    {
+     "n": 1,
+     "ichor": 5,
+     "fate": 5,
+     "rarity": "legendary"
+    },
+    {
+     "n": 1,
+     "ichor": 20,
+     "fate": 10,
+     "rarity": "mythic"
+    }
+   ],
+   "title": null
+  },
+  {
+   "id": "friend_of_gods",
+   "name_key": "achievement.friend_of_gods.name",
+   "event": "fp_sent",
+   "tiers": [
+    {
+     "n": 50,
+     "ichor": 5,
+     "fate": 5
+    },
+    {
+     "n": 500,
+     "ichor": 10,
+     "fate": 10
+    }
+   ],
+   "title": null
+  }
+ ],
+ "collection": {
+  "counts": "unique_units_incl_evolved_limited_season_pets",
+  "milestones": [
+   {
+    "at": 5,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 10000
+     },
+     {
+      "item": "essence",
+      "n": 500
+     }
+    ]
+   },
+   {
+    "at": 10,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 20000
+     },
+     {
+      "item": "essence",
+      "n": 1000
+     },
+     {
+      "item": "fate_thread",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "at": 15,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 30000
+     },
+     {
+      "item": "essence",
+      "n": 1500
+     },
+     {
+      "item": "frame",
+      "id": "frame_collector"
+     }
+    ]
+   },
+   {
+    "at": 20,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 50000
+     },
+     {
+      "item": "essence",
+      "n": 2500
+     },
+     {
+      "item": "fate_thread",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "at": 25,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 75000
+     },
+     {
+      "item": "essence",
+      "n": 3500
+     },
+     {
+      "item": "title",
+      "id": "title.curator"
+     }
+    ]
+   },
+   {
+    "at": 30,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 100000
+     },
+     {
+      "item": "essence",
+      "n": 5000
+     },
+     {
+      "item": "fate_thread",
+      "n": 20
+     }
+    ]
+   }
+  ],
+  "myth_complete": [
+   {
+    "item": "offerings",
+    "n": 50000
+   },
+   {
+    "item": "fate_thread",
+    "n": 20
+   },
+   {
+    "item": "title",
+    "id": "title.myth_keeper"
+   }
+  ],
+  "all_units": [
+   {
+    "item": "offerings",
+    "n": 200000
+   },
+   {
+    "item": "essence",
+    "n": 10000
+   },
+   {
+    "item": "frame",
+    "id": "frame_pantheon"
+   }
+  ]
+ },
+ "invites": {
+  "both_on_chapter_cleared": 1,
+  "reward": [
+   {
+    "item": "offerings",
+    "n": 30000
+   }
+  ],
+  "code_window_days": 7,
+  "max_rewarded": 10,
+  "inviter_milestones": [
+   {
+    "at": 1,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 20000
+     }
+    ]
+   },
+   {
+    "at": 3,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 50000
+     }
+    ]
+   },
+   {
+    "at": 5,
+    "rewards": [
+     {
+      "item": "frame",
+      "id": "frame_herald"
+     }
+    ]
+   },
+   {
+    "at": 10,
+    "rewards": [
+     {
+      "item": "offerings",
+      "n": 100000
+     },
+     {
+      "item": "title",
+      "id": "title.herald"
+     }
+    ]
+   }
+  ],
+  "anti_fraud": [
+   "google_linked_both",
+   "one_code_per_device",
+   "no_self_invite"
+  ]
+ },
+ "pass": {
+  "tiers": [
+   {
+    "tier": 1,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": [
+     {
+      "item": "perk",
+      "id": "speed_3x"
+     },
+     {
+      "item": "perk",
+      "id": "summon_skip"
+     },
+     {
+      "item": "perk",
+      "id": "market_perks"
+     }
+    ]
+   },
+   {
+    "tier": 2,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 3,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 4,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 5,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 20000
+     }
+    ],
+    "paid": [
+     {
+      "item": "ichor",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "tier": 6,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 7,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 8,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 9,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 10,
+    "free": [
+     {
+      "item": "fate_thread",
+      "n": 10
+     },
+     {
+      "item": "offerings",
+      "n": 50000
+     }
+    ],
+    "paid": [
+     {
+      "item": "ichor",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "tier": 11,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 12,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 13,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 14,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 15,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 20000
+     }
+    ],
+    "paid": [
+     {
+      "item": "frame",
+      "id": "{season_frame}"
+     }
+    ]
+   },
+   {
+    "tier": 16,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 17,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 18,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 19,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 20,
+    "free": [
+     {
+      "item": "fate_thread",
+      "n": 10
+     },
+     {
+      "item": "offerings",
+      "n": 50000
+     }
+    ],
+    "paid": [
+     {
+      "item": "ichor",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "tier": 21,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 22,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 23,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 24,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 25,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 20000
+     }
+    ],
+    "paid": [
+     {
+      "item": "ichor",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "tier": 26,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 27,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 28,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 29,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 30,
+    "free": [
+     {
+      "item": "fate_thread",
+      "n": 10
+     },
+     {
+      "item": "offerings",
+      "n": 50000
+     }
+    ],
+    "paid": [
+     {
+      "item": "effect",
+      "id": "{season_effect}"
+     }
+    ]
+   },
+   {
+    "tier": 31,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 32,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 33,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 34,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 35,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 20000
+     }
+    ],
+    "paid": [
+     {
+      "item": "ichor",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "tier": 36,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 37,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 38,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 39,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 40,
+    "free": [
+     {
+      "item": "fate_thread",
+      "n": 10
+     },
+     {
+      "item": "offerings",
+      "n": 50000
+     }
+    ],
+    "paid": [
+     {
+      "item": "skin",
+      "id": "{season_skin}"
+     }
+    ]
+   },
+   {
+    "tier": 41,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 42,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 43,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 44,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 45,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 20000
+     }
+    ],
+    "paid": [
+     {
+      "item": "ichor",
+      "n": 100
+     }
+    ]
+   },
+   {
+    "tier": 46,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 47,
+    "free": [
+     {
+      "item": "gold",
+      "n": 50000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 48,
+    "free": [
+     {
+      "item": "offerings",
+      "n": 5000
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 49,
+    "free": [
+     {
+      "item": "xp_scroll",
+      "n": 20
+     }
+    ],
+    "paid": []
+   },
+   {
+    "tier": 50,
+    "free": [
+     {
+      "item": "unit",
+      "id": "{season_unit}"
+     }
+    ],
+    "paid": [
+     {
+      "item": "unit",
+      "id": "{season_unit}",
+      "shiny": true
+     }
+    ]
+   }
+  ],
+  "seasons": {
+   "1": {
+    "unit": "volva",
+    "skin": "skin_loki_rune_bound",
+    "frame": "frame_season1",
+    "effect": "effect_season1",
+    "days": 42,
+    "start": "launch",
+    "music": "othrys_battle_loop"
+   }
+  }
+ }
+}

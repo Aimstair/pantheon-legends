@@ -1,0 +1,196 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Pet Pegasus feather heal",
+ "fps": 20,
+ "frame_ms": 50,
+ "frames": 28,
+ "loop": false,
+ "canvas": {
+  "w": 337,
+  "h": 216
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 181,
+  "y": 213
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 26,
+   "frame": {
+    "w": 331,
+    "h": 188
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 26,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -178,
+    "y": -210
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 28,
+   "frame": {
+    "w": 331,
+    "h": 210
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 28,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -178,
+    "y": -210
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 15,
+   "frames": 5,
+   "frame": {
+    "w": 30,
+    "h": 29
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 5,
+     "columns": 3,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -15,
+    "y": -75
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 26,
+   "frame": {
+    "w": 331,
+    "h": 188
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 26,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -178,
+    "y": -210
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 24,
+   "frame": {
+    "w": 331,
+    "h": 56
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 24,
+     "columns": 5,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -178,
+    "y": -196
+   }
+  },
+  {
+   "name": "part-feather_burst",
+   "title": "the feather burst part",
+   "part": "feather_burst",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 11,
+   "frames": 16,
+   "frame": {
+    "w": 137,
+    "h": 188
+   },
+   "sheets": [
+    {
+     "file": "part-feather_burst.png",
+     "first_frame": 0,
+     "frames": 16,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -67,
+    "y": -210
+   }
+  },
+  {
+   "name": "part-heal_plus",
+   "title": "the heal plus part",
+   "part": "heal_plus",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 15,
+   "frames": 11,
+   "frame": {
+    "w": 30,
+    "h": 53
+   },
+   "sheets": [
+    {
+     "file": "part-heal_plus.png",
+     "first_frame": 0,
+     "frames": 11,
+     "columns": 4,
+     "rows": 3
+    }
+   ],
+   "offset": {
+    "x": -15,
+    "y": -99
+   }
+  }
+ ]
+}

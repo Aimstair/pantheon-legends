@@ -1,0 +1,235 @@
+{
+ "frames": [
+  {
+   "filename": "pl-projectile-star-arrow 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 1.png",
+   "frame": {
+    "x": 79,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 2.png",
+   "frame": {
+    "x": 158,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 3.png",
+   "frame": {
+    "x": 0,
+    "y": 38,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 4.png",
+   "frame": {
+    "x": 79,
+    "y": 38,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 5.png",
+   "frame": {
+    "x": 158,
+    "y": 38,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 6.png",
+   "frame": {
+    "x": 0,
+    "y": 76,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-projectile-star-arrow 7.png",
+   "frame": {
+    "x": 79,
+    "y": 76,
+    "w": 79,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 38
+   },
+   "pivot": {
+    "x": 0.7974683544303798,
+    "y": 0.5
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-projectile-star-arrow.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 237,
+   "h": 114
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 63,
+   "y": 19
+  },
+  "frameTags": [
+   {
+    "name": "pl-projectile-star-arrow",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-anubis-execute-dust 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 1.png",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 2.png",
+   "frame": {
+    "x": 218,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 3.png",
+   "frame": {
+    "x": 327,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 4.png",
+   "frame": {
+    "x": 0,
+    "y": 149,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 5.png",
+   "frame": {
+    "x": 109,
+    "y": 149,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 6.png",
+   "frame": {
+    "x": 218,
+    "y": 149,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 7.png",
+   "frame": {
+    "x": 327,
+    "y": 149,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 8.png",
+   "frame": {
+    "x": 0,
+    "y": 298,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 9.png",
+   "frame": {
+    "x": 109,
+    "y": 298,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 10.png",
+   "frame": {
+    "x": 218,
+    "y": 298,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 11.png",
+   "frame": {
+    "x": 327,
+    "y": 298,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 12.png",
+   "frame": {
+    "x": 0,
+    "y": 447,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-anubis-execute-dust 13.png",
+   "frame": {
+    "x": 109,
+    "y": 447,
+    "w": 109,
+    "h": 149
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 149
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 149
+   },
+   "pivot": {
+    "x": 0.4954128440366973,
+    "y": 0.8120805369127517
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-anubis-execute-dust.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 436,
+   "h": 596
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 54,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-anubis-execute-dust",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

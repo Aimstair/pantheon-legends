@@ -1,0 +1,313 @@
+{
+ "frames": [
+  {
+   "filename": "pl-sphinx-roar 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 1.png",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 2.png",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 3.png",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 4.png",
+   "frame": {
+    "x": 0,
+    "y": 153,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 5.png",
+   "frame": {
+    "x": 170,
+    "y": 153,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 6.png",
+   "frame": {
+    "x": 340,
+    "y": 153,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 7.png",
+   "frame": {
+    "x": 510,
+    "y": 153,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 8.png",
+   "frame": {
+    "x": 0,
+    "y": 306,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 9.png",
+   "frame": {
+    "x": 170,
+    "y": 306,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-sphinx-roar 10.png",
+   "frame": {
+    "x": 340,
+    "y": 306,
+    "w": 170,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 153
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7712418300653595
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-sphinx-roar.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 680,
+   "h": 459
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 85,
+   "y": 118
+  },
+  "frameTags": [
+   {
+    "name": "pl-sphinx-roar",
+    "from": 0,
+    "to": 10,
+    "direction": "forward"
+   }
+  ]
+ }
+}

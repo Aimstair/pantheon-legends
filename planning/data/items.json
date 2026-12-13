@@ -1,0 +1,128 @@
+{
+ "$schema": "schemas/items.schema.json",
+ "data_version": "1.0.0",
+ "source": "strings.md §5, GDD §8",
+ "items": {
+  "offerings": {
+   "kind": "currency",
+   "wall": "earned_or_bought",
+   "tradable": false,
+   "cap_daily": "economy.offerings.daily_cap_by_chapters_cleared"
+  },
+  "gold": {
+   "kind": "currency",
+   "wall": "earned",
+   "tradable": false
+  },
+  "ore": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": false
+  },
+  "xp_scroll": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": false
+  },
+  "essence": {
+   "kind": "currency",
+   "wall": "earned",
+   "tradable": false
+  },
+  "ichor": {
+   "kind": "currency",
+   "wall": "premium",
+   "tradable": false
+  },
+  "sigil": {
+   "kind": "material",
+   "wall": "earned",
+   "per_myth": true,
+   "tradable": false
+  },
+  "relic": {
+   "kind": "material",
+   "wall": "earned",
+   "per_myth": true,
+   "tradable": false
+  },
+  "crest": {
+   "kind": "material",
+   "wall": "earned",
+   "per_line": true,
+   "tradable": true
+  },
+  "dust": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": false
+  },
+  "core": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": true
+  },
+  "event_relic": {
+   "kind": "material",
+   "wall": "earned",
+   "per_event": true,
+   "tradable": false
+  },
+  "fate_thread": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": false
+  },
+  "beast_spirit": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": false
+  },
+  "raid_ticket": {
+   "kind": "material",
+   "wall": "earned",
+   "tradable": false,
+   "hold_cap": 10
+  },
+  "event_points": {
+   "kind": "currency",
+   "wall": "earned",
+   "per_event": true,
+   "tradable": false
+  },
+  "fp": {
+   "kind": "currency",
+   "wall": "earned",
+   "tradable": false
+  },
+  "egg": {
+   "kind": "egg",
+   "wall": "earned",
+   "per_egg": true,
+   "tradable": false
+  },
+  "pass_xp": {
+   "kind": "progress",
+   "wall": "earned",
+   "tradable": false
+  }
+ },
+ "myths": {
+  "greek": {
+   "relic_key": "item.relic.greek",
+   "relic_name": "Ambrosia"
+  },
+  "norse": {
+   "relic_key": "item.relic.norse",
+   "relic_name": "Golden Apples"
+  },
+  "egyptian": {
+   "relic_key": "item.relic.egyptian",
+   "relic_name": "Scarab Amulets"
+  },
+  "mesopotamian": {
+   "relic_key": "item.relic.mesopotamian",
+   "relic_name": "Tablets of Destiny"
+  }
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "$schema": "schemas/enemies.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat §11.2–§11.4",
+ "archetypes": {
+  "grunt": {
+   "hp": 400,
+   "atk": 35,
+   "def": 30,
+   "spd": 90,
+   "targeting": "front_row",
+   "row": "front"
+  },
+  "ranged": {
+   "hp": 280,
+   "atk": 40,
+   "def": 20,
+   "spd": 100,
+   "targeting": "random",
+   "row": "back"
+  },
+  "skirmisher": {
+   "hp": 300,
+   "atk": 30,
+   "def": 20,
+   "spd": 120,
+   "targeting": "lowest_hp_pct",
+   "row": "front",
+   "dodge": 0.1
+  },
+  "brute": {
+   "hp": 900,
+   "atk": 50,
+   "def": 50,
+   "spd": 70,
+   "targeting": "front_row",
+   "row": "front",
+   "every_n": {
+    "n": 4,
+    "effect": {
+     "type": "damage",
+     "target": "ally.front_row",
+     "pct": 70
+    }
+   }
+  }
+ },
+ "elite": {
+  "hp_mult": 3.0,
+  "atk_mult": 1.5,
+  "sprite_scale": 1.5,
+  "aura": true
+ },
+ "elite_skills": {
+  "enrage": [
+   {
+    "type": "passive_stat",
+    "target": "self",
+    "stat": "atk",
+    "pct": 30,
+    "condition": {
+     "self_hp_below": 0.5
+    }
+   }
+  ],
+  "guard": [
+   {
+    "type": "shield",
+    "target": "self",
+    "pct": 20,
+    "source": "self.max_hp",
+    "trigger": "every_s",
+    "s": 10
+   }
+  ],
+  "rally": [
+   {
+    "type": "passive_stat",
+    "target": "enemy.allies",
+    "stat": "atk",
+    "pct": 15,
+    "condition": {
+     "while_alive": true
+    }
+   }
+  ],
+  "venom": [
+   {
+    "type": "poison",
+    "target": "same",
+    "pct": 3,
+    "s": 4,
+    "trigger": "basic_hit"
+   }
+  ]
+ },
+ "enemies": [
+  {
+   "id": "minotaur",
+   "name_key": "enemy.minotaur.name",
+   "chapter": 1,
+   "archetype": "grunt",
+   "element": "storm",
+   "sprite": "enemies/enemy_minotaur.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "satyr_piper",
+   "name_key": "enemy.satyr_piper.name",
+   "chapter": 1,
+   "archetype": "ranged",
+   "element": "flame",
+   "sprite": "enemies/enemy_satyr_piper.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "harpy",
+   "name_key": "enemy.harpy.name",
+   "chapter": 1,
+   "archetype": "skirmisher",
+   "element": "storm",
+   "sprite": "enemies/enemy_harpy.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "cyclops",
+   "name_key": "enemy.cyclops.name",
+   "chapter": 1,
+   "archetype": "brute",
+   "element": "flame",
+   "sprite": "enemies/enemy_cyclops.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "draugr",
+   "name_key": "enemy.draugr.name",
+   "chapter": 2,
+   "archetype": "grunt",
+   "element": "tide",
+   "sprite": "enemies/enemy_draugr.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "frost_giant_hurler",
+   "name_key": "enemy.frost_giant_hurler.name",
+   "chapter": 2,
+   "archetype": "ranged",
+   "element": "tide",
+   "sprite": "enemies/enemy_frost_giant_hurler.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "frost_wolf",
+   "name_key": "enemy.frost_wolf.name",
+   "chapter": 2,
+   "archetype": "skirmisher",
+   "element": "storm",
+   "sprite": "enemies/enemy_frost_wolf.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "troll",
+   "name_key": "enemy.troll.name",
+   "chapter": 2,
+   "archetype": "brute",
+   "element": "storm",
+   "sprite": "enemies/enemy_troll.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "mummy",
+   "name_key": "enemy.mummy.name",
+   "chapter": 3,
+   "archetype": "grunt",
+   "element": "abyss",
+   "sprite": "enemies/enemy_mummy.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "serpent_priest",
+   "name_key": "enemy.serpent_priest.name",
+   "chapter": 3,
+   "archetype": "ranged",
+   "element": "abyss",
+   "sprite": "enemies/enemy_serpent_priest.png",
+   "tweak": 1.0,
+   "basic_effects": [
+    {
+     "type": "poison",
+     "target": "same",
+     "pct": 3,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "id": "scarab_swarm",
+   "name_key": "enemy.scarab_swarm.name",
+   "chapter": 3,
+   "archetype": "skirmisher",
+   "element": "flame",
+   "sprite": "enemies/enemy_scarab_swarm.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "jackal_guard",
+   "name_key": "enemy.jackal_guard.name",
+   "chapter": 3,
+   "archetype": "brute",
+   "element": "flame",
+   "sprite": "enemies/enemy_jackal_guard.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "galla",
+   "name_key": "enemy.galla.name",
+   "chapter": 4,
+   "archetype": "grunt",
+   "element": "abyss",
+   "sprite": "enemies/enemy_galla.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "scorpion_archer",
+   "name_key": "enemy.scorpion_archer.name",
+   "chapter": 4,
+   "archetype": "ranged",
+   "element": "divine",
+   "sprite": "enemies/enemy_scorpion_archer.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "anzu",
+   "name_key": "enemy.anzu.name",
+   "chapter": 4,
+   "archetype": "skirmisher",
+   "element": "tide",
+   "sprite": "enemies/enemy_anzu.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "mushhushshu_enemy",
+   "name_key": "enemy.mushhushshu_enemy.name",
+   "chapter": 4,
+   "archetype": "brute",
+   "element": "tide",
+   "sprite": "enemies/enemy_mushhushshu_enemy.png",
+   "tweak": 1.0
+  },
+  {
+   "id": "titan_elite",
+   "name_key": "enemy.titan_elite.name",
+   "chapter": null,
+   "tweak": 1.0,
+   "archetype": "brute",
+   "element": "abyss",
+   "elite": true,
+   "elite_skill": "enrage",
+   "sprite": "enemies/enemy_titan.png"
+  },
+  {
+   "id": "chaos_monster",
+   "name_key": "enemy.chaos_monster.name",
+   "chapter": null,
+   "tweak": 1.0,
+   "archetype": "grunt",
+   "element": "abyss",
+   "sprite": "enemies/enemy_chaos_monster.png"
+  }
+ ],
+ "chapter_tweak": {
+  "1": 1.0,
+  "2": 1.0,
+  "3": 1.0,
+  "4": 1.0
+ }
+}

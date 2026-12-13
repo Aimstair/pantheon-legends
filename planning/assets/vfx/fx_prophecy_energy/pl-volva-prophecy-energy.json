@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "pl-volva-prophecy-energy 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 1.png",
+   "frame": {
+    "x": 167,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 2.png",
+   "frame": {
+    "x": 334,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 3.png",
+   "frame": {
+    "x": 501,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 4.png",
+   "frame": {
+    "x": 0,
+    "y": 167,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 5.png",
+   "frame": {
+    "x": 167,
+    "y": 167,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 6.png",
+   "frame": {
+    "x": 334,
+    "y": 167,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 7.png",
+   "frame": {
+    "x": 501,
+    "y": 167,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 8.png",
+   "frame": {
+    "x": 0,
+    "y": 334,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 9.png",
+   "frame": {
+    "x": 167,
+    "y": 334,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 10.png",
+   "frame": {
+    "x": 334,
+    "y": 334,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 11.png",
+   "frame": {
+    "x": 501,
+    "y": 334,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 12.png",
+   "frame": {
+    "x": 0,
+    "y": 501,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 13.png",
+   "frame": {
+    "x": 167,
+    "y": 501,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 14.png",
+   "frame": {
+    "x": 334,
+    "y": 501,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-volva-prophecy-energy 15.png",
+   "frame": {
+    "x": 501,
+    "y": 501,
+    "w": 167,
+    "h": 167
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 167
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 167
+   },
+   "pivot": {
+    "x": 0.5029940119760479,
+    "y": 0.8862275449101796
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-volva-prophecy-energy.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 668,
+   "h": 668
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 84,
+   "y": 148
+  },
+  "frameTags": [
+   {
+    "name": "pl-volva-prophecy-energy",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

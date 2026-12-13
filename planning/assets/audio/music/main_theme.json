@@ -1,0 +1,11 @@
+{
+ "kind": "once",
+ "source": "art/wip/audio/main_theme_take1.mp3",
+ "lufs_in": -11.5,
+ "lufs": -18.0,
+ "true_peak_db": -7.0,
+ "file": "assets/audio/music/main_theme.ogg",
+ "sample_rate": 44100,
+ "seconds": 82.567,
+ "kb": 1044
+}

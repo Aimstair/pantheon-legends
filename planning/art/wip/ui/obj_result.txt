@@ -1,0 +1,10 @@
+status: review (64 candidates)
+id: 370b58f9-d069-453a-ba35-54afb765cc33
+description: pixel art game UI icon, single object centred, bold dark outline, bright saturated colours, 3-tone shading lit from top left, no text, no background: assorted fantasy game icons
+
+frames (use these indices with select_object_frames):
+  https://backblaze.pixellab.ai/file/pixellab-characters/objects/e73d1e67-209f-4e27-90b4-c0be67cde00d/370b58f9-d069-453a-ba35-54afb765cc33/rotations/frame_{i}.png  i: 0-63
+preview: one sheet of 15 candidates, each headed by its [index] (49 not shown)
+
+hint: select_object_frames(object_id="370b58f9-d069-453a-ba35-54afb765cc33", indices=[0, 1])
+  or: dismiss_review(object_id="370b58f9-d069-453a-ba35-54afb765cc33")

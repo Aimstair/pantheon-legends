@@ -1,0 +1,313 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-volley-arrow 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 1.png",
+   "frame": {
+    "x": 133,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 2.png",
+   "frame": {
+    "x": 266,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 3.png",
+   "frame": {
+    "x": 399,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 4.png",
+   "frame": {
+    "x": 0,
+    "y": 257,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 5.png",
+   "frame": {
+    "x": 133,
+    "y": 257,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 6.png",
+   "frame": {
+    "x": 266,
+    "y": 257,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 7.png",
+   "frame": {
+    "x": 399,
+    "y": 257,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 8.png",
+   "frame": {
+    "x": 0,
+    "y": 514,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 9.png",
+   "frame": {
+    "x": 133,
+    "y": 514,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ult-volley-arrow 10.png",
+   "frame": {
+    "x": 266,
+    "y": 514,
+    "w": 133,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 133,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 133,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5864661654135338,
+    "y": 0.9883268482490273
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-volley-arrow.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 532,
+   "h": 771
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 78,
+   "y": 254
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-volley-arrow",
+    "from": 0,
+    "to": 10,
+    "direction": "forward"
+   }
+  ]
+ }
+}

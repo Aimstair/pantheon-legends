@@ -1,0 +1,183 @@
+{
+ "$schema": "schemas/synergies.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat-balance.md §5",
+ "pantheon": {
+  "greek": {
+   "stat": "atk",
+   "pct": {
+    "2": 8,
+    "3": 15,
+    "4": 25
+   },
+   "passive": {
+    "3": {
+     "id": "glory",
+     "effects": [
+      {
+       "type": "passive_stat",
+       "target": "ally.all",
+       "stat": "ult_damage",
+       "pct": 15,
+       "condition": {
+        "first_ult_in_wave": true
+       }
+      }
+     ]
+    },
+    "4": {
+     "id": "glory",
+     "effects": [
+      {
+       "type": "passive_stat",
+       "target": "ally.all",
+       "stat": "ult_damage",
+       "pct": 30,
+       "condition": {
+        "first_ult_in_wave": true
+       }
+      }
+     ]
+    }
+   }
+  },
+  "norse": {
+   "stat": "hp",
+   "pct": {
+    "2": 8,
+    "3": 15,
+    "4": 25
+   },
+   "passive": {
+    "3": {
+     "id": "berserk",
+     "effects": [
+      {
+       "type": "passive_stat",
+       "target": "ally.all",
+       "stat": "atk",
+       "pct": 15,
+       "condition": {
+        "self_hp_below": 0.5
+       }
+      }
+     ]
+    },
+    "4": {
+     "id": "berserk",
+     "effects": [
+      {
+       "type": "passive_stat",
+       "target": "ally.all",
+       "stat": "atk",
+       "pct": 25,
+       "condition": {
+        "self_hp_below": 0.5
+       }
+      },
+      {
+       "type": "passive_stat",
+       "target": "ally.all",
+       "stat": "lifesteal",
+       "pct": 5,
+       "condition": {
+        "self_hp_below": 0.5
+       }
+      }
+     ]
+    }
+   }
+  },
+  "egyptian": {
+   "stat": "lifesteal",
+   "pct": {
+    "2": 3,
+    "3": 5,
+    "4": 8
+   },
+   "passive": {
+    "3": {
+     "id": "rebirth",
+     "effects": [
+      {
+       "type": "revive",
+       "target": "ally.first_fallen",
+       "pct": 20,
+       "once_per": "run"
+      }
+     ]
+    },
+    "4": {
+     "id": "rebirth",
+     "effects": [
+      {
+       "type": "revive",
+       "target": "ally.first_fallen",
+       "pct": 40,
+       "once_per": "run"
+      }
+     ]
+    }
+   }
+  },
+  "mesopotamian": {
+   "stat": "tablet",
+   "pct": {
+    "2": 8,
+    "3": 15,
+    "4": 25
+   },
+   "passive": {
+    "3": {
+     "id": "decree",
+     "effects": [
+      {
+       "type": "energy",
+       "target": "ally.least_energy",
+       "n": 10,
+       "trigger": "ally_ult_cast"
+      }
+     ]
+    },
+    "4": {
+     "id": "decree",
+     "effects": [
+      {
+       "type": "energy",
+       "target": "ally.least_energy",
+       "n": 20,
+       "trigger": "ally_ult_cast"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "tablet_by_role": {
+  "striker": [
+   "atk"
+  ],
+  "mystic": [
+   "atk"
+  ],
+  "guardian": [
+   "hp",
+   "def"
+  ],
+  "support": [
+   "healing",
+   "shield_given"
+  ]
+ },
+ "balanced_court": {
+  "pct_all_stats": 10,
+  "requires_roles": [
+   "striker",
+   "mystic",
+   "guardian",
+   "support"
+  ],
+  "hybrid_counts_as": "primary"
+ },
+ "counts": "squad_only"
+}

@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-target-marker 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 1.png",
+   "frame": {
+    "x": 130,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 2.png",
+   "frame": {
+    "x": 260,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 3.png",
+   "frame": {
+    "x": 390,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 4.png",
+   "frame": {
+    "x": 0,
+    "y": 136,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 5.png",
+   "frame": {
+    "x": 130,
+    "y": 136,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 6.png",
+   "frame": {
+    "x": 260,
+    "y": 136,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 7.png",
+   "frame": {
+    "x": 390,
+    "y": 136,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 8.png",
+   "frame": {
+    "x": 0,
+    "y": 272,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 9.png",
+   "frame": {
+    "x": 130,
+    "y": 272,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 10.png",
+   "frame": {
+    "x": 260,
+    "y": 272,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-target-marker 11.png",
+   "frame": {
+    "x": 390,
+    "y": 272,
+    "w": 130,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 136
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9264705882352942
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-target-marker.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 520,
+   "h": 408
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 65,
+   "y": 126
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-target-marker",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

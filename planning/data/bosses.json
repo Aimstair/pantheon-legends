@@ -1,0 +1,347 @@
+{
+ "$schema": "schemas/bosses.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat §11.5",
+ "template": {
+  "hp_x_grunt": 25,
+  "atk_x_grunt": 3,
+  "def_x_grunt": 2,
+  "spd": 80,
+  "act10_hp_mult": 1.5
+ },
+ "bosses": [
+  {
+   "id": "medusa",
+   "name_key": "enemy.medusa.name",
+   "kind": "story",
+   "chapter": 1,
+   "act": 5,
+   "element": "abyss",
+   "sprite": "bosses/boss_medusa.png",
+   "mechanics": [
+    {
+     "id": "stone_gaze",
+     "every_s": 12,
+     "warn_s": 2,
+     "warn_key": "boss.medusa.gaze",
+     "vfx": "boss_medusa_gaze",
+     "effects": [
+      {
+       "type": "petrify",
+       "target": "ally.front_row",
+       "s": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kronos_boss",
+   "name_key": "enemy.kronos_boss.name",
+   "kind": "story",
+   "chapter": 1,
+   "act": 10,
+   "element": "abyss",
+   "sprite": "bosses/boss_kronos.png",
+   "unlocks_unit": "kronos",
+   "mechanics": [
+    {
+     "id": "devour_time",
+     "every_s": 15,
+     "warn_s": 2,
+     "warn_key": "boss.kronos.devour",
+     "vfx": "boss_kronos_devour",
+     "effects": [
+      {
+       "type": "energy",
+       "target": "ally.all",
+       "n": -30
+      }
+     ]
+    },
+    {
+     "id": "titans",
+     "at_hp_below": 0.5,
+     "once": true,
+     "warn_key": "boss.kronos.titans",
+     "vfx": "boss_titan_rise",
+     "effects": [
+      {
+       "type": "spawn",
+       "enemy": "titan_elite",
+       "n": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fenrir",
+   "name_key": "enemy.fenrir.name",
+   "kind": "story",
+   "chapter": 2,
+   "act": 5,
+   "element": "storm",
+   "sprite": "bosses/boss_fenrir.png",
+   "targeting": "lowest_hp_pct",
+   "mechanics": [
+    {
+     "id": "enrage",
+     "at_hp_below": 0.5,
+     "once": true,
+     "warn_key": "boss.fenrir.enrage",
+     "vfx": "boss_fenrir_enrage",
+     "effects": [
+      {
+       "type": "passive_stat",
+       "target": "self",
+       "stat": "spd",
+       "pct": 40
+      },
+      {
+       "type": "passive_stat",
+       "target": "self",
+       "stat": "atk",
+       "pct": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ymir_boss",
+   "name_key": "enemy.ymir_boss.name",
+   "kind": "story",
+   "chapter": 2,
+   "act": 10,
+   "element": "tide",
+   "sprite": "bosses/boss_ymir.png",
+   "unlocks_unit": "ymir",
+   "mechanics": [
+    {
+     "id": "endless_winter",
+     "every_s": 10,
+     "warn_s": 2,
+     "warn_key": "boss.ymir.winter",
+     "vfx": "boss_ymir_snowstorm",
+     "effects": [
+      {
+       "type": "debuff",
+       "target": "ally.all",
+       "stat": "spd",
+       "pct": 10,
+       "s": null,
+       "max_stacks": 3,
+       "cleansable": true
+      }
+     ]
+    },
+    {
+     "id": "back_freeze",
+     "at_hp_below": 0.5,
+     "once": true,
+     "warn_key": "boss.ymir.freeze",
+     "effects": [
+      {
+       "type": "freeze",
+       "target": "ally.back_row",
+       "s": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sobek",
+   "name_key": "enemy.sobek.name",
+   "kind": "story",
+   "chapter": 3,
+   "act": 5,
+   "element": "tide",
+   "sprite": "bosses/boss_sobek.png",
+   "mechanics": [
+    {
+     "id": "death_roll",
+     "every_s": 14,
+     "warn_s": 2,
+     "warn_key": "boss.sobek.roll",
+     "vfx": "boss_sobek_roll",
+     "effects": [
+      {
+       "type": "scripted",
+       "handler": "death_roll",
+       "text_key": "boss.sobek.roll",
+       "params": {
+        "target": "ally.random",
+        "stun_s": 3,
+        "dps_pct_atk": 40,
+        "break_pct_boss_max_hp": 8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apep_boss",
+   "name_key": "enemy.apep_boss.name",
+   "kind": "story",
+   "chapter": 3,
+   "act": 10,
+   "element": "abyss",
+   "sprite": "bosses/boss_apep.png",
+   "unlocks_unit": "apep",
+   "mechanics": [
+    {
+     "id": "eclipse",
+     "every_s": 20,
+     "every_s_below_half": 14,
+     "warn_s": 2,
+     "warn_key": "boss.apep.eclipse",
+     "vfx": "boss_apep_eclipse",
+     "effects": [
+      {
+       "type": "status",
+       "status": "darkness",
+       "target": "ally.all",
+       "s": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humbaba",
+   "name_key": "enemy.humbaba.name",
+   "kind": "story",
+   "chapter": 4,
+   "act": 5,
+   "element": "flame",
+   "sprite": "bosses/boss_humbaba.png",
+   "mechanics": [
+    {
+     "id": "seven_radiances",
+     "start": true,
+     "warn_key": "boss.humbaba.layers",
+     "vfx": "boss_humbaba_radiance",
+     "effects": [
+      {
+       "type": "scripted",
+       "handler": "radiance_layers",
+       "text_key": "boss.humbaba.layers",
+       "params": {
+        "layers": 7,
+        "layer_pct_max_hp": 4,
+        "reduction_per_layer": 8,
+        "regrow_every_s": 15,
+        "break_vfx": "boss_radiance_break",
+        "regrow_vfx": "boss_radiance_regrow"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiamat_boss",
+   "name_key": "enemy.tiamat_boss.name",
+   "kind": "story",
+   "chapter": 4,
+   "act": 10,
+   "element": "abyss",
+   "sprite": "bosses/boss_tiamat.png",
+   "unlocks_unit": "tiamat",
+   "mechanics": [
+    {
+     "id": "chaos_rises",
+     "every_s": 20,
+     "warn_s": 2,
+     "warn_key": "boss.tiamat.spawn",
+     "effects": [
+      {
+       "type": "spawn",
+       "enemy": "chaos_monster",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "flood",
+     "at_hp_below": 0.5,
+     "then_every_s": 25,
+     "warn_s": 2,
+     "warn_key": "boss.tiamat.flood",
+     "vfx": "ult_primordial_flood",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "ally.all",
+       "pct": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "typhon",
+   "name_key": "enemy.typhon.name",
+   "kind": "raid",
+   "raid": "raid_1",
+   "element": "storm",
+   "d": 80,
+   "hp_mult": 999,
+   "sprite": "bosses/boss_typhon.png",
+   "mechanics": [
+    {
+     "id": "storm_front",
+     "every_s": 15,
+     "warn_s": 2,
+     "warn_key": "boss.typhon.storm",
+     "vfx": "boss_typhon_bolt",
+     "effects": [
+      {
+       "type": "damage",
+       "target": "ally.all",
+       "pct": 100
+      },
+      {
+       "type": "stun",
+       "target": "ally.random",
+       "s": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bull_heaven",
+   "name_key": "enemy.bull_heaven.name",
+   "kind": "raid",
+   "raid": "raid_2",
+   "element": "divine",
+   "d": 160,
+   "hp_mult": 999,
+   "sprite": "bosses/boss_bull_heaven.png",
+   "mechanics": [
+    {
+     "id": "charge",
+     "every_s": 12,
+     "warn_s": 2,
+     "warn_key": "boss.bull.charge",
+     "vfx": "boss_bull_impact",
+     "effects": [
+      {
+       "type": "stun",
+       "target": "ally.front_row",
+       "s": 2
+      },
+      {
+       "type": "expose_back_row",
+       "s": 4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

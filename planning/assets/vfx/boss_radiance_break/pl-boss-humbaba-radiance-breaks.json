@@ -1,0 +1,313 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 1.png",
+   "frame": {
+    "x": 241,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 2.png",
+   "frame": {
+    "x": 482,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 3.png",
+   "frame": {
+    "x": 723,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 4.png",
+   "frame": {
+    "x": 0,
+    "y": 256,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 5.png",
+   "frame": {
+    "x": 241,
+    "y": 256,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 6.png",
+   "frame": {
+    "x": 482,
+    "y": 256,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 7.png",
+   "frame": {
+    "x": 723,
+    "y": 256,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 8.png",
+   "frame": {
+    "x": 0,
+    "y": 512,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 9.png",
+   "frame": {
+    "x": 241,
+    "y": 512,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-radiance-breaks 10.png",
+   "frame": {
+    "x": 482,
+    "y": 512,
+    "w": 241,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9375
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-humbaba-radiance-breaks.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 964,
+   "h": 768
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 120,
+   "y": 240
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-humbaba-radiance-breaks",
+    "from": 0,
+    "to": 10,
+    "direction": "forward"
+   }
+  ]
+ }
+}

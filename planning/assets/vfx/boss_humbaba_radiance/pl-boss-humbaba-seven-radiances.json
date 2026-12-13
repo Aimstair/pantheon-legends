@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 1.png",
+   "frame": {
+    "x": 241,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 2.png",
+   "frame": {
+    "x": 482,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 3.png",
+   "frame": {
+    "x": 723,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 4.png",
+   "frame": {
+    "x": 0,
+    "y": 264,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 5.png",
+   "frame": {
+    "x": 241,
+    "y": 264,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 6.png",
+   "frame": {
+    "x": 482,
+    "y": 264,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 7.png",
+   "frame": {
+    "x": 723,
+    "y": 264,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 8.png",
+   "frame": {
+    "x": 0,
+    "y": 528,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 9.png",
+   "frame": {
+    "x": 241,
+    "y": 528,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 10.png",
+   "frame": {
+    "x": 482,
+    "y": 528,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 11.png",
+   "frame": {
+    "x": 723,
+    "y": 528,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 12.png",
+   "frame": {
+    "x": 0,
+    "y": 792,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  },
+  {
+   "filename": "pl-boss-humbaba-seven-radiances 13.png",
+   "frame": {
+    "x": 241,
+    "y": 792,
+    "w": 241,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 241,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 241,
+    "h": 264
+   },
+   "pivot": {
+    "x": 0.4979253112033195,
+    "y": 0.9090909090909091
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-boss-humbaba-seven-radiances.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 964,
+   "h": 1056
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 120,
+   "y": 240
+  },
+  "frameTags": [
+   {
+    "name": "pl-boss-humbaba-seven-radiances",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

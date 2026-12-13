@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ult-wings-of-hermes 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 1.png",
+   "frame": {
+    "x": 162,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 2.png",
+   "frame": {
+    "x": 324,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 3.png",
+   "frame": {
+    "x": 486,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 4.png",
+   "frame": {
+    "x": 0,
+    "y": 234,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 5.png",
+   "frame": {
+    "x": 162,
+    "y": 234,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 6.png",
+   "frame": {
+    "x": 324,
+    "y": 234,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 7.png",
+   "frame": {
+    "x": 486,
+    "y": 234,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 8.png",
+   "frame": {
+    "x": 0,
+    "y": 468,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 9.png",
+   "frame": {
+    "x": 162,
+    "y": 468,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 10.png",
+   "frame": {
+    "x": 324,
+    "y": 468,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 11.png",
+   "frame": {
+    "x": 486,
+    "y": 468,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 12.png",
+   "frame": {
+    "x": 0,
+    "y": 702,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-ult-wings-of-hermes 13.png",
+   "frame": {
+    "x": 162,
+    "y": 702,
+    "w": 162,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 234
+   },
+   "pivot": {
+    "x": 0.5061728395061729,
+    "y": 0.6196581196581197
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ult-wings-of-hermes.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 648,
+   "h": 936
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 82,
+   "y": 145
+  },
+  "frameTags": [
+   {
+    "name": "pl-ult-wings-of-hermes",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

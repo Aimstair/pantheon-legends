@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 1.png",
+   "frame": {
+    "x": 116,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 2.png",
+   "frame": {
+    "x": 232,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 3.png",
+   "frame": {
+    "x": 348,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 4.png",
+   "frame": {
+    "x": 0,
+    "y": 124,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 5.png",
+   "frame": {
+    "x": 116,
+    "y": 124,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 6.png",
+   "frame": {
+    "x": 232,
+    "y": 124,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 7.png",
+   "frame": {
+    "x": 348,
+    "y": 124,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 8.png",
+   "frame": {
+    "x": 0,
+    "y": 248,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 9.png",
+   "frame": {
+    "x": 116,
+    "y": 248,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 10.png",
+   "frame": {
+    "x": 232,
+    "y": 248,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  },
+  {
+   "filename": "pl-melee-gilgamesh-king-royal-cross 11.png",
+   "frame": {
+    "x": 348,
+    "y": 248,
+    "w": 116,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 116,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5258620689655172,
+    "y": 0.9758064516129032
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-melee-gilgamesh-king-royal-cross.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 464,
+   "h": 372
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 61,
+   "y": 121
+  },
+  "frameTags": [
+   {
+    "name": "pl-melee-gilgamesh-king-royal-cross",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

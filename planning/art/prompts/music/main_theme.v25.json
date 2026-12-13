@@ -1,0 +1,133 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Intro]",
+    "duration_ms": 12000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic mythological fantasy video game main theme",
+     "memorable heroic melody in D Dorian",
+     "retro 16-bit chiptune lead blended with real ancient Greek lyre and aulos",
+     "warm orchestral strings and frame drums",
+     "100 BPM",
+     "instrumental",
+     "bright, adventurous, wondrous",
+     "solo plucked lyre arpeggios",
+     "soft shimmering synth pad",
+     "mysterious, dawn breaking over a mountain temple",
+     "gradual build"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "modern pop",
+     "trap beats",
+     "distorted guitar",
+     "drums",
+     "heavy bass"
+    ]
+   },
+   {
+    "text": "[Theme]",
+    "duration_ms": 32000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic mythological fantasy video game main theme",
+     "memorable heroic melody in D Dorian",
+     "retro 16-bit chiptune lead blended with real ancient Greek lyre and aulos",
+     "warm orchestral strings and frame drums",
+     "100 BPM",
+     "instrumental",
+     "bright, adventurous, wondrous",
+     "the main melody stated clearly on a square-wave chiptune lead doubled by lyre",
+     "punchy retro drums",
+     "bouncy triangle-wave bass",
+     "heroic and catchy"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "modern pop",
+     "trap beats",
+     "distorted guitar",
+     "ambient drift"
+    ]
+   },
+   {
+    "text": "[Grand Theme]",
+    "duration_ms": 30000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic mythological fantasy video game main theme",
+     "memorable heroic melody in D Dorian",
+     "retro 16-bit chiptune lead blended with real ancient Greek lyre and aulos",
+     "warm orchestral strings and frame drums",
+     "100 BPM",
+     "instrumental",
+     "bright, adventurous, wondrous",
+     "the same main melody restated an octave higher with full ensemble",
+     "soaring strings and wordless choir pad",
+     "brass-like synth stabs",
+     "triumphant climax"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "modern pop",
+     "trap beats",
+     "distorted guitar",
+     "new unrelated melody"
+    ]
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 10000,
+    "context_adherence": "high",
+    "positive_styles": [
+     "epic mythological fantasy video game main theme",
+     "memorable heroic melody in D Dorian",
+     "retro 16-bit chiptune lead blended with real ancient Greek lyre and aulos",
+     "warm orchestral strings and frame drums",
+     "100 BPM",
+     "instrumental",
+     "bright, adventurous, wondrous",
+     "first phrase of the melody on solo lyre",
+     "final held D minor add9 chord",
+     "clean ending"
+    ],
+    "negative_styles": [
+     "vocals",
+     "singing",
+     "lyrics",
+     "Hijaz scale",
+     "duduk",
+     "dubstep",
+     "EDM drop",
+     "modern pop",
+     "trap beats",
+     "distorted guitar",
+     "fade out",
+     "drums"
+    ]
+   }
+  ]
+ },
+ "model_id": "music_v2_5",
+ "respect_sections_durations": true
+}

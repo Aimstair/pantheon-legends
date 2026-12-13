@@ -1,0 +1,197 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Swallow the Light",
+ "fps": 20,
+ "frame_ms": 50,
+ "frames": 28,
+ "loop": false,
+ "canvas": {
+  "w": 125,
+  "h": 198
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 69,
+  "y": 135
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 27,
+   "frame": {
+    "w": 119,
+    "h": 192
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 27,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -66,
+    "y": -132
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 28,
+   "frame": {
+    "w": 119,
+    "h": 192
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 28,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -66,
+    "y": -132
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 20,
+   "frame": {
+    "w": 99,
+    "h": 192
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 20,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -46,
+    "y": -132
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 11,
+   "frames": 17,
+   "frame": {
+    "w": 109,
+    "h": 125
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 17,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -66,
+    "y": -112
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 13,
+   "frame": {
+    "w": 99,
+    "h": 192
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 13,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -46,
+    "y": -132
+   }
+  },
+  {
+   "name": "part-bite_side",
+   "title": "the bite side part",
+   "role": "impact",
+   "part": "bite_side",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 11,
+   "frames": 15,
+   "frame": {
+    "w": 109,
+    "h": 125
+   },
+   "sheets": [
+    {
+     "file": "part-bite_side.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -66,
+    "y": -112
+   }
+  },
+  {
+   "name": "part-shield_break",
+   "title": "the shield break part",
+   "part": "shield_break",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 14,
+   "frames": 14,
+   "frame": {
+    "w": 76,
+    "h": 106
+   },
+   "sheets": [
+    {
+     "file": "part-shield_break.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -42,
+    "y": -93
+   }
+  }
+ ]
+}

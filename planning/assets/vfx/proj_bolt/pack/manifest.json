@@ -1,0 +1,96 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Projectile storm bolt",
+ "fps": 12,
+ "frame_ms": 83,
+ "frames": 4,
+ "loop": true,
+ "canvas": {
+  "w": 50,
+  "h": 16
+ },
+ "anchor": {
+  "kind": "origin",
+  "x": 40,
+  "y": 8
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 4,
+   "frame": {
+    "w": 44,
+    "h": 10
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 4,
+     "columns": 2,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -37,
+    "y": -5
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 4,
+   "frame": {
+    "w": 44,
+    "h": 10
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 4,
+     "columns": 2,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -37,
+    "y": -5
+   }
+  },
+  {
+   "name": "part-blaster_bolt",
+   "title": "the blaster bolt part",
+   "role": "projectile",
+   "part": "blaster_bolt",
+   "depth": "front",
+   "loop": true,
+   "start_frame": 0,
+   "frames": 4,
+   "frame": {
+    "w": 44,
+    "h": 10
+   },
+   "sheets": [
+    {
+     "file": "part-blaster_bolt.png",
+     "first_frame": 0,
+     "frames": 4,
+     "columns": 2,
+     "rows": 2
+    }
+   ],
+   "offset": {
+    "x": -37,
+    "y": -5
+   }
+  }
+ ]
+}

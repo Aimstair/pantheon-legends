@@ -1,0 +1,417 @@
+{
+ "frames": [
+  {
+   "filename": "pl-kronos-hourglass-flip 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 1.png",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 2.png",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 3.png",
+   "frame": {
+    "x": 378,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 4.png",
+   "frame": {
+    "x": 0,
+    "y": 160,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 5.png",
+   "frame": {
+    "x": 126,
+    "y": 160,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 6.png",
+   "frame": {
+    "x": 252,
+    "y": 160,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 7.png",
+   "frame": {
+    "x": 378,
+    "y": 160,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 8.png",
+   "frame": {
+    "x": 0,
+    "y": 320,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 9.png",
+   "frame": {
+    "x": 126,
+    "y": 320,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 10.png",
+   "frame": {
+    "x": 252,
+    "y": 320,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 11.png",
+   "frame": {
+    "x": 378,
+    "y": 320,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 12.png",
+   "frame": {
+    "x": 0,
+    "y": 480,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 13.png",
+   "frame": {
+    "x": 126,
+    "y": 480,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  },
+  {
+   "filename": "pl-kronos-hourglass-flip 14.png",
+   "frame": {
+    "x": 252,
+    "y": 480,
+    "w": 126,
+    "h": 160
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 160
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.98125
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-kronos-hourglass-flip.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 504,
+   "h": 640
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 63,
+   "y": 157
+  },
+  "frameTags": [
+   {
+    "name": "pl-kronos-hourglass-flip",
+    "from": 0,
+    "to": 14,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "pl-aegis-storm-strike 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 1.png",
+   "frame": {
+    "x": 262,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 2.png",
+   "frame": {
+    "x": 524,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 3.png",
+   "frame": {
+    "x": 786,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 4.png",
+   "frame": {
+    "x": 0,
+    "y": 312,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 5.png",
+   "frame": {
+    "x": 262,
+    "y": 312,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 6.png",
+   "frame": {
+    "x": 524,
+    "y": 312,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 7.png",
+   "frame": {
+    "x": 786,
+    "y": 312,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 8.png",
+   "frame": {
+    "x": 0,
+    "y": 624,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 9.png",
+   "frame": {
+    "x": 262,
+    "y": 624,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 10.png",
+   "frame": {
+    "x": 524,
+    "y": 624,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 11.png",
+   "frame": {
+    "x": 786,
+    "y": 624,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 12.png",
+   "frame": {
+    "x": 0,
+    "y": 936,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-aegis-storm-strike 13.png",
+   "frame": {
+    "x": 262,
+    "y": 936,
+    "w": 262,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 312
+   },
+   "pivot": {
+    "x": 0.49236641221374045,
+    "y": 0.9647435897435898
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-aegis-storm-strike.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1048,
+   "h": 1248
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 129,
+   "y": 301
+  },
+  "frameTags": [
+   {
+    "name": "pl-aegis-storm-strike",
+    "from": 0,
+    "to": 13,
+    "direction": "forward"
+   }
+  ]
+ }
+}

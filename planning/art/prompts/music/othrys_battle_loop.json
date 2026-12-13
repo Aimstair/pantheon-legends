@@ -1,0 +1,11 @@
+{
+  "positive_global_styles": ["upbeat adventurous battle music for a pixel-art idle RPG", "16-bit chiptune foundation with real bouzouki and lyre plucks and aulos flute", "steady driving retro drums", "D Dorian", "128 BPM", "instrumental", "energetic but easy to listen to for hours", "seamless game loop"],
+  "negative_global_styles": ["vocals", "singing", "lyrics", "Hijaz scale", "duduk", "dubstep", "EDM drop", "harsh lead synth", "fade out", "final cadence", "long silence"],
+  "sections": [
+    {"section_name": "A groove", "positive_local_styles": ["driving bouzouki ostinato and chiptune arpeggios", "triangle-wave bass", "first phrase of a heroic D Dorian melody on the chiptune lead"], "negative_local_styles": ["intro", "build from silence"], "duration_ms": 30000, "lines": []},
+    {"section_name": "B countermelody", "positive_local_styles": ["aulos flute countermelody over the same groove", "lyre strums", "lighter drums"], "negative_local_styles": [], "duration_ms": 30000, "lines": []},
+    {"section_name": "A full", "positive_local_styles": ["full heroic melody on chiptune lead doubled by lyre", "fuller drums", "strings pad"], "negative_local_styles": [], "duration_ms": 30000, "lines": []},
+    {"section_name": "Bridge", "positive_local_styles": ["lighter breakdown with lyre and soft pad", "drums on hi-hat only", "tension rising"], "negative_local_styles": ["silence"], "duration_ms": 18000, "lines": []},
+    {"section_name": "Turnaround", "positive_local_styles": ["drums and bouzouki return", "leads straight back into the A groove", "no ending"], "negative_local_styles": ["final chord", "fade out", "ritardando"], "duration_ms": 12000, "lines": []}
+  ]
+}

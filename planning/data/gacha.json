@@ -1,0 +1,144 @@
+{
+ "$schema": "schemas/gacha.schema.json",
+ "data_version": "1.0.0",
+ "source": "design/economy.md §4, GDD §6",
+ "version": 1,
+ "price": {
+  "offerings_per_summon": 100,
+  "buttons": [
+   1,
+   10,
+   100
+  ]
+ },
+ "tier_rates": {
+  "1": 0.75,
+  "2": 0.23899,
+  "3": 0.01,
+  "4": 0.001,
+  "5": 1e-05
+ },
+ "shiny_rate": 0.0001,
+ "essence": {
+  "1": 1,
+  "2": 2,
+  "3": 20,
+  "4": 200,
+  "5": 2000
+ },
+ "pity": {
+  "tier": 4,
+  "at": 1000,
+  "reset_on_tiers": [
+   4
+  ],
+  "shared_banners": true
+ },
+ "primordial_pool_rule": "beaten_bosses_only_else_to_gods",
+ "pools": {
+  "launch_gods": [
+   "zeus",
+   "athena",
+   "thor",
+   "loki",
+   "anubis",
+   "ra",
+   "ishtar",
+   "marduk"
+  ],
+  "hook_slice": {
+   "pantheons": [
+    "greek",
+    "norse",
+    "egyptian"
+   ],
+   "note": "web hook slice only (GDD §15 Stage 0): 18 units; Mesopotamian units join at Stage 1"
+  },
+  "tutorial_demigods": [
+   "heracles",
+   "valkyrie",
+   "sphinx"
+  ]
+ },
+ "banners": {
+  "standard": {
+   "name_key": "summon.banner.standard",
+   "unlock": "tutorial"
+  },
+  "featured": {
+   "name_key": "summon.banner.featured",
+   "unlock": {
+    "level": 42
+   },
+   "rotation_days": 14,
+   "featured_share_of_god": 0.5,
+   "featured_guarantee": false,
+   "rotation": [
+    "zeus",
+    "thor",
+    "ra",
+    "ishtar",
+    "athena",
+    "loki",
+    "anubis",
+    "marduk"
+   ]
+  }
+ },
+ "altar": {
+  "god": 5000,
+  "primordial": 150000,
+  "unlock": {
+   "level": 8
+  },
+  "never_shiny": true,
+  "requirement": "seen_in_battle_or_pool"
+ },
+ "auto_summon": {
+  "stops": [
+   "tier_3_plus",
+   "tier_4_plus",
+   "tier_5",
+   "shiny",
+   "count"
+  ]
+ },
+ "auto_release": {
+  "tiers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "default_on": false,
+  "shiny_option": true,
+  "never": [
+   "tier_5",
+   "first_copy",
+   "locked",
+   "paid_origin"
+  ]
+ },
+ "consolidated_god_rate_shown": 0.00158,
+ "ascension_copies": {
+  "1": 1,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 1
+ },
+ "cutscenes": {
+  "tiers": [
+   4,
+   5
+  ],
+  "skip_after_s": 1.0,
+  "setting": [
+   "always",
+   "new_units_only"
+  ]
+ },
+ "summon_skip": {
+  "source": "pass_paid"
+ }
+}

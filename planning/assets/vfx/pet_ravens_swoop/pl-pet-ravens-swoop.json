@@ -1,0 +1,651 @@
+{
+ "frames": [
+  {
+   "filename": "pl-pet-ravens-swoop 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 1.png",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 2.png",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 3.png",
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 4.png",
+   "frame": {
+    "x": 1408,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 5.png",
+   "frame": {
+    "x": 0,
+    "y": 241,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 6.png",
+   "frame": {
+    "x": 352,
+    "y": 241,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 7.png",
+   "frame": {
+    "x": 704,
+    "y": 241,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 8.png",
+   "frame": {
+    "x": 1056,
+    "y": 241,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 9.png",
+   "frame": {
+    "x": 1408,
+    "y": 241,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 10.png",
+   "frame": {
+    "x": 0,
+    "y": 482,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 11.png",
+   "frame": {
+    "x": 352,
+    "y": 482,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 12.png",
+   "frame": {
+    "x": 704,
+    "y": 482,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 13.png",
+   "frame": {
+    "x": 1056,
+    "y": 482,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 14.png",
+   "frame": {
+    "x": 1408,
+    "y": 482,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 15.png",
+   "frame": {
+    "x": 0,
+    "y": 723,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 16.png",
+   "frame": {
+    "x": 352,
+    "y": 723,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 17.png",
+   "frame": {
+    "x": 704,
+    "y": 723,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 18.png",
+   "frame": {
+    "x": 1056,
+    "y": 723,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 19.png",
+   "frame": {
+    "x": 1408,
+    "y": 723,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 20.png",
+   "frame": {
+    "x": 0,
+    "y": 964,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 21.png",
+   "frame": {
+    "x": 352,
+    "y": 964,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 22.png",
+   "frame": {
+    "x": 704,
+    "y": 964,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pl-pet-ravens-swoop 23.png",
+   "frame": {
+    "x": 1056,
+    "y": 964,
+    "w": 352,
+    "h": 241
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 241
+   },
+   "pivot": {
+    "x": 0.5085227272727273,
+    "y": 0.9875518672199171
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-pet-ravens-swoop.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1760,
+   "h": 1205
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 179,
+   "y": 238
+  },
+  "frameTags": [
+   {
+    "name": "pl-pet-ravens-swoop",
+    "from": 0,
+    "to": 23,
+    "direction": "forward"
+   }
+  ]
+ }
+}

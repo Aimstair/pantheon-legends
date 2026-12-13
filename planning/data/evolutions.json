@@ -1,0 +1,278 @@
+{
+ "$schema": "schemas/evolutions.schema.json",
+ "data_version": "1.0.0",
+ "source": "GDD §5.5, combat §9, economy §6.1",
+ "evolutions": [
+  {
+   "line": "hoplite",
+   "from": "hoplite",
+   "to": "hoplite_champion",
+   "to_tier": 2,
+   "cost": {
+    "sigils": 20,
+    "crests": 5,
+    "dust": 30,
+    "cores": 0,
+    "gold": 10000,
+    "sigil_myth": "greek",
+    "crest_line": "hoplite"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_spartan_champion"
+  },
+  {
+   "line": "hoplite",
+   "from": "hoplite_champion",
+   "to": "hoplite_colossus",
+   "to_tier": 3,
+   "cost": {
+    "sigils": 40,
+    "crests": 15,
+    "dust": 80,
+    "cores": 0,
+    "gold": 40000,
+    "sigil_myth": "greek",
+    "crest_line": "hoplite"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_bronze_colossus"
+  },
+  {
+   "line": "shieldmaiden",
+   "from": "shieldmaiden",
+   "to": "shieldmaiden_jarl",
+   "to_tier": 2,
+   "cost": {
+    "sigils": 20,
+    "crests": 5,
+    "dust": 30,
+    "cores": 0,
+    "gold": 10000,
+    "sigil_myth": "norse",
+    "crest_line": "shieldmaiden"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_shield_jarl"
+  },
+  {
+   "line": "shieldmaiden",
+   "from": "shieldmaiden_jarl",
+   "to": "shieldmaiden_warlord",
+   "to_tier": 3,
+   "cost": {
+    "sigils": 40,
+    "crests": 15,
+    "dust": 80,
+    "cores": 0,
+    "gold": 40000,
+    "sigil_myth": "norse",
+    "crest_line": "shieldmaiden"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_einherjar_warlord"
+  },
+  {
+   "line": "medjay",
+   "from": "medjay",
+   "to": "medjay_captain",
+   "to_tier": 2,
+   "cost": {
+    "sigils": 20,
+    "crests": 5,
+    "dust": 30,
+    "cores": 0,
+    "gold": 10000,
+    "sigil_myth": "egyptian",
+    "crest_line": "medjay"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": null
+  },
+  {
+   "line": "medjay",
+   "from": "medjay_captain",
+   "to": "medjay_sunblessed",
+   "to_tier": 3,
+   "cost": {
+    "sigils": 40,
+    "crests": 15,
+    "dust": 80,
+    "cores": 0,
+    "gold": 40000,
+    "sigil_myth": "egyptian",
+    "crest_line": "medjay"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": null
+  },
+  {
+   "line": "priestess",
+   "from": "priestess",
+   "to": "priestess_high",
+   "to_tier": 2,
+   "cost": {
+    "sigils": 20,
+    "crests": 5,
+    "dust": 30,
+    "cores": 0,
+    "gold": 10000,
+    "sigil_myth": "mesopotamian",
+    "crest_line": "priestess"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": null
+  },
+  {
+   "line": "priestess",
+   "from": "priestess_high",
+   "to": "priestess_oracle",
+   "to_tier": 3,
+   "cost": {
+    "sigils": 40,
+    "crests": 15,
+    "dust": 80,
+    "cores": 0,
+    "gold": 40000,
+    "sigil_myth": "mesopotamian",
+    "crest_line": "priestess"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": null
+  },
+  {
+   "line": "heracles",
+   "from": "heracles",
+   "to": "heracles_ascended",
+   "to_tier": 4,
+   "cost": {
+    "sigils": 80,
+    "crests": 30,
+    "dust": 150,
+    "cores": 5,
+    "gold": 100000,
+    "sigil_myth": "greek",
+    "crest_line": "heracles"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_heracles_ascended"
+  },
+  {
+   "line": "valkyrie",
+   "from": "valkyrie",
+   "to": "valkyrie_queen",
+   "to_tier": 4,
+   "cost": {
+    "sigils": 80,
+    "crests": 30,
+    "dust": 150,
+    "cores": 5,
+    "gold": 100000,
+    "sigil_myth": "norse",
+    "crest_line": "valkyrie"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_valkyrie_queen"
+  },
+  {
+   "line": "sphinx",
+   "from": "sphinx",
+   "to": "sphinx_great",
+   "to_tier": 4,
+   "cost": {
+    "sigils": 80,
+    "crests": 30,
+    "dust": 150,
+    "cores": 5,
+    "gold": 100000,
+    "sigil_myth": "egyptian",
+    "crest_line": "sphinx"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_great_sphinx"
+  },
+  {
+   "line": "gilgamesh",
+   "from": "gilgamesh",
+   "to": "gilgamesh_king",
+   "to_tier": 4,
+   "cost": {
+    "sigils": 80,
+    "crests": 30,
+    "dust": 150,
+    "cores": 5,
+    "gold": 100000,
+    "sigil_myth": "mesopotamian",
+    "crest_line": "gilgamesh"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_gilgamesh_king"
+  },
+  {
+   "line": "perseus",
+   "from": "perseus",
+   "to": "perseus_slayer",
+   "to_tier": 4,
+   "cost": {
+    "sigils": 80,
+    "event_relics": 30,
+    "dust": 150,
+    "cores": 5,
+    "gold": 100000,
+    "sigil_myth": "greek",
+    "event": "trials_of_olympus"
+   },
+   "requires": {
+    "at_level_cap": true,
+    "min_ascension": 3
+   },
+   "vfx": "evo_gorgon_slayer"
+  }
+ ],
+ "lines": [
+  "gilgamesh",
+  "heracles",
+  "hoplite",
+  "medjay",
+  "perseus",
+  "priestess",
+  "shieldmaiden",
+  "sphinx",
+  "valkyrie"
+ ]
+}

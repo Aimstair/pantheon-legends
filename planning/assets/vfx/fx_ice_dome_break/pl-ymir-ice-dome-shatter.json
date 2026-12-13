@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "pl-ymir-ice-dome-shatter 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 1.png",
+   "frame": {
+    "x": 204,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 2.png",
+   "frame": {
+    "x": 408,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 3.png",
+   "frame": {
+    "x": 612,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 4.png",
+   "frame": {
+    "x": 0,
+    "y": 190,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 5.png",
+   "frame": {
+    "x": 204,
+    "y": 190,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 6.png",
+   "frame": {
+    "x": 408,
+    "y": 190,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 7.png",
+   "frame": {
+    "x": 612,
+    "y": 190,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 8.png",
+   "frame": {
+    "x": 0,
+    "y": 380,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 9.png",
+   "frame": {
+    "x": 204,
+    "y": 380,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 10.png",
+   "frame": {
+    "x": 408,
+    "y": 380,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  },
+  {
+   "filename": "pl-ymir-ice-dome-shatter 11.png",
+   "frame": {
+    "x": 612,
+    "y": 380,
+    "w": 204,
+    "h": 190
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 190
+   },
+   "pivot": {
+    "x": 0.5049019607843137,
+    "y": 0.7526315789473684
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "pl-ymir-ice-dome-shatter.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 816,
+   "h": 570
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 103,
+   "y": 143
+  },
+  "frameTags": [
+   {
+    "name": "pl-ymir-ice-dome-shatter",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

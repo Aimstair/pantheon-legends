@@ -1,0 +1,356 @@
+{
+ "$schema": "schemas/gear.schema.json",
+ "data_version": "1.0.0",
+ "source": "combat §7, GDD §7.1, economy §8",
+ "slots": {
+  "head": [
+   "hp_pct",
+   "crit"
+  ],
+  "body": [
+   "def_pct",
+   "hp_pct"
+  ],
+  "arm": [
+   "atk_pct",
+   "spd_pct"
+  ]
+ },
+ "main_value": {
+  "common": {
+   "hp_pct": 8,
+   "atk_pct": 8,
+   "def_pct": 8,
+   "spd_pct": 4,
+   "crit": 4
+  },
+  "rare": {
+   "hp_pct": 12,
+   "atk_pct": 12,
+   "def_pct": 12,
+   "spd_pct": 6,
+   "crit": 6
+  },
+  "epic": {
+   "hp_pct": 16,
+   "atk_pct": 16,
+   "def_pct": 16,
+   "spd_pct": 8,
+   "crit": 8
+  },
+  "legendary": {
+   "hp_pct": 20,
+   "atk_pct": 20,
+   "def_pct": 20,
+   "spd_pct": 10,
+   "crit": 10
+  }
+ },
+ "enhance": {
+  "max": 10,
+  "per_level_of_base": 0.1,
+  "ore": [
+   10,
+   15,
+   20,
+   30,
+   40,
+   55,
+   70,
+   90,
+   110,
+   140
+  ],
+  "ore_rarity_mult": {
+   "common": 1,
+   "rare": 1.5,
+   "epic": 2.5,
+   "legendary": 4
+  },
+  "gold_per_ore": 200,
+  "sigils_from": 6,
+  "sigils": [
+   2,
+   3,
+   4,
+   6,
+   8
+  ]
+ },
+ "ascension": {
+  "max": 5,
+  "main_mult": {
+   "0": 1.0,
+   "1": 1.06,
+   "2": 1.12,
+   "3": 1.18,
+   "4": 1.26,
+   "5": 1.35
+  },
+  "extra_substat_at": 3,
+  "set_bonus_per_5star_piece": 0.1,
+  "ore_refund": 0.5,
+  "copy_rule": "same_set_slot_rarity"
+ },
+ "substat_count": {
+  "common": 1,
+  "rare": 2,
+  "epic": 3,
+  "legendary": 3
+ },
+ "substat_max": 4,
+ "substats": {
+  "hp_pct": {
+   "common": [
+    2,
+    3
+   ],
+   "rare": [
+    3,
+    4
+   ],
+   "epic": [
+    4,
+    5
+   ],
+   "legendary": [
+    5,
+    6
+   ]
+  },
+  "atk_pct": {
+   "common": [
+    2,
+    3
+   ],
+   "rare": [
+    3,
+    4
+   ],
+   "epic": [
+    4,
+    5
+   ],
+   "legendary": [
+    5,
+    6
+   ]
+  },
+  "def_pct": {
+   "common": [
+    2,
+    3
+   ],
+   "rare": [
+    3,
+    4
+   ],
+   "epic": [
+    4,
+    5
+   ],
+   "legendary": [
+    5,
+    6
+   ]
+  },
+  "spd_pct": {
+   "common": [
+    1,
+    2
+   ],
+   "rare": [
+    2,
+    3
+   ],
+   "epic": [
+    3,
+    3
+   ],
+   "legendary": [
+    3,
+    4
+   ]
+  },
+  "crit": {
+   "common": [
+    1,
+    2
+   ],
+   "rare": [
+    2,
+    3
+   ],
+   "epic": [
+    3,
+    3
+   ],
+   "legendary": [
+    3,
+    4
+   ]
+  },
+  "crit_dmg": {
+   "common": [
+    3,
+    4
+   ],
+   "rare": [
+    4,
+    6
+   ],
+   "epic": [
+    6,
+    7
+   ],
+   "legendary": [
+    7,
+    8
+   ]
+  },
+  "energy_gain": {
+   "common": [
+    2,
+    3
+   ],
+   "rare": [
+    3,
+    4
+   ],
+   "epic": [
+    4,
+    5
+   ],
+   "legendary": [
+    5,
+    6
+   ]
+  }
+ },
+ "reforge": {
+  "ore": 40,
+  "lock_extra": 1.0
+ },
+ "salvage_ore": {
+  "common": 10,
+  "rare": 25,
+  "epic": 60,
+  "legendary": 150,
+  "enhance_refund": 0.5
+ },
+ "inventory_slots": 200,
+ "legendary_skill_chance": 0.25,
+ "legendary_skills": {
+  "head": [
+   {
+    "id": "dawn_helm",
+    "effects": [
+     {
+      "type": "energy_start",
+      "target": "self",
+      "n": 30
+     }
+    ]
+   }
+  ],
+  "body": [
+   {
+    "id": "stone_heart",
+    "effects": [
+     {
+      "type": "shield",
+      "target": "self",
+      "pct": 15,
+      "source": "self.max_hp",
+      "trigger": "wave_start"
+     }
+    ]
+   }
+  ],
+  "arm": [
+   {
+    "id": "keen_edge",
+    "effects": [
+     {
+      "type": "passive_stat",
+      "target": "self",
+      "stat": "crit_dmg",
+      "pct": 15
+     }
+    ]
+   },
+   {
+    "id": "swift_hand",
+    "effects": [
+     {
+      "type": "passive_stat",
+      "target": "self",
+      "stat": "energy_gain",
+      "pct": 10
+     }
+    ]
+   }
+  ]
+ },
+ "sets": {
+  "titanbane": {
+   "raid": "raid_1",
+   "myth": "greek",
+   "two_piece": [
+    {
+     "type": "passive_stat",
+     "target": "self",
+     "stat": "atk",
+     "pct": 12
+    }
+   ],
+   "three_piece": [
+    {
+     "type": "passive_stat",
+     "target": "self",
+     "stat": "ult_damage_vs_boss",
+     "pct": 25
+    }
+   ],
+   "piece_names": "gear.piece.{slot}"
+  },
+  "lion_gate": {
+   "raid": "raid_2",
+   "myth": "mesopotamian",
+   "two_piece": [
+    {
+     "type": "passive_stat",
+     "target": "self",
+     "stat": "hp",
+     "pct": 8
+    },
+    {
+     "type": "passive_stat",
+     "target": "self",
+     "stat": "atk",
+     "pct": 8
+    },
+    {
+     "type": "passive_stat",
+     "target": "self",
+     "stat": "def",
+     "pct": 8
+    }
+   ],
+   "three_piece": [
+    {
+     "type": "energy",
+     "target": "self",
+     "n": 20,
+     "chance": 15,
+     "trigger": "basic_hit"
+    }
+   ],
+   "piece_names": "gear.piece.{slot}"
+  }
+ },
+ "parked_sets": [
+  "jotun_hide",
+  "sun_barque"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "loop",
+ "source": "art/wip/audio/ginnungagap_battle_loop_take1.mp3",
+ "bpm": 120.0,
+ "bars": 36,
+ "loop_start": 1765376,
+ "loop_end": 4940288,
+ "loop_start_s": 40.031,
+ "note": "play from 0; at loop_end jump to loop_start (sample frames)",
+ "seam_spectral_distance": 0.244,
+ "typical_distance_one_bar_apart": 0.335,
+ "seam_waveform_correlation": 0.395,
+ "lufs_in": -16.1,
+ "lufs": -18.0,
+ "true_peak_db": -3.11,
+ "file": "assets/audio/music/ginnungagap_battle_loop.ogg",
+ "sample_rate": 44100,
+ "seconds": 112.025,
+ "kb": 1469
+}

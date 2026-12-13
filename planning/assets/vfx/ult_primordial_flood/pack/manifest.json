@@ -1,0 +1,197 @@
+{
+ "app": "PixelLab VFX Creator",
+ "name": "PL Ult Primordial Flood",
+ "fps": 15,
+ "frame_ms": 67,
+ "frames": 27,
+ "loop": false,
+ "canvas": {
+  "w": 667,
+  "h": 141
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 351,
+  "y": 123
+ },
+ "clips": [
+  {
+   "name": "whole",
+   "title": "the whole effect, no sprite",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 26,
+   "frame": {
+    "w": 661,
+    "h": 135
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 26,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -348,
+    "y": -120
+   }
+  },
+  {
+   "name": "whole-with-sprite",
+   "title": "the whole effect with the sprite in it",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 27,
+   "frame": {
+    "w": 661,
+    "h": 135
+   },
+   "sheets": [
+    {
+     "file": "whole-with-sprite.png",
+     "first_frame": 0,
+     "frames": 27,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -348,
+    "y": -120
+   }
+  },
+  {
+   "name": "behind",
+   "title": "everything behind the sprite",
+   "depth": "behind",
+   "loop": false,
+   "start_frame": 12,
+   "frames": 15,
+   "frame": {
+    "w": 75,
+    "h": 30
+   },
+   "sheets": [
+    {
+     "file": "behind.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -37,
+    "y": -15
+   }
+  },
+  {
+   "name": "front",
+   "title": "everything in front of the sprite",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 26,
+   "frame": {
+    "w": 661,
+    "h": 132
+   },
+   "sheets": [
+    {
+     "file": "front.png",
+     "first_frame": 0,
+     "frames": 26,
+     "columns": 6,
+     "rows": 5
+    }
+   ],
+   "offset": {
+    "x": -348,
+    "y": -120
+   }
+  },
+  {
+   "name": "part-rest",
+   "title": "the layers in no part",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 1,
+   "frames": 18,
+   "frame": {
+    "w": 661,
+    "h": 119
+   },
+   "sheets": [
+    {
+     "file": "part-rest.png",
+     "first_frame": 0,
+     "frames": 18,
+     "columns": 5,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -348,
+    "y": -120
+   }
+  },
+  {
+   "name": "part-blood_splat",
+   "title": "the blood splat part",
+   "role": "impact",
+   "part": "blood_splat",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 12,
+   "frames": 14,
+   "frame": {
+    "w": 84,
+    "h": 107
+   },
+   "sheets": [
+    {
+     "file": "part-blood_splat.png",
+     "first_frame": 0,
+     "frames": 14,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -16,
+    "y": -95
+   }
+  },
+  {
+   "name": "part-water_ripple",
+   "title": "the water ripple part",
+   "part": "water_ripple",
+   "depth": "both",
+   "loop": false,
+   "start_frame": 12,
+   "frames": 15,
+   "frame": {
+    "w": 75,
+    "h": 30
+   },
+   "sheets": [
+    {
+     "file": "part-water_ripple.png",
+     "first_frame": 0,
+     "frames": 15,
+     "columns": 4,
+     "rows": 4
+    }
+   ],
+   "offset": {
+    "x": -37,
+    "y": -15
+   }
+  }
+ ]
+}
