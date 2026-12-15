@@ -1,147 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Melee Shield-Jarl wolf cross",
- "fps": 16,
- "frame_ms": 63,
- "frames": 14,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "evo_shield_jarl",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 112,
-  "h": 124
+  "w": 171,
+  "h": 167
  },
  "anchor": {
   "kind": "feet",
-  "x": 57,
-  "y": 121
+  "x": 86,
+  "y": 144
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 14,
+   "frames": 6,
    "frame": {
-    "w": 84,
-    "h": 98
+    "w": 171,
+    "h": 167
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -54,
-    "y": -102
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 14,
-   "frame": {
-    "w": 106,
-    "h": 118
+    "x": -86,
+    "y": -144
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -118
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 14,
-   "frame": {
-    "w": 84,
-    "h": 98
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -102
-   }
-  },
-  {
-   "name": "part-cross_slash",
-   "title": "the cross slash part",
-   "role": "impact",
-   "part": "cross_slash",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 14,
-   "frame": {
-    "w": 84,
-    "h": 98
-   },
-   "sheets": [
-    {
-     "file": "part-cross_slash.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -102
-   }
-  },
-  {
-   "name": "part-bite",
-   "title": "the bite part",
-   "part": "bite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 4,
-   "frames": 9,
-   "frame": {
-    "w": 38,
-    "h": 54
-   },
-   "sheets": [
-    {
-     "file": "part-bite.png",
-     "first_frame": 0,
-     "frames": 9,
-     "columns": 3,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -31,
-    "y": -85
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

@@ -1,231 +1,72 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Projectile Setne glyph page",
- "fps": 12,
- "frame_ms": 83,
- "frames": 12,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "proj_setne_page",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 315,
-  "h": 151
+  "w": 177,
+  "h": 160
  },
  "anchor": {
-  "kind": "origin",
-  "x": 143,
-  "y": 143
+  "kind": "feet",
+  "x": 88,
+  "y": 140
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 10,
+   "frames": 6,
    "frame": {
-    "w": 309,
-    "h": 145
+    "w": 177,
+    "h": 160
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -140,
+    "x": -88,
     "y": -140
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 172,
-    "h": 8
    },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -132,
-    "y": -132
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 309,
-    "h": 145
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -140,
-    "y": -140
-   }
+   "title": "the whole effect, no sprite"
   },
   {
    "name": "part-projectile",
-   "title": "the projectile part, in place",
-   "role": "projectile",
    "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 10,
+   "frames": 2,
    "frame": {
-    "w": 24,
-    "h": 24
+    "w": 50,
+    "h": 34
    },
    "sheets": [
     {
      "file": "part-projectile.png",
      "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
+     "frames": 2,
+     "columns": 2,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -140,
-    "y": -140
+    "x": -25,
+    "y": -17
    },
-   "moves": [
-    {
-     "x": 0,
-     "y": 0
-    },
-    {
-     "x": 18.18,
-     "y": 0
-    },
-    {
-     "x": 36.36,
-     "y": 0
-    },
-    {
-     "x": 54.55,
-     "y": 0
-    },
-    {
-     "x": 72.73,
-     "y": 0
-    },
-    {
-     "x": 90.91,
-     "y": 0
-    },
-    {
-     "x": 109.09,
-     "y": 0
-    },
-    {
-     "x": 127.27,
-     "y": 0
-    },
-    {
-     "x": 145.45,
-     "y": 0
-    },
-    {
-     "x": 163.64,
-     "y": 0
-    }
-   ]
-  },
-  {
-   "name": "part-comet_trail",
-   "title": "the comet trail part, in place",
    "role": "projectile",
-   "part": "comet_trail",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 137,
-    "h": 137
-   },
-   "sheets": [
-    {
-     "file": "part-comet_trail.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -132,
-    "y": -132
-   },
-   "moves": [
-    {
-     "x": 0,
-     "y": 0
-    },
-    {
-     "x": 18.18,
-     "y": 0
-    },
-    {
-     "x": 36.36,
-     "y": 0
-    },
-    {
-     "x": 54.55,
-     "y": 0
-    },
-    {
-     "x": 72.73,
-     "y": 0
-    },
-    {
-     "x": 90.91,
-     "y": 0
-    },
-    {
-     "x": 109.09,
-     "y": 0
-    },
-    {
-     "x": 127.27,
-     "y": 0
-    },
-    {
-     "x": 145.45,
-     "y": 0
-    },
-    {
-     "x": 163.64,
-     "y": 0
-    }
-   ]
+   "title": "the flying object, drawn rotated toward the target"
   }
  ]
 }

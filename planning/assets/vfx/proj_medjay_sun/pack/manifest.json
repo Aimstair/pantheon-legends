@@ -1,231 +1,72 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Projectile Sun-Blessed sun arrow",
- "fps": 12,
- "frame_ms": 83,
- "frames": 12,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "proj_medjay_sun",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 5,
  "loop": false,
  "canvas": {
-  "w": 330,
-  "h": 162
+  "w": 181,
+  "h": 196
  },
  "anchor": {
-  "kind": "origin",
-  "x": 158,
-  "y": 154
+  "kind": "feet",
+  "x": 90,
+  "y": 158
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 10,
+   "frames": 5,
    "frame": {
-    "w": 324,
-    "h": 156
+    "w": 181,
+    "h": 196
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
+     "frames": 5,
+     "columns": 5,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -155,
-    "y": -151
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 172,
-    "h": 24
+    "x": -90,
+    "y": -158
    },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -132,
-    "y": -148
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 324,
-    "h": 156
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -155,
-    "y": -151
-   }
+   "title": "the whole effect, no sprite"
   },
   {
    "name": "part-projectile",
-   "title": "the projectile part, in place",
-   "role": "projectile",
    "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 10,
+   "frames": 2,
    "frame": {
-    "w": 52,
-    "h": 14
+    "w": 60,
+    "h": 47
    },
    "sheets": [
     {
      "file": "part-projectile.png",
      "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
+     "frames": 2,
+     "columns": 2,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -155,
-    "y": -135
+    "x": -30,
+    "y": -23
    },
-   "moves": [
-    {
-     "x": 0,
-     "y": 0
-    },
-    {
-     "x": 18.18,
-     "y": -5.99
-    },
-    {
-     "x": 36.36,
-     "y": -10.56
-    },
-    {
-     "x": 54.55,
-     "y": -13.7
-    },
-    {
-     "x": 72.73,
-     "y": -15.42
-    },
-    {
-     "x": 90.91,
-     "y": -15.72
-    },
-    {
-     "x": 109.09,
-     "y": -14.6
-    },
-    {
-     "x": 127.27,
-     "y": -12.03
-    },
-    {
-     "x": 145.45,
-     "y": -7.78
-    },
-    {
-     "x": 163.64,
-     "y": -2.1
-    }
-   ]
-  },
-  {
-   "name": "part-comet_trail",
-   "title": "the comet trail part, in place",
    "role": "projectile",
-   "part": "comet_trail",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 137,
-    "h": 137
-   },
-   "sheets": [
-    {
-     "file": "part-comet_trail.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -132,
-    "y": -132
-   },
-   "moves": [
-    {
-     "x": 0,
-     "y": 0
-    },
-    {
-     "x": 18.18,
-     "y": -5.99
-    },
-    {
-     "x": 36.36,
-     "y": -10.56
-    },
-    {
-     "x": 54.55,
-     "y": -13.7
-    },
-    {
-     "x": 72.73,
-     "y": -15.42
-    },
-    {
-     "x": 90.91,
-     "y": -15.72
-    },
-    {
-     "x": 109.09,
-     "y": -14.6
-    },
-    {
-     "x": 127.27,
-     "y": -12.03
-    },
-    {
-     "x": 145.45,
-     "y": -7.78
-    },
-    {
-     "x": 163.64,
-     "y": -2.1
-    }
-   ]
+   "title": "the flying object, drawn rotated toward the target"
   }
  ]
 }

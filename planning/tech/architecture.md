@@ -199,7 +199,7 @@ If Isar isn't maintained when the project starts, use `drift` (SQLite) with the 
 ## 9. Assets pipeline
 
 - `tools/sync_assets.dart` copies `assets/` and `data/` from the planning package into `app/assets/`, renames to the Flutter layout and writes `assets_manifest.g.dart` with typed paths.
-- **Sprites** stay single PNGs (pixel art is small; no atlasing needed at launch). **VFX** use their pack sheets and `manifest.json` (frames, anchors, fps).
+- **Sprites** stay single PNGs (pixel art is small; no atlasing needed at launch). **VFX** use their pack sheets and `manifest.json` (frames, anchors, fps). Unit basics and area ultimates are the pro set: placement and the per-enemy `ult_<id>_hit` packs are in `art/vfx-pro.md` §2–§3.
 - **UI kit:** `sync_assets` also copies `screens/src/img/ui/` to `app/assets/ui/built/`: the PixelLab kit 9-sliced into every size the mockups use (style guide §9). Widgets draw these PNGs at whole-number scale; no runtime 9-slice stretching. A missing size is added to `screens/src/apply_kit.py` and rebuilt.
 - **Fonts:** Silkscreen (titles), Pixelify Sans (UI), the damage-number bitmap font when made.
 - **Strings:** `planning/tech/tools/build_strings.py` turns `design/strings.md` tables into `data/strings.json` (key → English; mapping rules in its header) and fails on any key the data uses but strings.md lacks. `tools/strings_to_arb.dart` converts that file to `app_en.arb` (keys with dots become camelCase ARB ids, `{name}` placeholders become ARB placeholders). Skill descriptions are assembled at runtime from the `fx.*`, `tgt.*`, `cond.*`, `trig.*` and `stat.*` phrases (strings.md §6.7). CI fails on a key used in code but missing from the ARB.

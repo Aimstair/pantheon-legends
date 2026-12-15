@@ -1,197 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ult Walls of Uruk",
- "fps": 12,
- "frame_ms": 83,
- "frames": 19,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_walls_uruk",
+ "kind": "line",
+ "note": "area effect: play once on the enemy line (centre x, lowest feet y)",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 311,
-  "h": 183
+  "w": 393,
+  "h": 268
  },
  "anchor": {
-  "kind": "feet",
-  "x": 155,
-  "y": 121
+  "kind": "enemy_line_feet",
+  "x": 196,
+  "y": 260
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
-   "start_frame": 2,
-   "frames": 16,
+   "start_frame": 0,
+   "frames": 6,
    "frame": {
-    "w": 305,
-    "h": 176
+    "w": 393,
+    "h": 268
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 16,
-     "columns": 4,
-     "rows": 4
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -152,
-    "y": -117
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 19,
-   "frame": {
-    "w": 305,
-    "h": 177
+    "x": -196,
+    "y": -260
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 19,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -152,
-    "y": -118
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 16,
-   "frame": {
-    "w": 305,
-    "h": 176
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 16,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -152,
-    "y": -117
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 15,
-   "frame": {
-    "w": 237,
-    "h": 76
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 15,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -113,
-    "y": -39
-   }
-  },
-  {
-   "name": "part-slam_dust",
-   "title": "the slam dust part",
-   "role": "cast",
-   "part": "slam_dust",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 16,
-   "frame": {
-    "w": 131,
-    "h": 91
-   },
-   "sheets": [
-    {
-     "file": "part-slam_dust.png",
-     "first_frame": 0,
-     "frames": 16,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -68,
-    "y": -58
-   }
-  },
-  {
-   "name": "part-rest",
-   "title": "the layers in no part",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 3,
-   "frames": 14,
-   "frame": {
-    "w": 118,
-    "h": 113
-   },
-   "sheets": [
-    {
-     "file": "part-rest.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -28,
-    "y": -117
-   }
-  },
-  {
-   "name": "part-shockwave_ring",
-   "title": "the shockwave ring part",
-   "part": "shockwave_ring",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 8,
-   "frames": 10,
-   "frame": {
-    "w": 305,
-    "h": 118
-   },
-   "sheets": [
-    {
-     "file": "part-shockwave_ring.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -152,
-    "y": -59
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

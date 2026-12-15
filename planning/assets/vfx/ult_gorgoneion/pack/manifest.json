@@ -1,223 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ult Gorgoneion",
- "fps": 16,
- "frame_ms": 63,
- "frames": 24,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_gorgoneion",
+ "kind": "line",
+ "note": "area effect: play once on the enemy line (centre x, lowest feet y)",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 310,
-  "h": 186
+  "w": 383,
+  "h": 336
  },
  "anchor": {
-  "kind": "feet",
-  "x": 155,
-  "y": 124
+  "kind": "enemy_line_feet",
+  "x": 192,
+  "y": 330
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
-   "start_frame": 4,
-   "frames": 19,
+   "start_frame": 0,
+   "frames": 6,
    "frame": {
-    "w": 304,
-    "h": 149
+    "w": 383,
+    "h": 336
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 19,
-     "columns": 5,
-     "rows": 4
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -152,
-    "y": -90
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 24,
-   "frame": {
-    "w": 304,
-    "h": 180
+    "x": -192,
+    "y": -330
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 24,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -152,
-    "y": -121
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 10,
-   "frames": 13,
-   "frame": {
-    "w": 304,
-    "h": 118
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 13,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -152,
-    "y": -59
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 4,
-   "frames": 19,
-   "frame": {
-    "w": 240,
-    "h": 128
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 19,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -117,
-    "y": -90
-   }
-  },
-  {
-   "name": "part-rest",
-   "title": "the layers in no part",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 4,
-   "frames": 18,
-   "frame": {
-    "w": 64,
-    "h": 64
-   },
-   "sheets": [
-    {
-     "file": "part-rest.png",
-     "first_frame": 0,
-     "frames": 18,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -2,
-    "y": -90
-   }
-  },
-  {
-   "name": "part-flash_burst",
-   "title": "the flash burst part",
-   "role": "impact",
-   "part": "flash_burst",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 6,
-   "frames": 15,
-   "frame": {
-    "w": 64,
-    "h": 63
-   },
-   "sheets": [
-    {
-     "file": "part-flash_burst.png",
-     "first_frame": 0,
-     "frames": 15,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -6,
-    "y": -90
-   }
-  },
-  {
-   "name": "part-crit_hit",
-   "title": "the crit hit part",
-   "part": "crit_hit",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 7,
-   "frames": 16,
-   "frame": {
-    "w": 73,
-    "h": 76
-   },
-   "sheets": [
-    {
-     "file": "part-crit_hit.png",
-     "first_frame": 0,
-     "frames": 16,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -12,
-    "y": -90
-   }
-  },
-  {
-   "name": "part-shockwave_ring",
-   "title": "the shockwave ring part",
-   "part": "shockwave_ring",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 10,
-   "frames": 13,
-   "frame": {
-    "w": 304,
-    "h": 118
-   },
-   "sheets": [
-    {
-     "file": "part-shockwave_ring.png",
-     "first_frame": 0,
-     "frames": 13,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -152,
-    "y": -59
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

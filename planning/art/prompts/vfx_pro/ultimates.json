@@ -1,0 +1,173 @@
+{
+ "_about": "PixelLab pro prompts for area ultimates (owner 2026-12-15: they must clearly hit every enemy). Each ultimate = a field effect across the whole enemy side (6 frames, two 3-frame halves on 792x336, half B made with half A as reference) + a per-target impact (4 frames on 528x224) played on every enemy hit. Generated frames only, scatter included in the frames.",
+ "style": "Bold readable chunky shapes, organic hand-drawn pixel art with inner highlights, very high detail, epic and exaggerated, no characters, no text, no letters, no numerals, no symbols",
+ "field_layout": "pixel art VFX sprite sheet, exactly 3 animation frames in one row left to right, each frame in its own equal cell with clear empty transparent margins on all sides, nothing touching or crossing the cell edges, never cut off. Each frame is a huge area effect that spreads across the whole cell width like a hit on an entire army, filling about 85 percent of the cell.",
+ "impact_layout": "pixel art VFX sprite sheet, exactly 4 animation frames in one row left to right, each frame centred in its own equal cell with wide empty transparent margins on all sides, nothing touching or crossing the cell edges, never cut off. The effect is large and fills about 80 percent of each cell's height. Effect only: no character, no enemy, no creature, no person, no armour, no body in any frame.",
+ "ults": {
+  "ult_solar_flare": {
+   "unit": "ra",
+   "targets": "all",
+   "colours": "white-hot core, pale yellow, bright gold, orange, crimson edges, deep red shadows",
+   "field_a": "A sun god's solar flare scorching a whole enemy army. Frame 1: a blazing sun disc high in the top of the cell flares white with long rays, Frame 2: thick slanted beams of sunlight lance down from the sun to the ground across the whole width, Frame 3: a giant wave of golden sunfire sweeps in from the left and rolls across the whole area",
+   "field_b": "Frame 4: the whole lower area is engulfed in a sea of swirling golden sunfire under the blazing sun, Frame 5: the sunfire breaks apart into big curling flame tongues and rays flying outward and upward, Frame 6: scattered embers and thin wisps of smoke drifting up and fading",
+   "impact": "A single enemy is set ablaze by sunfire. Frame 1: a white-hot flash with a burst of sun rays, Frame 2: a tall pillar of golden flame erupts upward, Frame 3: swirling sunfire flames wrap around in a blazing ring, Frame 4: chunky flame tongues and embers breaking apart and rising",
+   "fields2": [
+    "Frame 1: a blazing round sun orb with long sharp rays floats in the upper middle of its half, the whole sun and its rays well inside the half, Frame 2: the floating sun shoots four slanted beams of sunlight downward, each beam ending in a round fiery splash, everything well inside the half",
+    "Frame 3: a long low dome-shaped wave of golden sunfire with curling rounded flame edges rolls across the lower part of the half, Frame 4: a wide oval pool of swirling golden sunfire with tall flame tongues rising from it, rounded edges all around",
+    "Frame 5: the sunfire pool breaks apart into big curling flame tongues and rays flying outward and upward, Frame 6: scattered embers and thin wisps of smoke drifting up and fading"
+   ]
+  },
+  "ult_star_rain": {
+   "unit": "ishtar",
+   "targets": "all",
+   "colours": "white core, bright gold, rose pink, coral, lavender accents, deep violet shadows",
+   "field_a": "A star goddess's rain of star-arrows falling on a whole enemy army. Frame 1: a ring-shaped portal of swirling gold and rose starlight opens across the top of the cell, Frame 2: dozens of golden arrows tipped with eight-pointed stars streak down diagonally from the portal across the whole width, Frame 3: a dense rain of star-arrows hits the ground all across the area with small star flashes",
+   "field_b": "Frame 4: the last star-arrows land and big eight-pointed star blooms flare all across the area, Frame 5: the star blooms burst into rose-gold light petals and sparkles flying outward, Frame 6: a few drifting petals and twinkling sparkles fading",
+   "impact": "A single enemy is pierced by a star-arrow. Frame 1: a golden star-tipped arrow stabs down diagonally with a white flash, Frame 2: a large eight-pointed golden star bursts open on impact, Frame 3: the star blooms into rose-gold light petals with tiny twinkling stars around it, Frame 4: chunky rose-gold petals and sparkles breaking apart and drifting outward"
+  },
+  "ult_scythe_ages": {
+   "unit": "kronos",
+   "targets": "all",
+   "colours": "pale gold and sand, bone white, ghostly teal glow, deep purple and black shadows",
+   "fields2": [
+    "Frame 1: a colossal ghostly scythe blade of swirling sand and teal light rises high on the left, trailing hourglass sand, Frame 2: the giant scythe sweeps horizontally across the whole width in a huge glowing crescent arc trailing sand",
+    "Frame 3: a wide crescent shockwave of golden sand and teal light rolls along the ground across the whole width, Frame 4: the sand wave swirls into a wide ring of spinning sand streams and drifting hourglass grains",
+    "Frame 5: the sand streams break apart into big curls and glowing grains flying outward, Frame 6: a few drifting sand wisps and teal sparkles fading"
+   ],
+   "impact": "A single enemy is struck by time magic. Frame 1: a ghostly teal crescent slash with sand, Frame 2: a round ghostly clock face with only tick marks and two hands, no numbers, glows bright, Frame 3: the clock hands spin backwards with swirling sand around the clock, Frame 4: the clock cracks apart into chunky sand grains and teal shards drifting away"
+  },
+  "ult_rime_wrath": {
+   "unit": "ymir",
+   "targets": "all",
+   "colours": "white, pale ice blue, cyan, deep blue, navy shadows",
+   "fields2": [
+    "Frame 1: a wide burst of freezing frost mist rolls low across the ground with snowflakes, Frame 2: jagged ice spikes start to erupt from the ground in several places across the width",
+    "Frame 3: a forest of huge jagged ice spikes erupts from the ground across the whole width, Frame 4: the spikes merge into a wide frozen glacier wall with frost mist swirling around",
+    "Frame 5: the glacier shatters into big chunky ice shards flying outward, Frame 6: small ice crystals and snow mist drifting and fading"
+   ],
+   "impact": "A single enemy is frozen solid. Frame 1: a sharp burst of ice spikes stabbing up from below, Frame 2: a thick block of clear ice forms in a tall crystal shape, Frame 3: the ice block glows with frost and cracks spread across it, Frame 4: the ice block bursts into chunky shards and snow"
+  },
+  "ult_primordial_flood": {
+   "unit": "tiamat",
+   "targets": "all",
+   "colours": "white foam, aqua, teal, deep sea blue, dark navy, touches of gold",
+   "fields2": [
+    "Frame 1: a tall curling tidal wave with a white foam crest rises on the right of its half, a sea-dragon head shape in the water, rounded foam all around its base, The water floats as a free shape with rounded foam edges all around: it does not fill the bottom or sides of its half, no flat water surface, no solid block of sea. Frame 2: the giant wave curls over and crashes forward to the left with a burst of white spray, The water floats as a free shape with rounded foam edges all around: it does not fill the bottom or sides of its half, no flat water surface, no solid block of sea.",
+    "Frame 3: a long rolling wave of churning water and foam surges across the lower part of its half, sea-dragon heads in the spray, rounded foam edges, The water floats as a free shape with rounded foam edges all around: it does not fill the bottom or sides of its half, no flat water surface, no solid block of sea. Frame 4: a wide swirling whirlpool of water and foam spinning low across its half, tall splashes rising from it, The water floats as a free shape with rounded foam edges all around: it does not fill the bottom or sides of its half, no flat water surface, no solid block of sea.",
+    "Frame 5: the water breaks into big chunky splashes and droplets flying outward, Frame 6: scattered droplets and thin foam wisps fading"
+   ],
+   "impact": "A single enemy is hit by a crashing wave. Frame 1: a curling wave slams down with a white foam burst, Frame 2: a tall water column explodes upward with spray, Frame 3: a swirling ring of water spins around with droplets, Frame 4: chunky droplets and foam breaking apart and falling"
+  },
+  "ult_gorgoneion": {
+   "unit": "athena",
+   "targets": "front_row",
+   "colours": "bright gold, white, bronze, olive green, grey stone tones",
+   "fields2": [
+    "Frame 1: a round bronze shield glowing with golden light, a snake-haired stone face shape embossed at its centre, rays bursting from it, Frame 2: a blinding golden flash bursts from the shield as a wide fan of light",
+    "Frame 3: a wide wave of golden light and grey stone dust sweeps across the lower area, Frame 4: a wide band of swirling golden light and crackling grey stone fragments along the ground",
+    "Frame 5: the golden light breaks into big shards and stone chips flying outward, Frame 6: small golden sparks and stone dust fading"
+   ],
+   "impact": "A single enemy is stunned by a gorgon's gaze. Frame 1: a golden flash with snake-like light ribbons, Frame 2: grey stone crust spreads in a tall jagged shape with golden cracks, Frame 3: a ring of three spinning gold stars above a stone burst, Frame 4: chunky stone fragments and gold sparks breaking apart"
+  },
+  "ult_medusa_gaze": {
+   "unit": "perseus_slayer",
+   "targets": "all",
+   "colours": "emerald green, poison lime, white core, grey stone, gold accents, dark green shadows",
+   "fields2": [
+    "Frame 1: a pair of glowing serpent eyes of green light opens in the air with snake-shaped light coils, Frame 2: a wide sweeping beam of emerald light fires from the eyes across the whole width",
+    "Frame 3: the green gaze beam sweeps along the ground leaving a trail of grey stone crust and green sparks, Frame 4: a wide field of jagged grey stone formations glowing with green cracks",
+    "Frame 5: the stone formations crack apart into big chunky stone pieces and green sparks flying outward, Frame 6: stone dust and a few green sparkles fading"
+   ],
+   "impact": "A single enemy turns to stone. Frame 1: an emerald beam strikes with a green flash, Frame 2: grey stone crust spreads in a tall jagged shape with glowing green cracks, Frame 3: the stone shell glows green and cracks spread, Frame 4: chunky stone chips and green sparks breaking apart"
+  },
+  "ult_loki_mischief": {
+   "unit": "loki",
+   "targets": "all",
+   "colours": "bright green fire, lime, white core, dark emerald, purple shadows",
+   "fields2": [
+    "Frame 1: a burst of green trickster flames with swirling smoke spreads wide, Frame 2: several tall green-flame ghost silhouettes of a horned trickster rise across the width, made only of fire and smoke",
+    "Frame 3: the green flame ghosts explode in big green fireballs all across the width, Frame 4: a wide sea of swirling green fire and smoke rings across the ground",
+    "Frame 5: the green fire breaks into big curling flame tongues and smoke puffs flying outward, Frame 6: green embers and thin smoke wisps fading"
+   ],
+   "impact": "A single enemy is blasted by trickster fire. Frame 1: a small grinning green-flame wisp shape appears with sparks, Frame 2: it explodes into a big green fireball, Frame 3: swirling green flames and smoke spiral around, Frame 4: chunky green flame tongues and smoke breaking apart"
+  },
+  "ult_thunderstrike": {
+   "unit": "thor",
+   "targets": "all",
+   "colours": "white core, electric cyan, bright blue, violet, deep navy shadows",
+   "fields2": [
+    "Frame 1: a massive bolt of lightning crashes down from above into the ground on the left with a blinding flash, Frame 2: a huge pillar of lightning stands on that spot with forked branches",
+    "Frame 3: crackling chains of lightning race along the ground from the pillar across the whole width, Frame 4: a wide storm of forked lightning bolts and blue sparks across the area",
+    "Frame 5: the lightning breaks into big jagged electric fragments flying outward, Frame 6: small blue sparks and thin smoke wisps fading"
+   ],
+   "impact": "A single enemy is struck by lightning. Frame 1: a forked lightning bolt strikes down with a white flash, Frame 2: a crackling ball of blue electricity bursts, Frame 3: lightning arcs spiral around with sparks, Frame 4: chunky electric shards and sparks breaking apart"
+  },
+  "ult_ride_valkyries_queen": {
+   "unit": "valkyrie_queen",
+   "targets": "random3",
+   "colours": "radiant gold, white, pale yellow, warm amber, soft cream shadows",
+   "fields2": [
+    "Frame 1: three radiant golden winged spirit riders made of light swoop down from the upper left with long feather trails, Frame 2: the three golden riders streak diagonally across the width in a V shape with glowing wing trails",
+    "Frame 3: three golden lances of light strike down at three spots with feather bursts, Frame 4: three tall golden pillars of light with swirling feathers",
+    "Frame 5: the golden light breaks into big glowing feathers drifting outward, Frame 6: a few golden feathers and sparkles fading"
+   ],
+   "impact": "A single enemy is struck by a golden spirit lance. Frame 1: a golden spear of light stabs down diagonally with a flash, Frame 2: a burst of radiant gold light with spread wings shape, Frame 3: swirling golden feathers spin around, Frame 4: chunky golden feathers and sparks drifting apart"
+  },
+  "ult_walls_uruk": {
+   "unit": "gilgamesh_king",
+   "targets": "all",
+   "colours": "bright gold, lapis blue, sandstone tan, white core, deep brown shadows",
+   "fields2": [
+    "Frame 1: a giant golden war hammer of light rises high with a glowing lapis rim, Frame 2: the hammer slams down on the left and a towering wall of golden sandstone blocks bursts up from the ground",
+    "Frame 3: a wide wave of rising golden sandstone blocks and dust rolls across the whole width, Frame 4: a long wall of golden sandstone blocks with lapis trim stands across the ground, glowing",
+    "Frame 5: the wall crumbles into big chunky sandstone blocks and gold sparks flying outward, Frame 6: settling dust and a few gold sparks fading"
+   ],
+   "impact": "A single enemy is crushed by stone. Frame 1: a heavy golden block slams down with a flash, Frame 2: a burst of sandstone rubble and lapis light, Frame 3: a ring of dust and gold sparks swirls, Frame 4: chunky stone pieces and dust breaking apart"
+  },
+  "ult_four_winds": {
+   "unit": "marduk",
+   "targets": "all",
+   "colours": "white, pale sky blue, lapis blue, teal, deep indigo shadows",
+   "fields2": [
+    "Frame 1: four swirling wind spirits of lapis air rush in from the four corners with streaming trails, Frame 2: the four wind streams spiral together toward the centre in a huge curling vortex",
+    "Frame 3: a giant tornado of lapis wind spins in the middle with debris, wide across the area, Frame 4: the whirlwind spreads into a wide spinning ring of gusts across the ground",
+    "Frame 5: the wind breaks apart into big curling gust ribbons flying outward, Frame 6: thin wind wisps and a few leaves fading"
+   ],
+   "impact": "A single enemy is caught in a whirlwind. Frame 1: a curved wind slash with a flash, Frame 2: a small tall tornado of lapis wind spins, Frame 3: swirling gust rings with three spinning stars above, Frame 4: wind ribbons breaking apart and drifting"
+  },
+  "ult_einherjar_charge": {
+   "unit": "shieldmaiden_warlord",
+   "targets": "front_row",
+   "colours": "pale ice blue, ghostly cyan, white, steel grey, deep navy shadows",
+   "fields2": [
+    "Frame 1: a row of ghostly translucent warrior silhouettes with round shields made of icy spirit light appear, Frame 2: the ghostly shield warriors charge forward to the right in a tight line with icy trails",
+    "Frame 3: the ghost line slams into an impact with a wide icy shockwave and shield-shaped flashes, Frame 4: a wide wall of icy spirit light and frost mist along the ground",
+    "Frame 5: the spirit light breaks into big icy shards and ghostly wisps flying outward, Frame 6: small frost sparkles and mist fading"
+   ],
+   "impact": "A single enemy is rammed by a ghostly shield. Frame 1: a round icy spirit shield slams in with a flash, Frame 2: an icy shockwave burst with frost spikes, Frame 3: swirling ghostly mist and stars spin around, Frame 4: chunky ice shards and mist drifting apart"
+  },
+  "ult_ride_valkyries": {
+   "unit": "valkyrie",
+   "targets": "random3",
+   "colours": "pale silver, white, ice blue, soft lavender, grey-blue shadows",
+   "fields2": [
+    "Frame 1: three spectral silver winged spirit riders made of light swoop down from the upper left with feather trails, Frame 2: the three silver riders streak diagonally across the width with glowing wing trails",
+    "Frame 3: three silver spears of light strike down at three spots with feather bursts, Frame 4: three silvery pillars of light with swirling feathers",
+    "Frame 5: the light breaks into big silver feathers drifting outward, Frame 6: a few silver feathers and sparkles fading"
+   ],
+   "impact": "A single enemy is struck by a silver spirit spear. Frame 1: a silver spear of light stabs down diagonally with a flash, Frame 2: a burst of pale light with spread wings shape, Frame 3: swirling silver feathers spin around, Frame 4: chunky silver feathers and sparks drifting apart"
+  },
+  "ult_book_thoth": {
+   "unit": "setne",
+   "targets": "all",
+   "colours": "glowing gold, turquoise, white core, papyrus cream, deep indigo shadows",
+   "fields2": [
+    "Frame 1: a large ancient book floats open glowing with golden light, blank pages fluttering, no writing, Frame 2: blank glowing papyrus pages and golden eye-shaped light motes fly out of the book in a wide spiral",
+    "Frame 3: a wide storm of flying blank pages and turquoise light motes sweeps across the whole width, Frame 4: the light motes dive down across the ground in a wide shimmering golden band",
+    "Frame 5: the pages and motes burst into big golden sparks and paper scraps flying outward, Frame 6: a few drifting paper scraps and turquoise sparkles fading"
+   ],
+   "impact": "A single enemy is sealed by magic. Frame 1: a golden eye-shaped light mote strikes with a flash, Frame 2: a turquoise magic ring of light bands wraps around, no writing, Frame 3: the ring tightens into a glowing seal with golden sparks, Frame 4: the seal breaks into chunky turquoise shards and sparks"
+  }
+ },
+ "field_layout2": "pixel art VFX sprite sheet, exactly 2 animation frames side by side, each frame in its own half of the image with wide empty transparent margins on all sides, nothing touching or crossing the edges of its half, never cut off, no straight cut edges. Each frame is a huge area effect that spreads wide like a hit on an entire army, filling about 75 percent of its half. Draw only the effect floating on a transparent background: no background scene, no sky, no ground block, no rectangle, every outer edge rounded and organic."
+}

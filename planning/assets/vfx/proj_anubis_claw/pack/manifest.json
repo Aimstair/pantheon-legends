@@ -1,231 +1,72 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Projectile Anubis shadow claw",
- "fps": 12,
- "frame_ms": 83,
- "frames": 12,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "proj_anubis_claw",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 4,
  "loop": false,
  "canvas": {
-  "w": 323,
-  "h": 152
+  "w": 140,
+  "h": 189
  },
  "anchor": {
-  "kind": "origin",
-  "x": 151,
-  "y": 144
+  "kind": "feet",
+  "x": 70,
+  "y": 154
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 10,
+   "frames": 4,
    "frame": {
-    "w": 317,
-    "h": 146
+    "w": 140,
+    "h": 189
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 10,
+     "frames": 4,
      "columns": 4,
-     "rows": 3
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -148,
-    "y": -141
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 172,
-    "h": 8
+    "x": -70,
+    "y": -154
    },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -132,
-    "y": -132
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 317,
-    "h": 146
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -148,
-    "y": -141
-   }
+   "title": "the whole effect, no sprite"
   },
   {
    "name": "part-projectile",
-   "title": "the projectile part, in place",
-   "role": "projectile",
    "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 10,
+   "frames": 2,
    "frame": {
-    "w": 40,
-    "h": 28
+    "w": 55,
+    "h": 50
    },
    "sheets": [
     {
      "file": "part-projectile.png",
      "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
+     "frames": 2,
+     "columns": 2,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -148,
-    "y": -141
+    "x": -27,
+    "y": -25
    },
-   "moves": [
-    {
-     "x": 0,
-     "y": 0
-    },
-    {
-     "x": 18.18,
-     "y": 0
-    },
-    {
-     "x": 36.36,
-     "y": 0
-    },
-    {
-     "x": 54.55,
-     "y": 0
-    },
-    {
-     "x": 72.73,
-     "y": 0
-    },
-    {
-     "x": 90.91,
-     "y": 0
-    },
-    {
-     "x": 109.09,
-     "y": 0
-    },
-    {
-     "x": 127.27,
-     "y": 0
-    },
-    {
-     "x": 145.45,
-     "y": 0
-    },
-    {
-     "x": 163.64,
-     "y": 0
-    }
-   ]
-  },
-  {
-   "name": "part-comet_trail",
-   "title": "the comet trail part, in place",
    "role": "projectile",
-   "part": "comet_trail",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 10,
-   "frame": {
-    "w": 137,
-    "h": 137
-   },
-   "sheets": [
-    {
-     "file": "part-comet_trail.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -132,
-    "y": -132
-   },
-   "moves": [
-    {
-     "x": 0,
-     "y": 0
-    },
-    {
-     "x": 18.18,
-     "y": 0
-    },
-    {
-     "x": 36.36,
-     "y": 0
-    },
-    {
-     "x": 54.55,
-     "y": 0
-    },
-    {
-     "x": 72.73,
-     "y": 0
-    },
-    {
-     "x": 90.91,
-     "y": 0
-    },
-    {
-     "x": 109.09,
-     "y": 0
-    },
-    {
-     "x": 127.27,
-     "y": 0
-    },
-    {
-     "x": 145.45,
-     "y": 0
-    },
-    {
-     "x": 163.64,
-     "y": 0
-    }
-   ]
+   "title": "the flying object, drawn rotated toward the target"
   }
  ]
 }

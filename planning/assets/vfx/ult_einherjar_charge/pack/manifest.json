@@ -1,171 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ult Einherjar charge",
- "fps": 12,
- "frame_ms": 83,
- "frames": 16,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_einherjar_charge",
+ "kind": "line",
+ "note": "area effect: play once on the enemy line (centre x, lowest feet y)",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 388,
-  "h": 147
+  "w": 411,
+  "h": 319
  },
  "anchor": {
-  "kind": "feet",
-  "x": 269,
-  "y": 118
+  "kind": "enemy_line_feet",
+  "x": 206,
+  "y": 311
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
-   "start_frame": 1,
-   "frames": 14,
+   "start_frame": 0,
+   "frames": 6,
    "frame": {
-    "w": 382,
-    "h": 132
+    "w": 411,
+    "h": 319
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -266,
-    "y": -106
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 16,
-   "frame": {
-    "w": 382,
-    "h": 141
+    "x": -206,
+    "y": -311
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 16,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -266,
-    "y": -115
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 14,
-   "frame": {
-    "w": 382,
-    "h": 123
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -266,
-    "y": -106
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 13,
-   "frame": {
-    "w": 51,
-    "h": 26
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 13,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": 35,
-    "y": 0
-   }
-  },
-  {
-   "name": "part-slam_dust",
-   "title": "the slam dust part",
-   "role": "cast",
-   "part": "slam_dust",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 14,
-   "frame": {
-    "w": 106,
-    "h": 72
-   },
-   "sheets": [
-    {
-     "file": "part-slam_dust.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": 5,
-    "y": -46
-   }
-  },
-  {
-   "name": "part-rest",
-   "title": "the layers in no part",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 12,
-   "frame": {
-    "w": 382,
-    "h": 113
-   },
-   "sheets": [
-    {
-     "file": "part-rest.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -266,
-    "y": -106
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

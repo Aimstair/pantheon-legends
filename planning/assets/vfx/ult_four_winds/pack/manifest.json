@@ -1,197 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ult Four Winds",
- "fps": 16,
- "frame_ms": 63,
- "frames": 22,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_four_winds",
+ "kind": "line",
+ "note": "area effect: play once on the enemy line (centre x, lowest feet y)",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 369,
-  "h": 212
+  "w": 373,
+  "h": 317
  },
  "anchor": {
-  "kind": "feet",
-  "x": 184,
-  "y": 190
+  "kind": "enemy_line_feet",
+  "x": 186,
+  "y": 309
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 21,
+   "frames": 6,
    "frame": {
-    "w": 363,
-    "h": 206
+    "w": 373,
+    "h": 317
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 21,
-     "columns": 5,
-     "rows": 5
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -181,
-    "y": -187
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 22,
-   "frame": {
-    "w": 363,
-    "h": 206
+    "x": -186,
+    "y": -309
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 22,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -181,
-    "y": -187
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 15,
-   "frame": {
-    "w": 133,
-    "h": 54
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 15,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -66,
-    "y": -92
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 21,
-   "frame": {
-    "w": 363,
-    "h": 206
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 21,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -181,
-    "y": -187
-   }
-  },
-  {
-   "name": "part-wind_gusts",
-   "title": "the wind gusts part",
-   "part": "wind_gusts",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 16,
-   "frame": {
-    "w": 146,
-    "h": 72
-   },
-   "sheets": [
-    {
-     "file": "part-wind_gusts.png",
-     "first_frame": 0,
-     "frames": 16,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -73,
-    "y": -92
-   }
-  },
-  {
-   "name": "part-rest",
-   "title": "the layers in no part",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 11,
-   "frame": {
-    "w": 363,
-    "h": 206
-   },
-   "sheets": [
-    {
-     "file": "part-rest.png",
-     "first_frame": 0,
-     "frames": 11,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -181,
-    "y": -187
-   }
-  },
-  {
-   "name": "part-spin_slash",
-   "title": "the spin slash part",
-   "role": "impact",
-   "part": "spin_slash",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 10,
-   "frames": 11,
-   "frame": {
-    "w": 188,
-    "h": 84
-   },
-   "sheets": [
-    {
-     "file": "part-spin_slash.png",
-     "first_frame": 0,
-     "frames": 11,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -90,
-    "y": -100
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

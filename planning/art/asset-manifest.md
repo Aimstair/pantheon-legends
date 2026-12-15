@@ -698,6 +698,8 @@ Folder `assets/audio/sfx/` · source: ElevenLabs sound effects and code synthesi
 
 ## Battle effects
 
+**Pro set (2026-12-15):** unit basics, evolution strikes and area ultimates (68 packs, incl. one `ult_<id>_hit` per ultimate) are listed in `art/vfx-pro.md` §2; where this table gives other frame counts or anchors for those ids, `art/vfx-pro.md` wins.
+
 Folder `assets/vfx/<id>/`: `<name>.png` sprite sheet, `<name>.json` frame data (anchor = where the unit's feet sit on the sheet), `<name>.gif` preview, `pack/` game pack (whole effect, behind-sprite and in-front clips, one clip per part, `manifest.json` with anchor offsets). What each effect is for: `art/vfx-list.md`. Source: PixelLab VFX workbench (free); myth objects from PixelLab Pro.
 
 | Effect id | Frames | Anchor on sheet | Files | Status |

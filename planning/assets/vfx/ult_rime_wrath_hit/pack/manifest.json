@@ -1,0 +1,46 @@
+{
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_rime_wrath_hit",
+ "kind": "body",
+ "note": "per-target impact of ult_rime_wrath: play on each enemy hit, one frame apart, from the field's 3rd frame",
+ "frame_ms": 100,
+ "frames": 4,
+ "loop": false,
+ "canvas": {
+  "w": 135,
+  "h": 193
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 68,
+  "y": 156
+ },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
+ "clips": [
+  {
+   "name": "whole",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 4,
+   "frame": {
+    "w": 135,
+    "h": 193
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 4,
+     "columns": 4,
+     "rows": 1
+    }
+   ],
+   "offset": {
+    "x": -68,
+    "y": -156
+   },
+   "title": "the whole effect, no sprite"
+  }
+ ]
+}

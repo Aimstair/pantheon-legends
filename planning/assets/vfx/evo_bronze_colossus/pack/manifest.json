@@ -1,172 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Melee Bronze Colossus shockwave thrust",
- "fps": 16,
- "frame_ms": 63,
- "frames": 8,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "evo_bronze_colossus",
+ "kind": "ground",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 181,
-  "h": 158
+  "w": 409,
+  "h": 261
  },
  "anchor": {
   "kind": "feet",
-  "x": 90,
-  "y": 121
+  "x": 204,
+  "y": 257
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 8,
+   "frames": 6,
    "frame": {
-    "w": 175,
-    "h": 105
+    "w": 409,
+    "h": 261
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 8,
-     "columns": 3,
-     "rows": 3
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -87,
-    "y": -71
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 8,
-   "frame": {
-    "w": 175,
-    "h": 152
+    "x": -204,
+    "y": -257
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 8,
-     "columns": 3,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -87,
-    "y": -118
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 5,
-   "frame": {
-    "w": 175,
-    "h": 68
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 5,
-     "columns": 3,
-     "rows": 2
-    }
-   ],
-   "offset": {
-    "x": -87,
-    "y": -34
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 8,
-   "frame": {
-    "w": 133,
-    "h": 92
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 8,
-     "columns": 3,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -63,
-    "y": -71
-   }
-  },
-  {
-   "name": "part-thrust_streak",
-   "title": "the thrust streak part",
-   "role": "impact",
-   "part": "thrust_streak",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 8,
-   "frame": {
-    "w": 68,
-    "h": 12
-   },
-   "sheets": [
-    {
-     "file": "part-thrust_streak.png",
-     "first_frame": 0,
-     "frames": 8,
-     "columns": 3,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -19,
-    "y": -71
-   }
-  },
-  {
-   "name": "part-shockwave_ring",
-   "title": "the shockwave ring part",
-   "part": "shockwave_ring",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 5,
-   "frame": {
-    "w": 175,
-    "h": 68
-   },
-   "sheets": [
-    {
-     "file": "part-shockwave_ring.png",
-     "first_frame": 0,
-     "frames": 5,
-     "columns": 3,
-     "rows": 2
-    }
-   ],
-   "offset": {
-    "x": -87,
-    "y": -34
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

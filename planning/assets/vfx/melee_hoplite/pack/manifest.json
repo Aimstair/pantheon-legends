@@ -1,147 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Melee Hoplite spear thrust",
- "fps": 16,
- "frame_ms": 63,
- "frames": 12,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "melee_hoplite",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 4,
  "loop": false,
  "canvas": {
-  "w": 128,
-  "h": 124
+  "w": 149,
+  "h": 163
  },
  "anchor": {
   "kind": "feet",
-  "x": 57,
-  "y": 121
+  "x": 74,
+  "y": 142
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 12,
+   "frames": 4,
    "frame": {
-    "w": 122,
-    "h": 60
+    "w": 149,
+    "h": 163
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 12,
+     "frames": 4,
      "columns": 4,
-     "rows": 3
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -54,
-    "y": -91
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 12,
-   "frame": {
-    "w": 122,
-    "h": 118
+    "x": -74,
+    "y": -142
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -118
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 12,
-   "frame": {
-    "w": 122,
-    "h": 60
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -91
-   }
-  },
-  {
-   "name": "part-thrust_streak",
-   "title": "the thrust streak part",
-   "role": "impact",
-   "part": "thrust_streak",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 12,
-   "frame": {
-    "w": 90,
-    "h": 14
-   },
-   "sheets": [
-    {
-     "file": "part-thrust_streak.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -22,
-    "y": -72
-   }
-  },
-  {
-   "name": "part-cooling_sparks",
-   "title": "the cooling sparks part",
-   "part": "cooling_sparks",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 10,
-   "frame": {
-    "w": 71,
-    "h": 60
-   },
-   "sheets": [
-    {
-     "file": "part-cooling_sparks.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -91
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

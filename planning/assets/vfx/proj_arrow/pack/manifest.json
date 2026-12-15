@@ -1,0 +1,72 @@
+{
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "proj_arrow",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 4,
+ "loop": false,
+ "canvas": {
+  "w": 132,
+  "h": 121
+ },
+ "anchor": {
+  "kind": "feet",
+  "x": 66,
+  "y": 120
+ },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
+ "clips": [
+  {
+   "name": "whole",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 4,
+   "frame": {
+    "w": 132,
+    "h": 121
+   },
+   "sheets": [
+    {
+     "file": "whole.png",
+     "first_frame": 0,
+     "frames": 4,
+     "columns": 4,
+     "rows": 1
+    }
+   ],
+   "offset": {
+    "x": -66,
+    "y": -120
+   },
+   "title": "the whole effect, no sprite"
+  },
+  {
+   "name": "part-projectile",
+   "depth": "front",
+   "loop": false,
+   "start_frame": 0,
+   "frames": 2,
+   "frame": {
+    "w": 57,
+    "h": 11
+   },
+   "sheets": [
+    {
+     "file": "part-projectile.png",
+     "first_frame": 0,
+     "frames": 2,
+     "columns": 2,
+     "rows": 1
+    }
+   ],
+   "offset": {
+    "x": -28,
+    "y": -5
+   },
+   "role": "projectile",
+   "title": "the flying object, drawn rotated toward the target"
+  }
+ ]
+}

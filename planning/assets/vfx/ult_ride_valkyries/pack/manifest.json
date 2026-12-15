@@ -1,146 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ult Ride of the Valkyries",
- "fps": 20,
- "frame_ms": 50,
- "frames": 34,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_ride_valkyries",
+ "kind": "line",
+ "note": "area effect: play once on the enemy line (centre x, lowest feet y)",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 652,
-  "h": 285
+  "w": 389,
+  "h": 335
  },
  "anchor": {
-  "kind": "feet",
-  "x": 329,
-  "y": 185
+  "kind": "enemy_line_feet",
+  "x": 194,
+  "y": 327
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
-   "start_frame": 3,
-   "frames": 30,
+   "start_frame": 0,
+   "frames": 6,
    "frame": {
-    "w": 646,
-    "h": 279
+    "w": 389,
+    "h": 335
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 30,
+     "frames": 6,
      "columns": 6,
-     "rows": 5
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -326,
-    "y": -182
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 34,
-   "frame": {
-    "w": 646,
-    "h": 279
+    "x": -194,
+    "y": -327
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 34,
-     "columns": 6,
-     "rows": 6
-    }
-   ],
-   "offset": {
-    "x": -326,
-    "y": -182
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 3,
-   "frames": 30,
-   "frame": {
-    "w": 646,
-    "h": 279
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 30,
-     "columns": 6,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -326,
-    "y": -182
-   }
-  },
-  {
-   "name": "part-rest",
-   "title": "the layers in no part",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 3,
-   "frames": 22,
-   "frame": {
-    "w": 646,
-    "h": 170
-   },
-   "sheets": [
-    {
-     "file": "part-rest.png",
-     "first_frame": 0,
-     "frames": 22,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -326,
-    "y": -182
-   }
-  },
-  {
-   "name": "part-feather_burst",
-   "title": "the feather burst part",
-   "role": "impact",
-   "part": "feather_burst",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 12,
-   "frames": 21,
-   "frame": {
-    "w": 176,
-    "h": 241
-   },
-   "sheets": [
-    {
-     "file": "part-feather_burst.png",
-     "first_frame": 0,
-     "frames": 21,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -85,
-    "y": -144
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

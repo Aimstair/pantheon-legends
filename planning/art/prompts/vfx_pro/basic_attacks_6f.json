@@ -1,0 +1,181 @@
+{
+ "_about": "PixelLab pro prompts for unit basic attacks, 6 frames as two 3-frame halves (owner 2026-12-15: unique per unit, never cut at the sides, the scatter is generated in frames 5-6). Half B is generated with half A as its reference. kind: ground = lands on the target's feet, body = centred on the target's body, row = a wall that sweeps a whole enemy row.",
+ "style": "Bold readable chunky shapes, organic hand-drawn pixel art with inner highlights, high detail, same scale and centre in every frame, no characters, no text, no letters, no numerals",
+ "layout": "pixel art VFX sprite sheet, exactly 3 animation frames in one row left to right, each frame centred in its own equal cell with wide empty transparent margins on all sides, nothing touching or crossing the cell edges, never cut off.",
+ "effects": {
+  "proj_kronos_sand": {
+   "kind": "body",
+   "colours": "white core, gold and amber sand, deep violet and purple shadows",
+   "a": "A primordial time titan's sand scythe hits. Frame 1: a huge curved golden sand scythe crescent sweeps through with a white-hot edge, Frame 2: a blinding flash and a ghostly cracked clock face of golden sand rings appears, Frame 3: the clock face spins backwards with gears of sand and violet time sparks",
+   "b": "Frame 4: the clock face cracks into large golden sand shards and violet time crystals bursting outward, Frame 5: chunky sand shards and crystals fly far out in every direction and start to crumble, Frame 6: a few small golden grains and violet sparkles drifting and fading"
+  },
+  "proj_zeus_bolt": {
+   "kind": "body",
+   "colours": "white core, pale gold and bright yellow lightning, sky blue glow, deep navy shadows",
+   "a": "A sky king's thunderbolt javelin hits. Frame 1: a jagged zigzag thunderbolt javelin of white and gold lightning strikes in from the left, Frame 2: a blinding round flash explodes with branching lightning forks in every direction, Frame 3: a big sphere of crackling white-gold storm energy wrapped in electric arcs",
+   "b": "Frame 4: the storm sphere cracks open into jagged lightning fragments, Frame 5: chunky lightning shards and gold sparks fly far out in every direction, Frame 6: a few tiny crackling sparks and wisps of blue glow fading"
+  },
+  "melee_shieldmaiden": {
+   "kind": "body",
+   "colours": "white core, ice blue, cyan, steel grey, deep blue shadows",
+   "a": "A northern shield warrior's twin axe strike. Frame 1: one icy steel axe slash sweeps diagonally down with a pale blue trail, Frame 2: a second slash crosses it making a bright X with a white frost flash in the middle, Frame 3: the X flares with jagged frost crystals growing out of it",
+   "b": "Frame 4: the frost X shatters into large jagged ice crystals and frost mist, Frame 5: chunky ice shards and snowflake fragments fly far outward, Frame 6: a few small snowflakes and frost sparkles drifting and fading"
+  },
+  "melee_heracles": {
+   "kind": "ground",
+   "colours": "white core, blazing orange, crimson red arc, brown earth, dark brown shadows",
+   "a": "A mighty hero's overhead club smash hits the ground. Frame 1: a huge crimson-orange arc of force swings down from high above, Frame 2: it slams into the ground with a white-hot impact flash and the earth cracks, Frame 3: a crater blast erupts with a ring of fiery dust and big rocks thrown up",
+   "b": "Frame 4: rocks and fiery dust clouds burst outward along the ground, Frame 5: chunky rocks arc out and fall, dust rolls out far to both sides, Frame 6: settling dust puffs and a few pebbles and embers fading"
+  },
+  "melee_perseus": {
+   "kind": "body",
+   "colours": "white core, bright gold, warm amber, bronze, deep brown shadows",
+   "a": "A demigod's curved golden sickle-sword slash. Frame 1: a sweeping gold crescent slash curls through like a sickle blade with a white-hot edge, Frame 2: a bright gold impact flash where the curve hits, with a second thinner crescent echo, Frame 3: the crescent flares wide with sharp gold sparks spraying along its curve",
+   "b": "Frame 4: the gold crescent breaks into curved golden shards, Frame 5: chunky curved gold shards and sparks fly far outward, Frame 6: a few small gold glints and sparks fading",
+   "big": true
+  },
+  "melee_sigurd": {
+   "kind": "body",
+   "colours": "white core, ice white, pale cyan, steel blue, navy shadows",
+   "a": "A dragon-slaying hero's rising sword slash. Frame 1: a tall ice-white sword slash rises from low to high in a steep arc, Frame 2: a sharp vertical white flash splits the target with frost light, Frame 3: a jagged pillar of ice-white light and frost spikes rises along the cut",
+   "b": "Frame 4: the frost pillar breaks into tall icy splinters, Frame 5: chunky ice splinters and frost shards fly up and outward, Frame 6: a few small frost sparkles drifting down and fading"
+  },
+  "melee_valkyrie": {
+   "kind": "body",
+   "colours": "white core, gold, pale yellow, soft sky blue, warm amber shadows",
+   "a": "A winged warrior maiden's three-hit spear combo. Frame 1: a fast golden spear thrust stabs in with a small flash, Frame 2: a second thrust stabs higher with another gold flash and white feathers, Frame 3: a third heavy thrust bursts into a big gold star flash with spread feather wings",
+   "b": "Frame 4: the gold star and feather wings burst apart, Frame 5: chunky white and gold feathers and light shards fly far outward, Frame 6: a few drifting feathers and small gold glints fading"
+  },
+  "melee_sphinx": {
+   "kind": "body",
+   "colours": "white core, sand yellow, ochre, electric blue sparks, dark brown shadows",
+   "a": "A sacred desert beast's sand claw swipe. Frame 1: four parallel sandy claw slashes rake across with electric blue edges, Frame 2: the claws flash with a sand burst and crackling static, Frame 3: a swirling cloud of sand and stone debris bursts from the claw marks",
+   "b": "Frame 4: the sand cloud blows apart with stone chips and sparks, Frame 5: chunky stone chips and sand clumps fly far outward, Frame 6: thin trails of drifting sand and a few small sparks fading"
+  },
+  "melee_enkidu": {
+   "kind": "body",
+   "colours": "white core, blood red, orange, earthy brown, dark brown shadows",
+   "a": "A wild man of the steppe's savage claw attack. Frame 1: three jagged wild red claw marks tear across diagonally, Frame 2: a second set of claw marks crosses them with an orange flash, Frame 3: a savage burst of torn red slashes, dust and flying grass",
+   "b": "Frame 4: the torn slashes break into ragged red shards and dust, Frame 5: chunky dust clumps, grass tufts and red shards fly far outward, Frame 6: settling dust and a few small leaves fading"
+  },
+  "melee_gilgamesh": {
+   "kind": "body",
+   "colours": "white core, lapis blue, cobalt, gold sparks, navy shadows",
+   "a": "A heroic king's twin blade strike. Frame 1: a lapis-blue blade slash cuts diagonally with gold edges, Frame 2: a second lapis slash crosses it in a bright X with a gold flash, Frame 3: the X flares with gold sparks and lapis light rays",
+   "b": "Frame 4: the lapis X breaks into sharp lapis-blue shards and gold sparks, Frame 5: chunky lapis shards and gold sparks fly far outward, Frame 6: a few small blue and gold glints fading"
+  },
+  "evo_spartan_champion": {
+   "kind": "body",
+   "colours": "white core, crimson red, bronze, orange fire, dark brown shadows",
+   "a": "An elite spear champion's critical thrust. Frame 1: a long bronze spear streak with a crimson crest trail stabs in, Frame 2: a huge red-and-gold critical hit star bursts at the tip, Frame 3: the crit star blazes with a bronze shockwave ring and red sparks",
+   "b": "Frame 4: the crit star cracks into red and bronze shards, Frame 5: chunky red-hot bronze sparks and shards fly far outward, Frame 6: a few glowing embers fading",
+   "big": true
+  },
+  "evo_bronze_colossus": {
+   "kind": "ground",
+   "colours": "white core, bronze, copper, orange glow, dark brown shadows",
+   "a": "A towering bronze giant's crushing spear blow. Frame 1: a massive bronze spear streak drives down from the left, Frame 2: a heavy impact flash and a thick bronze shockwave ring slams across the ground, Frame 3: the ground ring rolls outward with bronze plates and dust erupting",
+   "b": "Frame 4: the bronze ring breaks into heavy metal fragments and dust, Frame 5: chunky bronze fragments and dust clouds roll out along the ground, Frame 6: settling dust and a few small bronze glints fading",
+   "big": true,
+   "w": 792,
+   "h": 336,
+   "per": 2,
+   "parts": [
+    "A towering bronze giant's crushing spear blow. Frame 1: a massive bronze spear streak drives down diagonally with a fiery trail, Frame 2: a heavy impact flash and a thick bronze shockwave ring slams across the ground with rocks thrown up",
+    "Frame 3: a rolling cloud of dust and bronze fragments bursts up from the crater, rounded billowing edges, Frame 4: heavy metal fragments and rocks fly outward while the dust cloud spreads low and wide",
+    "Frame 5: chunky bronze fragments and dust clumps fall and roll out along the ground, Frame 6: small settling dust puffs and a few bronze glints fading"
+   ]
+  },
+  "evo_shield_jarl": {
+   "kind": "body",
+   "colours": "white core, steel grey, ice blue, frost white, dark navy shadows",
+   "a": "A shield chieftain's axe strike with a wolf's fury. Frame 1: two iron axe slashes cross in an X with icy trails, Frame 2: a frost wolf's head made of ice light lunges out of the X with open jaws, Frame 3: the ice wolf jaws snap shut in a burst of frost",
+   "b": "Frame 4: the ice wolf shatters into frost shards, Frame 5: chunky ice shards and frost mist fly far outward, Frame 6: a few small snowflakes fading"
+  },
+  "evo_einherjar_warlord": {
+   "kind": "body",
+   "colours": "white core, pale ghostly cyan, steel blue, frost white, deep navy shadows",
+   "a": "A fallen-warrior warlord's double strike. Frame 1: a steel X-cross slash hits with an ice flash, Frame 2: a translucent ghostly copy of the X slash follows a step behind, glowing cyan, Frame 3: both X slashes overlap and flare with ghostly frost light",
+   "b": "Frame 4: the ghostly X dissolves into pale cyan spirit wisps and ice shards, Frame 5: chunky ice shards and ghost wisps fly far outward, Frame 6: faint ghostly sparkles fading"
+  },
+  "evo_heracles_ascended": {
+   "kind": "ground",
+   "colours": "white core, radiant gold, orange, crimson accents, warm brown shadows",
+   "a": "A deified hero's golden overhead smash. Frame 1: a huge radiant golden arc of force swings down from high above, Frame 2: it slams down with a massive gold critical hit star and the ground splits, Frame 3: a golden crater blast erupts with a ring of light, rocks and fire",
+   "b": "Frame 4: golden rocks and light shards burst outward along the ground, Frame 5: chunky glowing rocks arc out far and fall, gold dust rolls out, Frame 6: settling gold dust and a few embers fading"
+  },
+  "evo_great_sphinx": {
+   "kind": "ground",
+   "colours": "white core, sand gold, ochre, electric blue sparks, dark brown shadows",
+   "a": "A colossal desert guardian's claw and sandstorm. Frame 1: four huge sandy claw slashes rake across with crackling blue edges, Frame 2: a sand explosion bursts from the claw marks with stone debris, Frame 3: a swirling sandstorm rises from the ground around the target",
+   "b": "Frame 4: the sandstorm tears apart into gusts and stone chunks, Frame 5: chunky stones and sand clumps fly far out to both sides, Frame 6: thin drifting sand trails fading"
+  },
+  "evo_gilgamesh_king": {
+   "kind": "body",
+   "colours": "white core, lapis blue, royal gold, crimson accents, navy shadows",
+   "a": "A god-king's royal twin blade strike. Frame 1: a lapis and gold blade slash cuts diagonally, Frame 2: a second royal slash crosses it in an X with a big gold critical hit star, Frame 3: the X flares into a crown-shaped burst of gold rays and lapis light",
+   "b": "Frame 4: the crown burst breaks into lapis and gold shards, Frame 5: chunky lapis and gold shards fly far outward, Frame 6: a few small royal gold glints fading"
+  },
+  "evo_gorgon_slayer": {
+   "kind": "body",
+   "colours": "white core, gold, bronze, jade green stone glow, dark brown shadows",
+   "a": "A gorgon slayer's sweeping sickle-sword slash. Frame 1: a wide gold crescent slash sweeps through, Frame 2: a bright gold flash with a jade-green stone glint spreading across the cut like petrifying light, Frame 3: the crescent and green stone light flare with grey stone flecks",
+   "b": "Frame 4: the crescent cracks into gold shards and grey-green stone chips, Frame 5: chunky stone chips and gold shards fly far outward, Frame 6: a few small green glints and stone dust fading",
+   "big": true
+  },
+  "evo_valkyrie_queen": {
+   "kind": "body",
+   "colours": "white core, radiant gold, sky blue, pearl white, warm amber shadows",
+   "a": "A valkyrie queen's radiant three-hit spear combo. Frame 1: a fast spear of white-gold light stabs in, Frame 2: a second thrust with spread wings of light flaring behind it, Frame 3: a third heavy thrust bursts into a huge radiant star with great feathered wings of light",
+   "b": "Frame 4: the radiant wings burst apart into glowing feathers, Frame 5: chunky glowing feathers and light shards fly far outward, Frame 6: a few drifting feathers and gold sparkles fading"
+  },
+  "proj_setne_page": {
+   "kind": "body",
+   "colours": "white core, parchment cream, violet magic glow, deep purple shadows, small gold accents",
+   "a": "A scribe-magician's enchanted page hits. Frame 1: a flying papyrus page slaps into the target with a violet flash and a glowing eye-shaped glyph, Frame 2: the glyph flares into a ring of violet magic light, Frame 3: a burst of violet arcane energy with swirling glowing glyph marks",
+   "b": "Frame 4: the page tears into a flurry of papyrus scraps and violet sparks, Frame 5: chunky papyrus scraps and glowing violet marks fly far outward, Frame 6: a few small paper flakes and violet sparkles fading"
+  },
+  "proj_volva_rune": {
+   "kind": "body",
+   "colours": "white core, pale violet, deep purple, teal-green mist, black-purple shadows",
+   "a": "A seeress's spell stone hits. Frame 1: a glowing angular violet crystal shard strikes with a flash, Frame 2: a ring of plain violet light with jagged crystal spikes flares around the target, no writing, no letters, no runes, no symbols, Frame 3: violet mist and teal-green spirit smoke swirl up from the light ring",
+   "b": "Frame 4: the light ring cracks into angular violet crystal shards, Frame 5: chunky violet shards and mist wisps fly far outward, Frame 6: faint mist wisps and small violet sparks fading, no writing, no letters, no runes",
+   "big": true
+  },
+  "proj_medjay_captain": {
+   "kind": "body",
+   "colours": "white core, bronze, crimson red, orange sparks, dark brown shadows",
+   "a": "A desert captain's arrow hits. Frame 1: a bronze-tipped arrow with a long red streamer thuds in with a white glint, Frame 2: a sharp bronze and orange impact star while the red streamer whips around, Frame 3: a ring of bronze sparks and dust with the red streamer fluttering",
+   "b": "Frame 4: the sparks and dust break apart, Frame 5: chunky bronze sparks, splinters and dust clumps fly far outward, Frame 6: a few small sparks and dust puffs fading"
+  },
+  "proj_medjay_sun": {
+   "kind": "body",
+   "colours": "white core, golden yellow sun fire, orange, crimson edges, dark red shadows",
+   "a": "A sun-blessed warrior's fire arrow hits. Frame 1: an arrow wrapped in golden sun fire strikes with a white flash, Frame 2: a burst of golden sunfire flames with sharp rays, Frame 3: a blazing small sun of swirling golden flame tongues",
+   "b": "Frame 4: the small sun breaks into golden flame tongues, Frame 5: chunky flame tongues and embers fly far outward, Frame 6: a few embers and wisps of smoke fading"
+  },
+  "proj_high_priestess": {
+   "kind": "body",
+   "colours": "white foam, aqua, lavender glow, gold star accents, deep blue shadows",
+   "a": "A high priestess's blessed water hits. Frame 1: a glowing water droplet with a lavender star halo splashes with a white flash, Frame 2: a crown splash of aqua water with a ring of lavender starlight, Frame 3: a rising spiral of water and lavender light with gold star sparkles",
+   "b": "Frame 4: the water spiral breaks into drops and lavender light petals, Frame 5: chunky water drops and starlight flecks fly far outward and fall, Frame 6: a few small drops and lavender sparkles fading"
+  },
+  "proj_oracle_orb": {
+   "kind": "body",
+   "colours": "white core, deep lapis blue, gold wedge marks, cyan glow, navy shadows",
+   "a": "An oracle's prophecy orb hits. Frame 1: a lapis-blue orb ringed with small gold wedge-shaped marks strikes with a flash, Frame 2: the orb cracks open with beams of cyan light and the gold wedge marks spinning in a ring, Frame 3: a big burst of lapis light with the gold wedge ring expanding",
+   "b": "Frame 4: the orb shatters into lapis shards and loose gold wedge marks, Frame 5: chunky lapis shards and gold wedges fly far outward, Frame 6: a few small lapis and gold glints fading"
+  },
+  "fx_ymir_roar": {
+   "kind": "row",
+   "colours": "white core, ice white, pale cyan, glacier blue, deep navy shadows",
+   "w": 792,
+   "h": 336,
+   "a": "A primordial frost giant's roar sweeping across a whole row of enemies. Frame 1: a towering rolling wall of freezing wind and snow as tall as the cell rushes in from the left, Frame 2: the frost wall fills the cell from top to bottom, full of ice shards and blasting gusts, Frame 3: the wall freezes into a towering band of jagged ice spikes and frost mist from top to bottom",
+   "b": "Frame 4: the ice band shatters into big icicles and frost clouds, Frame 5: chunky ice shards and snow clouds blow far outward to the right, Frame 6: thin drifting snow and frost sparkles fading",
+   "big": true
+  }
+ },
+ "big_note": "The effect is LARGE: it fills about 80 percent of each cell's height, while keeping clear empty margins so nothing is cut off.",
+ "layout2": "pixel art VFX sprite sheet, exactly 2 animation frames side by side, each frame in its own half of the image with wide empty transparent margins on the left, right and top, nothing touching or crossing the edges of its half, never cut off, no straight cut edges. Draw only the effect on a transparent background, every outer edge rounded and organic."
+}

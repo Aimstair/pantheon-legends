@@ -1,147 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Melee Valkyrie spear combo",
- "fps": 16,
- "frame_ms": 63,
- "frames": 14,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "melee_valkyrie",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 109,
-  "h": 134
+  "w": 177,
+  "h": 177
  },
  "anchor": {
   "kind": "feet",
-  "x": 54,
-  "y": 121
+  "x": 88,
+  "y": 148
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 13,
+   "frames": 6,
    "frame": {
-    "w": 85,
-    "h": 116
+    "w": 177,
+    "h": 177
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 13,
-     "columns": 4,
-     "rows": 4
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -52,
-    "y": -107
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 14,
-   "frame": {
-    "w": 104,
-    "h": 127
+    "x": -88,
+    "y": -148
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -52,
-    "y": -118
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 13,
-   "frame": {
-    "w": 85,
-    "h": 116
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 13,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -52,
-    "y": -107
-   }
-  },
-  {
-   "name": "part-combo_slash",
-   "title": "the combo slash part",
-   "role": "impact",
-   "part": "combo_slash",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 13,
-   "frame": {
-    "w": 82,
-    "h": 70
-   },
-   "sheets": [
-    {
-     "file": "part-combo_slash.png",
-     "first_frame": 0,
-     "frames": 13,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -49,
-    "y": -92
-   }
-  },
-  {
-   "name": "part-feather_burst",
-   "title": "the feather burst part",
-   "part": "feather_burst",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 4,
-   "frames": 9,
-   "frame": {
-    "w": 76,
-    "h": 116
-   },
-   "sheets": [
-    {
-     "file": "part-feather_burst.png",
-     "first_frame": 0,
-     "frames": 9,
-     "columns": 3,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -52,
-    "y": -107
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

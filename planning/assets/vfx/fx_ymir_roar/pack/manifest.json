@@ -1,119 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ymir frost roar v2",
- "fps": 14,
- "frame_ms": 71,
- "frames": 20,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "fx_ymir_roar",
+ "kind": "body",
+ "note": "hits the whole front row: play once, centred on the front row",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 172,
-  "h": 176
+  "w": 277,
+  "h": 255
  },
  "anchor": {
   "kind": "feet",
-  "x": 86,
-  "y": 151
+  "x": 138,
+  "y": 188
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 20,
+   "frames": 6,
    "frame": {
-    "w": 166,
-    "h": 170
+    "w": 277,
+    "h": 255
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 20,
-     "columns": 5,
-     "rows": 4
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -83,
-    "y": -148
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 20,
-   "frame": {
-    "w": 166,
-    "h": 170
+    "x": -138,
+    "y": -188
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 20,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -83,
-    "y": -148
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 6,
-   "frames": 14,
-   "frame": {
-    "w": 139,
-    "h": 136
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -69,
-    "y": -134
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 20,
-   "frame": {
-    "w": 166,
-    "h": 170
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 20,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -83,
-    "y": -148
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

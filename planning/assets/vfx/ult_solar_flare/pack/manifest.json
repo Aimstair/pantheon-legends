@@ -1,197 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Ult Solar Flare",
- "fps": 16,
- "frame_ms": 63,
- "frames": 24,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "ult_solar_flare",
+ "kind": "line",
+ "note": "area effect: play once on the enemy line (centre x, lowest feet y)",
+ "frame_ms": 110,
+ "frames": 6,
  "loop": false,
  "canvas": {
-  "w": 127,
-  "h": 180
+  "w": 402,
+  "h": 272
  },
  "anchor": {
-  "kind": "feet",
-  "x": 63,
-  "y": 177
+  "kind": "enemy_line_feet",
+  "x": 201,
+  "y": 264
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
-   "start_frame": 1,
-   "frames": 21,
+   "start_frame": 0,
+   "frames": 6,
    "frame": {
-    "w": 121,
-    "h": 157
+    "w": 402,
+    "h": 272
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 21,
-     "columns": 5,
-     "rows": 5
+     "frames": 6,
+     "columns": 6,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -60,
-    "y": -174
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 24,
-   "frame": {
-    "w": 121,
-    "h": 174
+    "x": -201,
+    "y": -264
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 24,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -60,
-    "y": -174
-   }
-  },
-  {
-   "name": "behind",
-   "title": "everything behind the sprite",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 21,
-   "frame": {
-    "w": 121,
-    "h": 141
-   },
-   "sheets": [
-    {
-     "file": "behind.png",
-     "first_frame": 0,
-     "frames": 21,
-     "columns": 5,
-     "rows": 5
-    }
-   ],
-   "offset": {
-    "x": -60,
-    "y": -158
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 20,
-   "frame": {
-    "w": 86,
-    "h": 141
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 20,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -44,
-    "y": -174
-   }
-  },
-  {
-   "name": "part-rest",
-   "title": "the layers in no part",
-   "depth": "behind",
-   "loop": false,
-   "start_frame": 1,
-   "frames": 20,
-   "frame": {
-    "w": 121,
-    "h": 94
-   },
-   "sheets": [
-    {
-     "file": "part-rest.png",
-     "first_frame": 0,
-     "frames": 20,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -60,
-    "y": -158
-   }
-  },
-  {
-   "name": "part-holy_aura",
-   "title": "the holy aura part",
-   "part": "holy_aura",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 2,
-   "frames": 20,
-   "frame": {
-    "w": 61,
-    "h": 88
-   },
-   "sheets": [
-    {
-     "file": "part-holy_aura.png",
-     "first_frame": 0,
-     "frames": 20,
-     "columns": 5,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -31,
-    "y": -105
-   }
-  },
-  {
-   "name": "part-flash_burst",
-   "title": "the flash burst part",
-   "role": "cast",
-   "part": "flash_burst",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 8,
-   "frames": 14,
-   "frame": {
-    "w": 86,
-    "h": 92
-   },
-   "sheets": [
-    {
-     "file": "part-flash_burst.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -44,
-    "y": -174
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

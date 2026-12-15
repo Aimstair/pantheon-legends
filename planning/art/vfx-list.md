@@ -4,6 +4,7 @@
 
 ## 0. Rules for every effect
 
+- **Pro effects (owner, 2026-12-15):** every unit basic attack, the 9 evolution strikes and the 15 area ultimates are PixelLab pro sheets; how they are packed and played (including each ultimate's per-enemy `_hit` pack) is in `art/vfx-pro.md`, which wins over this list where they differ.
 - **Readable in 1 second** at battle size, including in the middle 9:16 clip crop.
 - **Every ultimate has 3 beats:** a **cast** on the caster (0.2–0.3 s, plays during the freeze, GDD §4.8), the **hit** on the targets, and a short **linger** (crackle, embers, a glowing ground mark). The Living Frieze banner and focus dim (GDD §4.8) play on top for Gods and Primordials.
 - **Every ultimate has a myth "signature"**: one drawn object from that myth that players remember (a wooden horse, Mjölnir, a feather on scales). Stat-only effects (buffs, Energy, shields) always get a signature, because a glow alone is missed.

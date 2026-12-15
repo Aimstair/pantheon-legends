@@ -1,147 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Melee Gilgamesh lapis cross",
- "fps": 16,
- "frame_ms": 63,
- "frames": 12,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "melee_gilgamesh",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 5,
  "loop": false,
  "canvas": {
-  "w": 109,
-  "h": 124
+  "w": 170,
+  "h": 165
  },
  "anchor": {
   "kind": "feet",
-  "x": 54,
-  "y": 121
+  "x": 85,
+  "y": 142
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 12,
+   "frames": 5,
    "frame": {
-    "w": 73,
-    "h": 85
+    "w": 170,
+    "h": 165
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
+     "frames": 5,
+     "columns": 5,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -50,
-    "y": -98
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 12,
-   "frame": {
-    "w": 103,
-    "h": 118
+    "x": -85,
+    "y": -142
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -51,
-    "y": -118
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 12,
-   "frame": {
-    "w": 73,
-    "h": 85
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -50,
-    "y": -98
-   }
-  },
-  {
-   "name": "part-cross_slash",
-   "title": "the cross slash part",
-   "role": "impact",
-   "part": "cross_slash",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 12,
-   "frame": {
-    "w": 73,
-    "h": 85
-   },
-   "sheets": [
-    {
-     "file": "part-cross_slash.png",
-     "first_frame": 0,
-     "frames": 12,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -50,
-    "y": -98
-   }
-  },
-  {
-   "name": "part-cooling_sparks",
-   "title": "the cooling sparks part",
-   "part": "cooling_sparks",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 3,
-   "frames": 9,
-   "frame": {
-    "w": 54,
-    "h": 51
-   },
-   "sheets": [
-    {
-     "file": "part-cooling_sparks.png",
-     "first_frame": 0,
-     "frames": 9,
-     "columns": 3,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -45,
-    "y": -84
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

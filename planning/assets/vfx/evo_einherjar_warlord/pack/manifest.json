@@ -1,147 +1,46 @@
 {
- "app": "PixelLab VFX Creator",
- "name": "PL Melee Einherjar Warlord echo slash",
- "fps": 16,
- "frame_ms": 63,
- "frames": 15,
+ "app": "PL pro VFX (PixelLab pro, generated frames only)",
+ "name": "evo_einherjar_warlord",
+ "kind": "body",
+ "note": "",
+ "frame_ms": 110,
+ "frames": 5,
  "loop": false,
  "canvas": {
-  "w": 112,
-  "h": 124
+  "w": 170,
+  "h": 169
  },
  "anchor": {
   "kind": "feet",
-  "x": 57,
-  "y": 121
+  "x": 85,
+  "y": 144
  },
+ "speed_note": "frame_ms is at 1x battle speed; divide by 2 or 3 at 2x/3x",
  "clips": [
   {
    "name": "whole",
-   "title": "the whole effect, no sprite",
-   "depth": "both",
+   "depth": "front",
    "loop": false,
    "start_frame": 0,
-   "frames": 14,
+   "frames": 5,
    "frame": {
-    "w": 90,
-    "h": 92
+    "w": 170,
+    "h": 169
    },
    "sheets": [
     {
      "file": "whole.png",
      "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
+     "frames": 5,
+     "columns": 5,
+     "rows": 1
     }
    ],
    "offset": {
-    "x": -54,
-    "y": -102
-   }
-  },
-  {
-   "name": "whole-with-sprite",
-   "title": "the whole effect with the sprite in it",
-   "depth": "both",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 15,
-   "frame": {
-    "w": 106,
-    "h": 118
+    "x": -85,
+    "y": -144
    },
-   "sheets": [
-    {
-     "file": "whole-with-sprite.png",
-     "first_frame": 0,
-     "frames": 15,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -118
-   }
-  },
-  {
-   "name": "front",
-   "title": "everything in front of the sprite",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 14,
-   "frame": {
-    "w": 90,
-    "h": 92
-   },
-   "sheets": [
-    {
-     "file": "front.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -102
-   }
-  },
-  {
-   "name": "part-cross_slash",
-   "title": "the cross slash part",
-   "role": "impact",
-   "part": "cross_slash",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 0,
-   "frames": 14,
-   "frame": {
-    "w": 87,
-    "h": 92
-   },
-   "sheets": [
-    {
-     "file": "part-cross_slash.png",
-     "first_frame": 0,
-     "frames": 14,
-     "columns": 4,
-     "rows": 4
-    }
-   ],
-   "offset": {
-    "x": -54,
-    "y": -102
-   }
-  },
-  {
-   "name": "part-combo_slash",
-   "title": "the combo slash part",
-   "part": "combo_slash",
-   "depth": "front",
-   "loop": false,
-   "start_frame": 4,
-   "frames": 10,
-   "frame": {
-    "w": 86,
-    "h": 86
-   },
-   "sheets": [
-    {
-     "file": "part-combo_slash.png",
-     "first_frame": 0,
-     "frames": 10,
-     "columns": 4,
-     "rows": 3
-    }
-   ],
-   "offset": {
-    "x": -50,
-    "y": -98
-   }
+   "title": "the whole effect, no sprite"
   }
  ]
 }

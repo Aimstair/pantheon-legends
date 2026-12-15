@@ -66,6 +66,7 @@ Rule: a new decision gets a row in GDD §16 (product) or §2 here (technical), t
 | Marketplace: 10 listings for everyone, 2% fee, 10% tax | 1 listing (10 with pass), 5%/30% (3%/20% with pass) | GDD v3.0 |
 | "Units" home coin and a separate Units screen | Units managed in Squad; home coin is the **Bag** (Pets, Inventory, Codex) | 2026-12-13 |
 | Mockup approval covered screens 01–26 | All 41 mockups are the reference (34 is a sample sheet of item-frame styles; style A chosen) | 2026-12-13 |
+| Basic attacks, evolution strikes and area ultimates: PixelLab effect-editor packs (and a script-drawn "v3" redraw, never shipped) | **PixelLab pro sheets**, unique per unit, generated frames only (no scripted scatter), area ultimates = one effect over the enemy line + an impact on every enemy hit; see `art/vfx-pro.md` | 2026-12-15 |
 | System unlocks tied to Story acts (Othrys Act 2, 3, 4, 6–9, Ginnungagap Act 5, Amduat Act 5) | **Summoner levels**; realm content still unlocks by chapter | 2026-12-13 |
 
 ## 4. Still open (owner)
