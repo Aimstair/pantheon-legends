@@ -257,6 +257,11 @@ abstract final class ShowTiming {
   /// Aegis Storm bolts land 0.2 s apart (vfx-list §1.1).
   static const boltStaggerMs = 200.0;
 
+  /// Pro area ultimates (vfx-pro §2): `ult_<id>_hit` starts on the area
+  /// effect's 3rd frame and plays on each enemy one frame (110 ms) apart.
+  static const ultHitStartMs = 220.0;
+  static const ultHitStepMs = 110.0;
+
   /// Damage-number pop: start at 1.4× and settle to 1.0 in 100 ms, before
   /// the rise. Q49 (owner 2026-12-14).
   static const popMs = 100.0;
@@ -306,14 +311,13 @@ const _ultOnCaster = {
   'ult_shield_wall_champion',
   'ult_shield_wall_colossus',
   'ult_trojan_horse',
-  'ult_gorgoneion',
   'ult_hymn_star',
   'ult_prophecy_ragnarok',
-  'ult_einherjar_charge',
-  'ult_book_thoth',
-  'ult_solar_flare',
 };
-const _ultOnEnemyLine = {
+
+/// The 15 pro area ultimates (vfx-pro §2, §3.3): `ult_<id>` once on the
+/// enemy line, then `ult_<id>_hit` on each enemy target, staggered.
+const ultOnEnemyLine = {
   'ult_scythe_ages',
   'ult_primordial_flood',
   'ult_ride_valkyries',
@@ -321,7 +325,19 @@ const _ultOnEnemyLine = {
   'ult_medusa_gaze',
   'ult_four_winds',
   'ult_walls_uruk',
+  'ult_solar_flare',
+  'ult_book_thoth',
+  'ult_gorgoneion',
+  'ult_einherjar_charge',
+  'ult_star_rain',
+  'ult_rime_wrath',
+  'ult_loki_mischief',
+  'ult_thunderstrike',
 };
+
+/// Unit basics that cover a whole row once instead of playing per target
+/// (vfx-pro §3.4).
+const basicOnceOnRow = {'fx_ymir_roar'};
 const _ultStaggered = {'ult_aegis_storm'};
 
 /// Generic projectiles for ranged enemies, by element (vfx-list §3).
@@ -1128,6 +1144,10 @@ class BattleRunner extends ChangeNotifier {
   void _onBasic(Actor a, Attack e, List<Hit> hits) {
     final (pack, element) = _basicOf(a);
     final ranged = pack != null && pack.startsWith('proj_');
+    // vfx-pro §3.1–3.2: a unit's pro attack draws its own impact (ranged on
+    // arrival too); only enemies and bosses add the element hit spark.
+    final unit = a.kind == ActorKind.unit || a.kind == ActorKind.helper;
+    final onceOnRow = pack != null && basicOnceOnRow.contains(pack);
     final targets = [for (final id in e.targets) ?actor(id)];
     final f = fxOf(a);
     final dir = a.side == Side.player ? 1.0 : -1.0;
@@ -1156,10 +1176,12 @@ class BattleRunner extends ChangeNotifier {
     for (final (k, t) in targets.indexed) {
       final mine = [...on(t), if (k == 0) ...strays];
       void contact() {
-        if (!ranged && pack != null) {
+        if (onceOnRow) {
+          if (k == 0) _playOnLine(pack, targets);
+        } else if (pack != null && (unit || !ranged)) {
           _play(pack, t.x, t.y, flipX: a.side == Side.enemy);
         }
-        _play('hit_$element', t.x, t.y);
+        if (!unit) _play('hit_$element', t.x, t.y);
         for (final h in mine) {
           _land(h, pause: true);
           _release(h.target);
@@ -1210,10 +1232,18 @@ class BattleRunner extends ChangeNotifier {
     if (pack == null) return;
     final targets = [for (final id in e.targets) ?actor(id)];
     final enemies = targets.where((t) => t.side != a.side).toList();
-    if (_ultOnCaster.contains(pack) || enemies.isEmpty) {
-      _play(pack, a.x, a.y);
-    } else if (_ultOnEnemyLine.contains(pack)) {
+    if (ultOnEnemyLine.contains(pack) && enemies.isNotEmpty) {
       _playOnLine(pack, enemies);
+      for (final (i, t) in enemies.indexed) {
+        _play(
+          '${pack}_hit',
+          t.x,
+          t.y,
+          delayMs: ShowTiming.ultHitStartMs + i * ShowTiming.ultHitStepMs,
+        );
+      }
+    } else if (_ultOnCaster.contains(pack) || enemies.isEmpty) {
+      _play(pack, a.x, a.y);
     } else {
       for (final (i, t) in enemies.indexed) {
         _play(

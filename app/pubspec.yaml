@@ -3,7 +3,7 @@ description: "Pantheon Legends: Idle RPG"
 publish_to: none
 
 # MAJOR.MINOR.PATCH+BUILD (C8 §3). 0.1 = web hook slice. CI sets BUILD.
-version: 0.1.0+3
+version: 0.1.0+4
 
 environment:
   sdk: ^3.13.0
@@ -99,23 +99,14 @@ flutter:
     - assets/vfx/elite_rally/pack/
     - assets/vfx/elite_venom/
     - assets/vfx/elite_venom/pack/
-    - assets/vfx/evo_bronze_colossus/
     - assets/vfx/evo_bronze_colossus/pack/
-    - assets/vfx/evo_einherjar_warlord/
     - assets/vfx/evo_einherjar_warlord/pack/
-    - assets/vfx/evo_gilgamesh_king/
     - assets/vfx/evo_gilgamesh_king/pack/
-    - assets/vfx/evo_gorgon_slayer/
     - assets/vfx/evo_gorgon_slayer/pack/
-    - assets/vfx/evo_great_sphinx/
     - assets/vfx/evo_great_sphinx/pack/
-    - assets/vfx/evo_heracles_ascended/
     - assets/vfx/evo_heracles_ascended/pack/
-    - assets/vfx/evo_shield_jarl/
     - assets/vfx/evo_shield_jarl/pack/
-    - assets/vfx/evo_spartan_champion/
     - assets/vfx/evo_spartan_champion/pack/
-    - assets/vfx/evo_valkyrie_queen/
     - assets/vfx/evo_valkyrie_queen/pack/
     - assets/vfx/fx_apep_heal/
     - assets/vfx/fx_apep_heal/pack/
@@ -173,7 +164,6 @@ flutter:
     - assets/vfx/fx_water_splash/pack/
     - assets/vfx/fx_wolf_flash/
     - assets/vfx/fx_wolf_flash/pack/
-    - assets/vfx/fx_ymir_roar/
     - assets/vfx/fx_ymir_roar/pack/
     - assets/vfx/hit_abyss/
     - assets/vfx/hit_abyss/pack/
@@ -187,31 +177,18 @@ flutter:
     - assets/vfx/hit_storm/pack/
     - assets/vfx/hit_tide/
     - assets/vfx/hit_tide/pack/
-    - assets/vfx/melee_apep/
     - assets/vfx/melee_apep/pack/
-    - assets/vfx/melee_athena/
     - assets/vfx/melee_athena/pack/
-    - assets/vfx/melee_enkidu/
     - assets/vfx/melee_enkidu/pack/
-    - assets/vfx/melee_gilgamesh/
     - assets/vfx/melee_gilgamesh/pack/
-    - assets/vfx/melee_heracles/
     - assets/vfx/melee_heracles/pack/
-    - assets/vfx/melee_hoplite/
     - assets/vfx/melee_hoplite/pack/
-    - assets/vfx/melee_marduk/
     - assets/vfx/melee_marduk/pack/
-    - assets/vfx/melee_perseus/
     - assets/vfx/melee_perseus/pack/
-    - assets/vfx/melee_shieldmaiden/
     - assets/vfx/melee_shieldmaiden/pack/
-    - assets/vfx/melee_sigurd/
     - assets/vfx/melee_sigurd/pack/
-    - assets/vfx/melee_sphinx/
     - assets/vfx/melee_sphinx/pack/
-    - assets/vfx/melee_thor/
     - assets/vfx/melee_thor/pack/
-    - assets/vfx/melee_valkyrie/
     - assets/vfx/melee_valkyrie/pack/
     - assets/vfx/pet_bennu_embers/
     - assets/vfx/pet_bennu_embers/pack/
@@ -247,34 +224,23 @@ flutter:
     - assets/vfx/proc_sun_barque/pack/
     - assets/vfx/proc_zeus_chain/
     - assets/vfx/proc_zeus_chain/pack/
-    - assets/vfx/proj_anubis_claw/
     - assets/vfx/proj_anubis_claw/pack/
-    - assets/vfx/proj_arrow/
+    - assets/vfx/proj_arrow/pack/
     - assets/vfx/proj_bolt/
     - assets/vfx/proj_bolt/pack/
     - assets/vfx/proj_fireball/
     - assets/vfx/proj_fireball/pack/
     - assets/vfx/proj_glyph_orb/
     - assets/vfx/proj_glyph_orb/pack/
-    - assets/vfx/proj_high_priestess/
     - assets/vfx/proj_high_priestess/pack/
-    - assets/vfx/proj_ishtar_star/
     - assets/vfx/proj_ishtar_star/pack/
-    - assets/vfx/proj_kronos_sand/
     - assets/vfx/proj_kronos_sand/pack/
-    - assets/vfx/proj_loki_dagger/
     - assets/vfx/proj_loki_dagger/pack/
-    - assets/vfx/proj_medjay_captain/
     - assets/vfx/proj_medjay_captain/pack/
-    - assets/vfx/proj_medjay_sun/
     - assets/vfx/proj_medjay_sun/pack/
-    - assets/vfx/proj_oracle_orb/
     - assets/vfx/proj_oracle_orb/pack/
-    - assets/vfx/proj_priestess_drop/
     - assets/vfx/proj_priestess_drop/pack/
-    - assets/vfx/proj_ra_chakram/
     - assets/vfx/proj_ra_chakram/pack/
-    - assets/vfx/proj_setne_page/
     - assets/vfx/proj_setne_page/pack/
     - assets/vfx/proj_shadow_orb/
     - assets/vfx/proj_shadow_orb/pack/
@@ -283,13 +249,10 @@ flutter:
     - assets/vfx/proj_star_arrow/pack/
     - assets/vfx/proj_sun_disc/
     - assets/vfx/proj_sun_disc/pack/
-    - assets/vfx/proj_tiamat_serpent/
     - assets/vfx/proj_tiamat_serpent/pack/
-    - assets/vfx/proj_volva_rune/
     - assets/vfx/proj_volva_rune/pack/
     - assets/vfx/proj_water_orb/
     - assets/vfx/proj_water_orb/pack/
-    - assets/vfx/proj_zeus_bolt/
     - assets/vfx/proj_zeus_bolt/pack/
     - assets/vfx/shiny_sparkle/
     - assets/vfx/shiny_sparkle/pack/
@@ -354,44 +317,44 @@ flutter:
     - assets/vfx/ult_arrow_rain_captain/pack/
     - assets/vfx/ult_arrow_rain_sun/
     - assets/vfx/ult_arrow_rain_sun/pack/
-    - assets/vfx/ult_book_thoth/
     - assets/vfx/ult_book_thoth/pack/
+    - assets/vfx/ult_book_thoth_hit/pack/
     - assets/vfx/ult_bull_wrestle/
     - assets/vfx/ult_bull_wrestle/pack/
     - assets/vfx/ult_club_nemea/
     - assets/vfx/ult_club_nemea/pack/
     - assets/vfx/ult_club_nemea_ascended/
     - assets/vfx/ult_club_nemea_ascended/pack/
-    - assets/vfx/ult_einherjar_charge/
     - assets/vfx/ult_einherjar_charge/pack/
+    - assets/vfx/ult_einherjar_charge_hit/pack/
     - assets/vfx/ult_fall_humbaba/
     - assets/vfx/ult_fall_humbaba/pack/
-    - assets/vfx/ult_four_winds/
     - assets/vfx/ult_four_winds/pack/
-    - assets/vfx/ult_gorgoneion/
+    - assets/vfx/ult_four_winds_hit/pack/
     - assets/vfx/ult_gorgoneion/pack/
+    - assets/vfx/ult_gorgoneion_hit/pack/
     - assets/vfx/ult_gram/
     - assets/vfx/ult_gram/pack/
     - assets/vfx/ult_hymn_star/
     - assets/vfx/ult_hymn_star/pack/
     - assets/vfx/ult_judgment/
     - assets/vfx/ult_judgment/pack/
-    - assets/vfx/ult_loki_mischief/
     - assets/vfx/ult_loki_mischief/pack/
-    - assets/vfx/ult_medusa_gaze/
+    - assets/vfx/ult_loki_mischief_hit/pack/
     - assets/vfx/ult_medusa_gaze/pack/
-    - assets/vfx/ult_primordial_flood/
+    - assets/vfx/ult_medusa_gaze_hit/pack/
     - assets/vfx/ult_primordial_flood/pack/
+    - assets/vfx/ult_primordial_flood_hit/pack/
     - assets/vfx/ult_prophecy_ragnarok/
     - assets/vfx/ult_prophecy_ragnarok/pack/
-    - assets/vfx/ult_ride_valkyries/
     - assets/vfx/ult_ride_valkyries/pack/
-    - assets/vfx/ult_ride_valkyries_queen/
+    - assets/vfx/ult_ride_valkyries_hit/pack/
     - assets/vfx/ult_ride_valkyries_queen/pack/
-    - assets/vfx/ult_rime_wrath/
+    - assets/vfx/ult_ride_valkyries_queen_hit/pack/
     - assets/vfx/ult_rime_wrath/pack/
-    - assets/vfx/ult_scythe_ages/
+    - assets/vfx/ult_rime_wrath_hit/pack/
     - assets/vfx/ult_scythe_ages/pack/
+    - assets/vfx/ult_scythe_ages_hit/pack/
     - assets/vfx/ult_shield_charge/
     - assets/vfx/ult_shield_charge/pack/
     - assets/vfx/ult_shield_wall/
@@ -400,22 +363,22 @@ flutter:
     - assets/vfx/ult_shield_wall_champion/pack/
     - assets/vfx/ult_shield_wall_colossus/
     - assets/vfx/ult_shield_wall_colossus/pack/
-    - assets/vfx/ult_solar_flare/
     - assets/vfx/ult_solar_flare/pack/
+    - assets/vfx/ult_solar_flare_hit/pack/
     - assets/vfx/ult_sphinx_riddle/
     - assets/vfx/ult_sphinx_riddle/pack/
     - assets/vfx/ult_sphinx_riddle_great/
     - assets/vfx/ult_sphinx_riddle_great/pack/
-    - assets/vfx/ult_star_rain/
     - assets/vfx/ult_star_rain/pack/
+    - assets/vfx/ult_star_rain_hit/pack/
     - assets/vfx/ult_swallow_light/
     - assets/vfx/ult_swallow_light/pack/
-    - assets/vfx/ult_thunderstrike/
     - assets/vfx/ult_thunderstrike/pack/
+    - assets/vfx/ult_thunderstrike_hit/pack/
     - assets/vfx/ult_trojan_horse/
     - assets/vfx/ult_trojan_horse/pack/
-    - assets/vfx/ult_walls_uruk/
     - assets/vfx/ult_walls_uruk/pack/
+    - assets/vfx/ult_walls_uruk_hit/pack/
     - assets/vfx/ult_wings_hermes/
     - assets/vfx/ult_wings_hermes/pack/
     # END sync_assets

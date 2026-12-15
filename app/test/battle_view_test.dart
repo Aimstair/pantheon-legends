@@ -675,15 +675,15 @@ void main() {
       }
     });
 
-    test('a single-frame projectile (proj_arrow) parses with its anchor', () {
+    test('a pro projectile (proj_arrow) flies 2 frames and lands its own '
+        'impact at the feet (vfx-pro §2)', () {
       final j = jsonDecode(
-        File('assets/vfx/proj_arrow/proj_arrow.json').readAsStringSync(),
+        File('assets/vfx/proj_arrow/pack/manifest.json').readAsStringSync(),
       ) as Map<String, dynamic>;
-      final p = VfxPack.parse('proj_arrow', 'vfx/proj_arrow', j);
-      final clip = p.projectile!;
-      expect(clip.frames, 1);
-      expect(clip.offsetX, -(j['anchor']['x'] as num));
-      expect(clip.offsetY, -(j['anchor']['y'] as num));
+      final p = VfxPack.parse('proj_arrow', 'vfx/proj_arrow/pack', j);
+      expect(p.clips['part-projectile']!.frames, 2);
+      expect(p.whole, isNotNull);
+      expect(j['anchor']['kind'], 'feet');
     });
   });
 }

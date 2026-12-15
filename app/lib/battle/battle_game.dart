@@ -302,12 +302,33 @@ class BattleGame extends Game {
           (a) => r.shownAlive(a) || r.dying.containsKey(a.id),
         ),
       ]..sort((a, b) => a.y.compareTo(b.y));
-      // Effect layers (style §5.2): behind the fighters, then over them.
-      _drawVfx(canvas, r, over: false, ds: ds);
-      for (final a in actors) {
-        _drawActor(canvas, r, a, dim > 0 && !lit.contains(a.id) ? dim : 0, ds);
+      // Effect layers (style §5.2), depth-sorted with the fighters (owner
+      // 2026-12-15): an effect's `behind` clip sits just under the fighters
+      // on its feet line and its `front` clip just over them, so fighters
+      // standing in front still cover it. Flights stay over everything.
+      for (final (_, draw) in depthOrder(
+        actors: [
+          for (final a in actors)
+            (
+              a.y,
+              () => _drawActor(
+                canvas,
+                r,
+                a,
+                dim > 0 && !lit.contains(a.id) ? dim : 0,
+                ds,
+              ),
+            ),
+        ],
+        effects: [
+          for (final v in [...r.vfx])
+            if (!v.isFlight) (v.y, v),
+        ],
+        drawEffect: (v, over) => _drawVfxOne(canvas, r, v, over: over),
+      )) {
+        draw();
       }
-      _drawVfx(canvas, r, over: true, ds: ds);
+      _drawVfx(canvas, r, over: true, ds: ds, flightsOnly: true);
       for (final a in actors) {
         if (a.alive) _drawIcons(canvas, r, a);
       }
@@ -661,16 +682,40 @@ class BattleGame extends Game {
   /// One effect layer: [over] false draws each pack's `behind` clip under
   /// the fighters; true draws `front` (or `whole`) and flights over them
   /// (style §5.2, packs' behind / front clips).
+  /// Draw order for one frame: fighters by feet y, each effect's behind
+  /// clip half a pixel above its feet line (under a fighter standing on
+  /// it) and its front clip half a pixel below (over that fighter, under
+  /// anyone further forward). Stable for ties.
+  static List<(double, void Function())> depthOrder({
+    required List<(double, void Function())> actors,
+    required List<(double, VfxInstance)> effects,
+    required void Function(VfxInstance v, bool over) drawEffect,
+  }) {
+    final list = <(double, int, void Function())>[
+      for (final (i, (y, f)) in actors.indexed) (y, i, f),
+      for (final (i, (y, v)) in effects.indexed) ...[
+        (y - 0.5, actors.length + 2 * i, () => drawEffect(v, false)),
+        (y + 0.5, actors.length + 2 * i + 1, () => drawEffect(v, true)),
+      ],
+    ]..sort((a, b) {
+        final c = a.$1.compareTo(b.$1);
+        return c != 0 ? c : a.$2.compareTo(b.$2);
+      });
+    return [for (final (y, _, f) in list) (y, f)];
+  }
+
   void _drawVfx(
     Canvas canvas,
     BattleRunner r, {
     required bool over,
     required DisplaySettings ds,
+    bool flightsOnly = false,
   }) {
-    for (final v in r.vfx) {
+    for (final v in [...r.vfx]) {
       if (v.delayMs > 0) continue;
       final pack = vfxLib.pack(v.packId);
       if (pack == null) continue;
+      if (flightsOnly && !v.isFlight) continue;
       if (v.isFlight) {
         if (!over) continue;
         final clip = pack.projectile;
@@ -713,23 +758,36 @@ class BattleGame extends Game {
         );
         continue;
       }
-      final looping = v.loopWhile != null;
-      final clip = over ? pack.over : pack.behind;
-      if (over && clip == null) {
-        r.finished(v);
-        continue;
-      }
-      if (clip == null || (!over && pack.over == pack.whole)) continue;
-      final int? f = looping
-          ? (v.ageMs ~/ math.max(1, clip.frameMs)) % math.max(1, clip.frames)
-          : clip.layerFrame(v.ageMs);
-      if (over && !looping && v.ageMs >= pack.endMs) {
-        r.finished(v);
-        continue;
-      }
-      if (f == null) continue;
-      vfxLib.draw(canvas, clip, f, v.x, v.y, paint: _px, flipX: v.flipX);
+      _drawVfxOne(canvas, r, v, over: over);
     }
+  }
+
+  /// One placed (non-flight) effect's [over] or behind clip.
+  void _drawVfxOne(
+    Canvas canvas,
+    BattleRunner r,
+    VfxInstance v, {
+    required bool over,
+  }) {
+    if (v.delayMs > 0) return;
+    final pack = vfxLib.pack(v.packId);
+    if (pack == null) return;
+    final looping = v.loopWhile != null;
+    final clip = over ? pack.over : pack.behind;
+    if (over && clip == null) {
+      r.finished(v);
+      return;
+    }
+    if (clip == null || (!over && pack.over == pack.whole)) return;
+    final int? f = looping
+        ? (v.ageMs ~/ math.max(1, clip.frameMs)) % math.max(1, clip.frames)
+        : clip.layerFrame(v.ageMs);
+    if (over && !looping && v.ageMs >= pack.endMs) {
+      r.finished(v);
+      return;
+    }
+    if (f == null) return;
+    vfxLib.draw(canvas, clip, f, v.x, v.y, paint: _px, flipX: v.flipX);
   }
 
   /// "the spotlight fades over 0.6 s" (style §5.1, Ultimate).
