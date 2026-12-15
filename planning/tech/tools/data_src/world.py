@@ -37,7 +37,54 @@ SPECIAL_ENEMIES = {  # spawned by bosses
 # the balance tooling fits them.
 CHAPTER_TWEAK = {1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0}
 
-BOSS_TEMPLATE = {"hp_x_grunt": 25, "atk_x_grunt": 3, "def_x_grunt": 2, "spd": 80, "act10_hp_mult": 1.5}   # §11.5
+# Attack speed spread (owner Q57, 2026-12-14): each enemy type and each boss gets its own SPD
+# against its archetype / boss template, traded against ATK so damage per second stays the
+# same: stat_tweak = {"spd": t, "atk": 1 / (1 + t) - 1}. No two types of one archetype share
+# an SPD, and no two bosses do.
+ENEMY_SPEED = {   # SPD tweak vs the archetype (grunt 90, ranged 100, skirmisher 120, brute 70)
+    # grunt
+    "minotaur": 0.10,            # 99: charging bull
+    "draugr": -0.10,             # 81: plodding dead
+    "mummy": -0.20,              # 72: slowest grunt, heaviest blows
+    "galla": 0.20,               # 108: demon, quickest grunt
+    "chaos_monster": 0.0,        # 90: Tiamat's spawn keeps the template
+    # ranged
+    "satyr_piper": 0.10,         # 110: quick tunes
+    "frost_giant_hurler": -0.20, # 80: big, slow boulders
+    "serpent_priest": -0.05,     # 95
+    "scorpion_archer": 0.15,     # 115: fastest ranged
+    # skirmisher
+    "harpy": 0.10,               # 132
+    "frost_wolf": 0.05,          # 126
+    "scarab_swarm": 0.15,        # 138: fastest enemy
+    "anzu": -0.10,               # 108: big storm bird
+    # brute
+    "cyclops": -0.10,            # 63
+    "troll": 0.10,               # 77
+    "jackal_guard": 0.20,        # 84: quickest brute
+    "mushhushshu_enemy": 0.0,    # 70
+    "titan_elite": -0.20,        # 56: the slowest, hardest hits
+}
+BOSS_SPEED = {    # SPD tweak vs the boss template (80)
+    "medusa": 0.10,        # 88
+    "kronos_boss": -0.10,  # 72
+    "fenrir": 0.25,        # 100: the wolf is the fastest story boss
+    "ymir_boss": -0.20,    # 64: the slowest boss
+    "sobek": 0.05,         # 84
+    "apep_boss": 0.15,     # 92
+    "humbaba": -0.05,      # 76
+    "tiamat_boss": -0.15,  # 68
+    "typhon": 0.20,        # 96
+    "bull_heaven": 0.0,    # 80
+}
+
+
+def speed_tweak(t):
+    """{"spd": t, "atk": compensation} so ATK × SPD stays the same (Q57)."""
+    return {"spd": t, "atk": round(1 / (1 + t) - 1, 4)} if t else {}
+
+
+BOSS_TEMPLATE ={"hp_x_grunt": 25, "atk_x_grunt": 3, "def_x_grunt": 2, "spd": 80, "act10_hp_mult": 1.5}   # §11.5
 
 BOSSES = {  # combat §11.5, strings §9.5/9.6
     "medusa":      {"chapter": 1, "act": 5,  "element": "abyss", "sprite": "boss_medusa", "mechanics": [

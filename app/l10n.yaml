@@ -1,0 +1,8 @@
+# Flutter gen-l10n. The ARB is generated from planning/design/strings.md:
+#   python planning/tech/tools/build_strings.py && dart run tools/strings_to_arb.dart
+arb-dir: assets/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+output-dir: lib/core/l10n/gen
+nullable-getter: false

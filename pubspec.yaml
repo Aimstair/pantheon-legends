@@ -1,0 +1,14 @@
+name: pantheon_legends_workspace
+description: Pantheon Legends Idle RPG, Dart pub workspace root (C1 §3).
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+
+workspace:
+  - packages/pl_content
+  - packages/pl_sim
+  - packages/pl_econ
+  - packages/pl_protocol
+  - tools
+  - app

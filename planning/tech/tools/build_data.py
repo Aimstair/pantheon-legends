@@ -100,6 +100,7 @@ def build_units():
             cost["event"] = base.get("event")
         evolutions.append({"line": line, "from": frm, "to": to, "to_tier": tier, "cost": cost,
                            "requires": C.EVOLUTION_REQUIREMENTS, "vfx": evo_vfx})
+    C.apply_speed_spread(units)   # owner Q57: every form its own SPD, ATK and Energy gain compensated
     # sort: pantheon, tier, id
     order = {"greek": 0, "norse": 1, "egyptian": 2, "mesopotamian": 3}
     ulist = sorted(units.values(), key=lambda x: (order[x["pantheon"]], x["tier"], x["id"]))
@@ -124,17 +125,18 @@ def main():
     for c, row in W.CHAPTER_ENEMIES.items():
         for arch, (eid, el) in row.items():
             e = {"id": eid, "name_key": f"enemy.{eid}.name", "chapter": c, "archetype": arch, "element": el,
-                 "sprite": f"enemies/enemy_{eid}.png", "tweak": W.CHAPTER_TWEAK[c]}
+                 "sprite": f"enemies/enemy_{eid}.png", "tweak": W.CHAPTER_TWEAK[c], "stat_tweak": W.speed_tweak(W.ENEMY_SPEED[eid])}
             e.update(W.ENEMY_EXTRA.get(eid, {}))
             enemies.append(e)
     for eid, v in W.SPECIAL_ENEMIES.items():
-        enemies.append(dict(id=eid, name_key=f"enemy.{eid}.name", chapter=None, tweak=1.0,
+        enemies.append(dict(id=eid, name_key=f"enemy.{eid}.name", chapter=None, tweak=1.0, stat_tweak=W.speed_tweak(W.ENEMY_SPEED[eid]),
                             **{k: (f"enemies/{v2}.png" if k == "sprite" else v2) for k, v2 in v.items()}))
     write("enemies", {"archetypes": W.ARCHETYPES, "elite": W.ELITE, "elite_skills": W.ELITE_SKILLS, "enemies": enemies,
                       "chapter_tweak": {str(k): v for k, v in W.CHAPTER_TWEAK.items()}}, "combat §11.2–§11.4")
-    bosses = [dict(id=k, name_key=f"enemy.{k}.name", kind="story", **{kk: (f"bosses/{vv}.png" if kk == "sprite" else vv) for kk, vv in v.items()})
+    assert set(W.BOSS_SPEED) == set(W.BOSSES) | set(W.RAID_BOSSES) and set(W.ENEMY_SPEED) == {e["id"] for e in enemies}
+    bosses = [dict(id=k, name_key=f"enemy.{k}.name", kind="story", stat_tweak=W.speed_tweak(W.BOSS_SPEED[k]), **{kk: (f"bosses/{vv}.png" if kk == "sprite" else vv) for kk, vv in v.items()})
               for k, v in W.BOSSES.items()]
-    bosses += [dict(id=k, name_key=f"enemy.{k}.name", kind="raid", **{kk: (f"bosses/{vv}.png" if kk == "sprite" else vv) for kk, vv in v.items()})
+    bosses += [dict(id=k, name_key=f"enemy.{k}.name", kind="raid", stat_tweak=W.speed_tweak(W.BOSS_SPEED[k]), **{kk: (f"bosses/{vv}.png" if kk == "sprite" else vv) for kk, vv in v.items()})
                for k, v in W.RAID_BOSSES.items()]
     write("bosses", {"template": W.BOSS_TEMPLATE, "bosses": bosses}, "combat §11.5")
 

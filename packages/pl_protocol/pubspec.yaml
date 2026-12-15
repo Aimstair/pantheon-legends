@@ -1,0 +1,11 @@
+name: pl_protocol
+description: Shared request and response types for the server API (C1 §3). Pure Dart.
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+
+resolution: workspace
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.31.1

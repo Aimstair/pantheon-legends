@@ -1,0 +1,13 @@
+# Pure-Dart packages and tools. The app has its own (flutter_lints).
+include: package:lints/recommended.yaml
+
+analyzer:
+  exclude:
+    - planning/**
+    - app/**
+    - functions/**
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  language:
+    strict-casts: true
+    strict-raw-types: true

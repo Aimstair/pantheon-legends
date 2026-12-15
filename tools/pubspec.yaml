@@ -1,0 +1,14 @@
+name: pl_tools
+description: Data validation, asset sync and strings to ARB tools (C1 §9, C7 §2).
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+
+resolution: workspace
+dependencies:
+  json_schema: ^5.2.2
+  path: ^1.9.1
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.31.1

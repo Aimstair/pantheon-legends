@@ -12,3 +12,24 @@ GoogleService-Info.plist
 service-account*.json
 .env
 node_modules/
+
+# FVM: the SDK symlink is per machine; .fvmrc is committed (C8 §3)
+.fvm/
+
+# Copied or generated from planning/ (dart run tools/sync_assets.dart,
+# tools/strings_to_arb.dart, flutter gen-l10n); CI rebuilds them
+/app/assets/data/
+/app/assets/audio/
+/app/assets/backgrounds/
+/app/assets/bosses/
+/app/assets/brand/
+/app/assets/enemies/
+/app/assets/fonts/
+/app/assets/icons/
+/app/assets/pets/
+/app/assets/ui/
+/app/assets/units/
+/app/assets/vfx/
+/app/assets/l10n/
+/app/lib/core/l10n/gen/
+/app/lib/core/assets/assets_manifest.g.dart

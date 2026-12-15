@@ -30,11 +30,28 @@
      "id",
      "archetype",
      "element",
-     "sprite"
+     "sprite",
+     "stat_tweak"
     ],
     "properties": {
      "element": {
       "$ref": "#/$defs/element"
+     },
+     "stat_tweak": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "spd": {
+        "type": "number",
+        "minimum": -0.3,
+        "maximum": 0.3
+       },
+       "atk": {
+        "type": "number",
+        "minimum": -0.3,
+        "maximum": 0.3
+       }
+      }
      }
     }
    }

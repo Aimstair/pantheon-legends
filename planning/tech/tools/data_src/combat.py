@@ -25,7 +25,7 @@ COMBAT = {
         "support":  {"hp": 800,  "atk": 70,  "def": 50, "spd": 100, "crit": 0.05, "crit_dmg": 1.50, "energy_gain": 1.10},
     },
     "hybrid_blend": {"primary": 0.6, "secondary": 0.4},          # §2.1
-    "tweak_limit": 0.15,                                          # §2.1, per stat
+    "tweak_limit": 0.15,                                          # §2.1, per stat (SPD, ATK, Energy gain: see SPEED, Q57)
     "tiers": {                                                    # §2.2
         "1": {"name_key": "unit.tier.t1",    "mult": 0.8, "level_cap": 30},
         "2": {"name_key": "unit.tier.t2",    "mult": 1.0, "level_cap": 40},
@@ -40,7 +40,7 @@ COMBAT = {
     "shiny_mult": 0.20,                                           # §2.3 / GDD §5.6
     "caps": {"crit": 1.00, "dodge": 0.40, "damage_reduction": 0.75},   # §2.3
     "attack_interval_base_s": 1.6,                                # §3.1 interval = base × 100 / SPD
-    "first_attack_jitter_s": [0.0, 0.4],                          # §3.1
+    "first_attack_jitter_s": [0.0, 1.6],                          # §3.1 was 0–0.4 s; one base interval (owner Q57, 2026-12-14)
     "mitigation": {"def_ratio_k": 2.5, "min": 0.20},              # §3.2
     "element_mult": {"advantage": 1.25, "disadvantage": 0.85, "neutral": 1.0},
     "element_crit_bonus": 0.10,
@@ -244,6 +244,89 @@ unit("volva", "norse", 3, ["support"], "abyss", {"energy_gain": 0.10},
      [skill("volva.seidr", "passive", [dict(type="mark", target="highest_atk")], {"on": "wave_start"}, vfx="st_volva_mark")],
      skill("volva.ult", "ultimate", [energy(25, "ally.all"), debuff("def", 20, 5, "all"), dict(type="silence", target="marked", s=2)], vfx="ult_prophecy_ragnarok"),
      pool="season", season=1)
+
+# ---------------------------------------------------------------- attack speed spread (owner Q57, 2026-12-14)
+# Every unit (all 39 forms) gets its own SPD; no two share one. The builder turns each
+# value into the unit's SPD tweak and compensates in the same tweak:
+#   ATK         × old SPD / new SPD  -> basic-attack damage per second unchanged
+#   Energy gain × old SPD / new SPD  -> Energy per second from basic hits unchanged (§3.4 gives
+#                                       Energy per attack landed), so ultimates come at the same pace
+# "Old SPD" is the role template (60/40 hybrid blend) × (1 + the §9 SPD tweak). Q57 lets these
+# three tweaks go past the §2.1 ±15% cap (to ±SPEED_TWEAK_LIMIT); every other stat keeps ±15%.
+# Zeus (95) and Heracles (102) keep their old SPD so the §2.4 worked example (T-STAT-1) and
+# the hybrid fixture stay as written.
+SPEED_TWEAK_LIMIT = 0.30
+SPEED = {
+    # Greek
+    "hoplite":              (84,  "spear wall: steady, a little slower than the template"),
+    "hoplite_champion":     (81,  "heavier Spartan panoply"),
+    "hoplite_colossus":     (77,  "bronze colossus: slow, heavy blows"),
+    "odysseus":             (116, "quick archer, one of the fastest Supports"),
+    "heracles":             (102, "unchanged (hybrid fixture, §2.1 blend)"),
+    "heracles_ascended":    (105, "the god is a touch quicker than the hero"),
+    "athena":               (89,  "war goddess: the quickest of the God-tier Guardians"),
+    "zeus":                 (95,  "unchanged (T-STAT-1, §2.4)"),
+    "kronos":               (85,  "the Titan of time takes his time: slow, heavy sand"),
+    # Norse
+    "shieldmaiden":         (91,  "light shield: the fastest pure Guardian"),
+    "shieldmaiden_jarl":    (87,  "jarl's heavier kit"),
+    "shieldmaiden_warlord": (79,  "einherjar warlord: slow, crushing"),
+    "sigurd":               (124, "dragon-slayer's quick sword"),
+    "valkyrie":             (118, "rider: fast for a Support"),
+    "valkyrie_queen":       (122, "the queen rides faster"),
+    "thor":                 (112, "big hammer: the slowest God Striker, hardest hits"),
+    "loki":                 (110, "trickster: the fastest Mystic"),
+    "ymir":                 (70,  "frost giant: the slowest unit, the hardest single blows"),
+    # Egyptian
+    "medjay":               (130, "desert archer: fast, light arrows"),
+    "medjay_captain":       (134, "captain looses faster"),
+    "medjay_sunblessed":    (138, "sun-blessed volleys"),
+    "setne":                (97,  "scholar reading from the book"),
+    "sphinx":               (75,  "the sphinx waits, then strikes"),
+    "sphinx_great":         (72,  "the Great Sphinx: slower still"),
+    "anubis":               (92,  "the judge weighs each blow"),
+    "ra":                   (90,  "the sun barque moves slowly"),
+    "apep":                 (127, "striking serpent"),
+    # Mesopotamian
+    "priestess":            (98,  "temple rites"),
+    "priestess_high":       (96,  "longer hymns"),
+    "priestess_oracle":     (94,  "the oracle's slow, heavy orb"),
+    "enkidu":               (99,  "wild man, quicker than a Guardian"),
+    "gilgamesh":            (117, "the hero-king's sword"),
+    "gilgamesh_king":       (114, "the king's greater blade, a little slower"),
+    "ishtar":               (106, "the morning star: a quick Mystic"),
+    "marduk":               (93,  "storm lord holding the line"),
+    "tiamat":               (83,  "the primordial sea: slow, vast"),
+    # Event and season
+    "perseus":              (132, "winged sandals"),
+    "perseus_slayer":       (140, "Gorgon slayer: the fastest unit, the lightest hits"),
+    "volva":                (101, "seeress chanting runes"),
+}
+
+
+def apply_speed_spread(units):
+    """Q57: rewrite each unit's spd/atk/energy_gain tweaks from SPEED (see above)."""
+    roles = COMBAT["roles"]
+    blend = COMBAT["hybrid_blend"]
+    assert set(SPEED) == set(units), f"SPEED must list every unit: {sorted(set(units) ^ set(SPEED))}"
+    assert len({v[0] for v in SPEED.values()}) == len(SPEED), "two units share an SPD"
+    for uid, u in units.items():
+        r = u["roles"]
+        tpl = (lambda s: roles[r[0]][s] if len(r) == 1 else roles[r[0]][s] * blend["primary"] + roles[r[1]][s] * blend["secondary"])
+        tw = u["tweak"]
+        old_spd = tpl("spd") * (1 + tw.get("spd", 0))
+        new_spd = SPEED[uid][0]
+        k = old_spd / new_spd
+        new = dict(tw)
+        new["spd"] = round(new_spd / tpl("spd") - 1, 6)
+        new["atk"] = round((1 + tw.get("atk", 0)) * k - 1, 4)
+        new["energy_gain"] = round((1 + tw.get("energy_gain", 0)) * k - 1, 4)
+        for s in ("spd", "atk", "energy_gain"):
+            if abs(new[s]) < 1e-9:
+                new.pop(s)
+            assert abs(new.get(s, 0)) <= SPEED_TWEAK_LIMIT, f"{uid}: {s} tweak {new.get(s)} past the Q57 limit"
+        u["tweak"] = new
+
 
 # Tiamat's minion (§9.4), not collectible
 MINIONS = {

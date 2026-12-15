@@ -1,0 +1,96 @@
+# C8 §5: every push and PR. Format, analyze, data and strings checks, tests.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---------------------------------------------------------------- planning tools (source of truth)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Planning tools
+        run: |
+          pip install jsonschema pillow
+          python planning/tech/tools/validate_data.py
+          python planning/tech/tools/build_strings.py
+          # build_strings.py rewrites data/strings.json: the committed copy must be current.
+          git diff --exit-code -- planning/data/strings.json
+
+      # ---------------------------------------------------------------- Flutter pinned by .fvmrc (C8 §3)
+      - name: Read Flutter version from .fvmrc
+        id: fvm
+        run: echo "version=$(jq -r .flutter .fvmrc)" >> "$GITHUB_OUTPUT"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ steps.fvm.outputs.version }}
+          channel: stable
+          cache: true
+      - name: Resolve the workspace
+        run: flutter pub get
+
+      # ---------------------------------------------------------------- generated models (committed)
+      - name: Generated models are current (freezed, json_serializable)
+        run: |
+          (cd packages/pl_content && dart run build_runner build)
+          git diff --exit-code -- packages
+
+      # ---------------------------------------------------------------- generated inputs (git-ignored)
+      - name: Strings → ARB, sync assets, gen-l10n
+        run: |
+          dart run tools/strings_to_arb.dart
+          dart run tools/sync_assets.dart
+          # The pubspec asset list is committed: it must match the sync.
+          git diff --exit-code -- app/pubspec.yaml
+          (cd app && flutter gen-l10n)
+
+      # ---------------------------------------------------------------- format and analyze
+      - name: Format
+        run: git ls-files -z '*.dart' ':!:*.g.dart' ':!:*.freezed.dart' | xargs -0 dart format --output=none --set-exit-if-changed
+      - name: Analyze (pure Dart)
+        run: dart analyze --fatal-infos packages tools
+      - name: Analyze (app)
+        run: (cd app && flutter analyze)
+
+      # ---------------------------------------------------------------- data (T-DATA-1…6)
+      - name: Validate data
+        run: dart run tools/validate_data.dart
+
+      # ---------------------------------------------------------------- tests
+      - name: Dart tests (tools and packages)
+        run: |
+          for dir in tools packages/*/; do
+            if [ -d "$dir/test" ]; then
+              echo "::group::dart test $dir"
+              (cd "$dir" && dart test)
+              echo "::endgroup::"
+            fi
+          done
+      - name: Determinism on web (dart2js vs VM, C7 §3)
+        run: (cd packages/pl_sim && dart test -p chrome test/determinism)
+      - name: Flutter tests (app)
+        run: (cd app && flutter test)
+
+      # ---------------------------------------------------------------- server (from M6)
+      - uses: actions/setup-node@v4
+        if: hashFiles('functions/package.json') != ''
+        with:
+          node-version: '22'
+      - name: Functions (lint, Jest with emulators)
+        if: hashFiles('functions/package.json') != ''
+        run: |
+          cd functions
+          npm ci
+          npm run lint
+          npm test

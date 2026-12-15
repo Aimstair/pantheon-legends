@@ -14,6 +14,10 @@
    "id": "medusa",
    "name_key": "enemy.medusa.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": 0.1,
+    "atk": -0.0909
+   },
    "chapter": 1,
    "act": 5,
    "element": "abyss",
@@ -39,6 +43,10 @@
    "id": "kronos_boss",
    "name_key": "enemy.kronos_boss.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": -0.1,
+    "atk": 0.1111
+   },
    "chapter": 1,
    "act": 10,
    "element": "abyss",
@@ -79,6 +87,10 @@
    "id": "fenrir",
    "name_key": "enemy.fenrir.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": 0.25,
+    "atk": -0.2
+   },
    "chapter": 2,
    "act": 5,
    "element": "storm",
@@ -112,6 +124,10 @@
    "id": "ymir_boss",
    "name_key": "enemy.ymir_boss.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": -0.2,
+    "atk": 0.25
+   },
    "chapter": 2,
    "act": 10,
    "element": "tide",
@@ -155,6 +171,10 @@
    "id": "sobek",
    "name_key": "enemy.sobek.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": 0.05,
+    "atk": -0.0476
+   },
    "chapter": 3,
    "act": 5,
    "element": "tide",
@@ -186,6 +206,10 @@
    "id": "apep_boss",
    "name_key": "enemy.apep_boss.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": 0.15,
+    "atk": -0.1304
+   },
    "chapter": 3,
    "act": 10,
    "element": "abyss",
@@ -214,6 +238,10 @@
    "id": "humbaba",
    "name_key": "enemy.humbaba.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": -0.05,
+    "atk": 0.0526
+   },
    "chapter": 4,
    "act": 5,
    "element": "flame",
@@ -246,6 +274,10 @@
    "id": "tiamat_boss",
    "name_key": "enemy.tiamat_boss.name",
    "kind": "story",
+   "stat_tweak": {
+    "spd": -0.15,
+    "atk": 0.1765
+   },
    "chapter": 4,
    "act": 10,
    "element": "abyss",
@@ -286,6 +318,10 @@
    "id": "typhon",
    "name_key": "enemy.typhon.name",
    "kind": "raid",
+   "stat_tweak": {
+    "spd": 0.2,
+    "atk": -0.1667
+   },
    "raid": "raid_1",
    "element": "storm",
    "d": 80,
@@ -317,6 +353,7 @@
    "id": "bull_heaven",
    "name_key": "enemy.bull_heaven.name",
    "kind": "raid",
+   "stat_tweak": {},
    "raid": "raid_2",
    "element": "divine",
    "d": 160,

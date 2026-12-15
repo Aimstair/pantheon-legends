@@ -27,7 +27,8 @@
      "kind",
      "element",
      "sprite",
-     "mechanics"
+     "mechanics",
+     "stat_tweak"
     ],
     "properties": {
      "kind": {
@@ -35,6 +36,22 @@
        "story",
        "raid"
       ]
+     },
+     "stat_tweak": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "spd": {
+        "type": "number",
+        "minimum": -0.3,
+        "maximum": 0.3
+       },
+       "atk": {
+        "type": "number",
+        "minimum": -0.3,
+        "maximum": 0.3
+       }
+      }
      },
      "mechanics": {
       "type": "array",

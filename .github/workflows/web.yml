@@ -1,0 +1,57 @@
+# C8 §6: tag web-* builds the Stage 0 web hook slice (GDD §15) and keeps an
+# itch.io zip as the run's artifact. Local-only save (C4 §3): no Firebase,
+# ads or purchases. Uploading to itch.io is done by hand by the owner.
+name: web
+
+on:
+  push:
+    tags: ['web-*']
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read Flutter version from .fvmrc
+        id: fvm
+        run: echo "version=$(jq -r .flutter .fvmrc)" >> "$GITHUB_OUTPUT"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ steps.fvm.outputs.version }}
+          channel: stable
+          cache: true
+      - name: Resolve the workspace
+        run: flutter pub get
+
+      - name: Strings → ARB, sync assets, gen-l10n
+        run: |
+          dart run tools/strings_to_arb.dart
+          dart run tools/sync_assets.dart
+          (cd app && flutter gen-l10n)
+
+      - name: Tests (app)
+        run: (cd app && flutter test)
+
+      - name: Build web release
+        run: |
+          VERSION="${GITHUB_REF_NAME#web-}"
+          (cd app && flutter build web --release \
+            --dart-define=PL_VERSION="$VERSION")
+
+      # itch.io serves the game from a subfolder: the zip has index.html at
+      # its root and relative paths (Flutter's default base href "/" is
+      # replaced with "./").
+      - name: Zip for itch.io
+        run: |
+          cd app/build/web
+          sed -i 's|<base href="/">|<base href="./">|' index.html
+          zip -qr "$GITHUB_WORKSPACE/pantheon-legends-web-${GITHUB_REF_NAME}.zip" .
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pantheon-legends-web-${{ github.ref_name }}
+          path: pantheon-legends-web-*.zip
+          retention-days: 30

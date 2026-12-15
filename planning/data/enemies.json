@@ -102,7 +102,11 @@
    "archetype": "grunt",
    "element": "storm",
    "sprite": "enemies/enemy_minotaur.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.1,
+    "atk": -0.0909
+   }
   },
   {
    "id": "satyr_piper",
@@ -111,7 +115,11 @@
    "archetype": "ranged",
    "element": "flame",
    "sprite": "enemies/enemy_satyr_piper.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.1,
+    "atk": -0.0909
+   }
   },
   {
    "id": "harpy",
@@ -120,7 +128,11 @@
    "archetype": "skirmisher",
    "element": "storm",
    "sprite": "enemies/enemy_harpy.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.1,
+    "atk": -0.0909
+   }
   },
   {
    "id": "cyclops",
@@ -129,7 +141,11 @@
    "archetype": "brute",
    "element": "flame",
    "sprite": "enemies/enemy_cyclops.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.1,
+    "atk": 0.1111
+   }
   },
   {
    "id": "draugr",
@@ -138,7 +154,11 @@
    "archetype": "grunt",
    "element": "tide",
    "sprite": "enemies/enemy_draugr.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.1,
+    "atk": 0.1111
+   }
   },
   {
    "id": "frost_giant_hurler",
@@ -147,7 +167,11 @@
    "archetype": "ranged",
    "element": "tide",
    "sprite": "enemies/enemy_frost_giant_hurler.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.2,
+    "atk": 0.25
+   }
   },
   {
    "id": "frost_wolf",
@@ -156,7 +180,11 @@
    "archetype": "skirmisher",
    "element": "storm",
    "sprite": "enemies/enemy_frost_wolf.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.05,
+    "atk": -0.0476
+   }
   },
   {
    "id": "troll",
@@ -165,7 +193,11 @@
    "archetype": "brute",
    "element": "storm",
    "sprite": "enemies/enemy_troll.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.1,
+    "atk": -0.0909
+   }
   },
   {
    "id": "mummy",
@@ -174,7 +206,11 @@
    "archetype": "grunt",
    "element": "abyss",
    "sprite": "enemies/enemy_mummy.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.2,
+    "atk": 0.25
+   }
   },
   {
    "id": "serpent_priest",
@@ -184,6 +220,10 @@
    "element": "abyss",
    "sprite": "enemies/enemy_serpent_priest.png",
    "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.05,
+    "atk": 0.0526
+   },
    "basic_effects": [
     {
      "type": "poison",
@@ -200,7 +240,11 @@
    "archetype": "skirmisher",
    "element": "flame",
    "sprite": "enemies/enemy_scarab_swarm.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.15,
+    "atk": -0.1304
+   }
   },
   {
    "id": "jackal_guard",
@@ -209,7 +253,11 @@
    "archetype": "brute",
    "element": "flame",
    "sprite": "enemies/enemy_jackal_guard.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.2,
+    "atk": -0.1667
+   }
   },
   {
    "id": "galla",
@@ -218,7 +266,11 @@
    "archetype": "grunt",
    "element": "abyss",
    "sprite": "enemies/enemy_galla.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.2,
+    "atk": -0.1667
+   }
   },
   {
    "id": "scorpion_archer",
@@ -227,7 +279,11 @@
    "archetype": "ranged",
    "element": "divine",
    "sprite": "enemies/enemy_scorpion_archer.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": 0.15,
+    "atk": -0.1304
+   }
   },
   {
    "id": "anzu",
@@ -236,7 +292,11 @@
    "archetype": "skirmisher",
    "element": "tide",
    "sprite": "enemies/enemy_anzu.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.1,
+    "atk": 0.1111
+   }
   },
   {
    "id": "mushhushshu_enemy",
@@ -245,13 +305,18 @@
    "archetype": "brute",
    "element": "tide",
    "sprite": "enemies/enemy_mushhushshu_enemy.png",
-   "tweak": 1.0
+   "tweak": 1.0,
+   "stat_tweak": {}
   },
   {
    "id": "titan_elite",
    "name_key": "enemy.titan_elite.name",
    "chapter": null,
    "tweak": 1.0,
+   "stat_tweak": {
+    "spd": -0.2,
+    "atk": 0.25
+   },
    "archetype": "brute",
    "element": "abyss",
    "elite": true,
@@ -263,6 +328,7 @@
    "name_key": "enemy.chaos_monster.name",
    "chapter": null,
    "tweak": 1.0,
+   "stat_tweak": {},
    "archetype": "grunt",
    "element": "abyss",
    "sprite": "enemies/enemy_chaos_monster.png"

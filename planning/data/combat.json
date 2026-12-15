@@ -101,7 +101,7 @@
   "attack_interval_base_s": 1.6,
   "first_attack_jitter_s": [
    0.0,
-   0.4
+   1.6
   ],
   "mitigation": {
    "def_ratio_k": 2.5,

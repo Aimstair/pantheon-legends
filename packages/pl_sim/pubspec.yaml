@@ -1,0 +1,19 @@
+name: pl_sim
+description: Deterministic combat engine (C2). Pure Dart.
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+
+resolution: workspace
+
+dependencies:
+  crypto: ^3.0.6
+  meta: ^1.19.0
+  pl_content:
+    path: ../pl_content
+
+dev_dependencies:
+  lints: ^6.1.0
+  stream_channel: ^2.1.4
+  test: ^1.31.1

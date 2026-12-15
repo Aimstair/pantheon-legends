@@ -13,7 +13,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "def": 0.1
+    "def": 0.1,
+    "spd": -0.066667,
+    "atk": 0.0714,
+    "energy_gain": 0.0714
    },
    "pool": "standard",
    "skills": {
@@ -103,7 +106,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "def": 0.1
+    "def": 0.1,
+    "spd": -0.1,
+    "atk": 0.1111,
+    "energy_gain": 0.1111
    },
    "pool": "standard",
    "skills": {
@@ -211,7 +217,9 @@
    ],
    "element": "tide",
    "tweak": {
-    "spd": 0.1
+    "spd": 0.16,
+    "atk": -0.0517,
+    "energy_gain": -0.0517
    },
    "pool": "standard",
    "skills": {
@@ -380,7 +388,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "def": 0.1
+    "def": 0.1,
+    "spd": -0.144444,
+    "atk": 0.1688,
+    "energy_gain": 0.1688
    },
    "pool": "standard",
    "skills": {
@@ -494,7 +505,9 @@
    ],
    "element": "divine",
    "tweak": {
-    "spd": 0.1
+    "spd": 0.2,
+    "atk": -0.0833,
+    "energy_gain": -0.0833
    },
    "pool": "event",
    "skills": {
@@ -583,7 +596,9 @@
    ],
    "element": "divine",
    "tweak": {
-    "atk": 0.1
+    "atk": 0.1124,
+    "spd": -0.011111,
+    "energy_gain": 0.0112
    },
    "pool": "standard",
    "skills": {
@@ -687,7 +702,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "hp": 0.1
+    "hp": 0.1,
+    "spd": 0.029412,
+    "atk": -0.0286,
+    "energy_gain": -0.0286
    },
    "pool": "standard",
    "skills": {
@@ -803,7 +821,9 @@
    ],
    "element": "divine",
    "tweak": {
-    "spd": 0.1
+    "spd": 0.272727,
+    "atk": -0.1357,
+    "energy_gain": -0.1357
    },
    "pool": "event",
    "skills": {
@@ -1013,7 +1033,10 @@
    ],
    "element": "abyss",
    "tweak": {
-    "hp": 0.1
+    "hp": 0.1,
+    "spd": -0.105263,
+    "atk": 0.1176,
+    "energy_gain": 0.1176
    },
    "pool": "standard",
    "skills": {
@@ -1129,7 +1152,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.05
+    "hp": 0.05,
+    "spd": 0.011111,
+    "atk": -0.011,
+    "energy_gain": -0.011
    },
    "pool": "standard",
    "skills": {
@@ -1220,7 +1246,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.05
+    "hp": 0.05,
+    "spd": -0.033333,
+    "atk": 0.0345,
+    "energy_gain": 0.0345
    },
    "pool": "standard",
    "skills": {
@@ -1327,7 +1356,9 @@
    ],
    "element": "storm",
    "tweak": {
-    "atk": 0.05
+    "atk": -0.0685,
+    "spd": 0.127273,
+    "energy_gain": -0.1129
    },
    "pool": "standard",
    "skills": {
@@ -1403,7 +1434,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.05
+    "hp": 0.05,
+    "spd": -0.122222,
+    "atk": 0.1392,
+    "energy_gain": 0.1392
    },
    "pool": "standard",
    "skills": {
@@ -1511,7 +1545,9 @@
    ],
    "element": "divine",
    "tweak": {
-    "spd": 0.1
+    "spd": 0.134615,
+    "atk": -0.0305,
+    "energy_gain": -0.0305
    },
    "pool": "standard",
    "skills": {
@@ -1593,7 +1629,9 @@
    ],
    "element": "abyss",
    "tweak": {
-    "energy_gain": 0.1
+    "energy_gain": 0.0891,
+    "spd": 0.01,
+    "atk": -0.0099
    },
    "pool": "season",
    "skills": {
@@ -1681,7 +1719,9 @@
    ],
    "element": "flame",
    "tweak": {
-    "spd": 0.1
+    "spd": 0.157895,
+    "atk": -0.05,
+    "energy_gain": -0.05
    },
    "pool": "standard",
    "skills": {
@@ -1796,7 +1836,9 @@
    ],
    "element": "storm",
    "tweak": {
-    "atk": 0.1
+    "atk": 0.0804,
+    "spd": 0.018182,
+    "energy_gain": -0.0179
    },
    "pool": "standard",
    "skills": {
@@ -1903,7 +1945,9 @@
    ],
    "element": "divine",
    "tweak": {
-    "spd": 0.1
+    "spd": 0.173077,
+    "atk": -0.0623,
+    "energy_gain": -0.0623
    },
    "pool": "standard",
    "skills": {
@@ -2009,7 +2053,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.15
+    "hp": 0.15,
+    "spd": -0.222222,
+    "atk": 0.2857,
+    "energy_gain": 0.2857
    },
    "pool": "standard",
    "skills": {
@@ -2124,7 +2171,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "crit_points": 0.05
+    "crit_points": 0.05,
+    "spd": 0.181818,
+    "atk": -0.1538,
+    "energy_gain": -0.1538
    },
    "pool": "standard",
    "skills": {
@@ -2199,7 +2249,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "crit_points": 0.05
+    "crit_points": 0.05,
+    "spd": 0.218182,
+    "atk": -0.1791,
+    "energy_gain": -0.1791
    },
    "pool": "standard",
    "skills": {
@@ -2290,7 +2343,9 @@
    ],
    "element": "abyss",
    "tweak": {
-    "energy_gain": 0.1
+    "energy_gain": 0.0773,
+    "spd": 0.021053,
+    "atk": -0.0206
    },
    "pool": "standard",
    "skills": {
@@ -2373,7 +2428,10 @@
    ],
    "element": "flame",
    "tweak": {
-    "crit_points": 0.05
+    "crit_points": 0.05,
+    "spd": 0.254545,
+    "atk": -0.2029,
+    "energy_gain": -0.2029
    },
    "pool": "standard",
    "skills": {
@@ -2469,7 +2527,10 @@
    ],
    "element": "storm",
    "tweak": {
-    "def": 0.1
+    "def": 0.1,
+    "spd": -0.166667,
+    "atk": 0.2,
+    "energy_gain": 0.2
    },
    "pool": "standard",
    "skills": {
@@ -2557,7 +2618,9 @@
    ],
    "element": "abyss",
    "tweak": {
-    "atk": 0.1
+    "atk": 0.1957,
+    "spd": -0.08,
+    "energy_gain": 0.087
    },
    "pool": "standard",
    "skills": {
@@ -2659,8 +2722,10 @@
    ],
    "element": "divine",
    "tweak": {
-    "atk": 0.05,
-    "crit_points": 0.05
+    "atk": 0.1083,
+    "crit_points": 0.05,
+    "spd": -0.052632,
+    "energy_gain": 0.0556
    },
    "pool": "standard",
    "skills": {
@@ -2766,7 +2831,10 @@
    ],
    "element": "storm",
    "tweak": {
-    "def": 0.1
+    "def": 0.1,
+    "spd": -0.2,
+    "atk": 0.25,
+    "energy_gain": 0.25
    },
    "pool": "standard",
    "skills": {
@@ -2870,8 +2938,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "atk": 0.15,
-    "def": -0.1
+    "atk": -0.0039,
+    "def": -0.1,
+    "spd": 0.154545,
+    "energy_gain": -0.1339
    },
    "pool": "standard",
    "skills": {
@@ -2987,7 +3057,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.05
+    "hp": 0.05,
+    "spd": -0.02,
+    "atk": 0.0204,
+    "energy_gain": 0.0204
    },
    "pool": "standard",
    "skills": {
@@ -3065,7 +3138,9 @@
    ],
    "element": "flame",
    "tweak": {
-    "atk": 0.1
+    "atk": 0.0889,
+    "spd": 0.010204,
+    "energy_gain": -0.0101
    },
    "pool": "standard",
    "skills": {
@@ -3156,7 +3231,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.05
+    "hp": 0.05,
+    "spd": -0.04,
+    "atk": 0.0417,
+    "energy_gain": 0.0417
    },
    "pool": "standard",
    "skills": {
@@ -3254,7 +3332,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "crit_dmg_points": 0.15
+    "crit_dmg_points": 0.15,
+    "spd": 0.063636,
+    "atk": -0.0598,
+    "energy_gain": -0.0598
    },
    "pool": "standard",
    "skills": {
@@ -3336,7 +3417,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "hp": 0.05
+    "hp": 0.05,
+    "spd": -0.06,
+    "atk": 0.0638,
+    "energy_gain": 0.0638
    },
    "pool": "standard",
    "skills": {
@@ -3440,7 +3524,10 @@
    ],
    "element": "tide",
    "tweak": {
-    "crit_dmg_points": 0.15
+    "crit_dmg_points": 0.15,
+    "spd": 0.036364,
+    "atk": -0.0351,
+    "energy_gain": -0.0351
    },
    "pool": "standard",
    "skills": {
@@ -3543,7 +3630,10 @@
    ],
    "element": "divine",
    "tweak": {
-    "crit_points": 0.05
+    "crit_points": 0.05,
+    "spd": 0.115789,
+    "atk": -0.1038,
+    "energy_gain": -0.1038
    },
    "pool": "standard",
    "skills": {
@@ -3643,7 +3733,10 @@
    ],
    "element": "storm",
    "tweak": {
-    "def": 0.1
+    "def": 0.1,
+    "spd": -0.010638,
+    "atk": 0.0108,
+    "energy_gain": 0.0108
    },
    "pool": "standard",
    "skills": {
@@ -3747,7 +3840,9 @@
    "element": "abyss",
    "tweak": {
     "hp": 0.1,
-    "atk": 0.05
+    "atk": 0.2018,
+    "spd": -0.126316,
+    "energy_gain": 0.1446
    },
    "pool": "standard",
    "skills": {

@@ -69,6 +69,10 @@ def schema(title, props, required, extra_defs=None):
     if extra_defs: s["$defs"].update(extra_defs)
     return s
 
+# owner Q57 (2026-12-14): per-unit / per-enemy SPD traded against ATK (and Energy gain for units)
+SPEED_TWEAK = {"type": "number", "minimum": -0.30, "maximum": 0.30}
+STAT_TWEAK = {"type": "object", "additionalProperties": False, "properties": {"spd": SPEED_TWEAK, "atk": SPEED_TWEAK}}
+
 SCHEMAS = {
     "units": schema("units", {"units": {"type": "array", "items": {"type": "object",
         "required": ["id", "name_key", "pantheon", "tier", "roles", "element", "tweak", "pool", "skills", "art", "summonable", "evolved"],
@@ -76,7 +80,9 @@ SCHEMAS = {
                        "tier": {"type": "integer", "minimum": 1, "maximum": 5},
                        "roles": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"enum": ["striker", "mystic", "guardian", "support"]}},
                        "element": {"$ref": "#/$defs/element"},
-                       "tweak": {"type": "object", "additionalProperties": {"type": "number", "minimum": -0.15, "maximum": 0.15}},
+                       "tweak": {"type": "object", "additionalProperties": {"type": "number", "minimum": -0.15, "maximum": 0.15},
+                                 # owner Q57: SPD, ATK and Energy gain trade against each other past the ±15% cap
+                                 "properties": {k: SPEED_TWEAK for k in ("spd", "atk", "energy_gain")}},
                        "pool": {"enum": ["standard", "event", "season"]},
                        "skills": {"type": "object", "required": ["basic", "passives", "ultimate"], "properties": {
                            "basic": {"$ref": "#/$defs/skill"}, "ultimate": {"$ref": "#/$defs/skill"},
@@ -100,9 +106,10 @@ SCHEMAS = {
                        "active": {"type": "array", "items": {"$ref": "#/$defs/effect"}}}}},
         "rules": {"type": "object"}, "eggs": {"type": "object"}}, ["pets", "rules", "eggs"]),
     "enemies": schema("enemies", {"archetypes": {"type": "object"}, "enemies": {"type": "array", "items": {"type": "object",
-        "required": ["id", "archetype", "element", "sprite"], "properties": {"element": {"$ref": "#/$defs/element"}}}}}, ["archetypes", "enemies"]),
-    "bosses": schema("bosses", {"bosses": {"type": "array", "items": {"type": "object", "required": ["id", "kind", "element", "sprite", "mechanics"],
-        "properties": {"kind": {"enum": ["story", "raid"]}, "mechanics": {"type": "array", "items": {"type": "object", "required": ["id", "effects"],
+        "required": ["id", "archetype", "element", "sprite", "stat_tweak"], "properties": {"element": {"$ref": "#/$defs/element"},
+                                                                             "stat_tweak": STAT_TWEAK}}}}, ["archetypes", "enemies"]),
+    "bosses": schema("bosses", {"bosses": {"type": "array", "items": {"type": "object", "required": ["id", "kind", "element", "sprite", "mechanics", "stat_tweak"],
+        "properties": {"kind": {"enum": ["story", "raid"]}, "stat_tweak": STAT_TWEAK, "mechanics": {"type": "array", "items": {"type": "object", "required": ["id", "effects"],
             "properties": {"effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}}}}}}}}}, ["bosses"]),
     "stages": schema("stages", {"chapters": {"type": "array", "minItems": 4}, "raids": {"type": "array"}, "legend": {"type": "object"},
                                 "infinite": {"type": "object"}, "story": {"type": "object"}}, ["chapters", "raids", "legend", "infinite", "story"]),

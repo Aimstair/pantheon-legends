@@ -1,0 +1,13 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # Data keys are snake_case (C3 §3); models are camelCase.
+          field_rename: snake
+          # A key the model doesn't know is a load error, so the models can
+          # never silently drop data (round-trip test in test/models_test.dart).
+          disallow_unrecognized_keys: true
+          checked: true
+          include_if_null: false
+          explicit_to_json: true
